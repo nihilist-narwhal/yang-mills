@@ -1,6 +1,6 @@
 # Yang–Mills existence and mass gap research
 
-[Proof map](proof-map.md) · [Sixteen-page visual guide (PDF)](proof-map.pdf) · [Official problem](https://www.claymath.org/wp-content/uploads/2022/06/yangmills.pdf#page=6)
+[Proof map](proof-map.md) · [Seventeen-page visual guide (PDF)](proof-map.pdf) · [Official problem](https://www.claymath.org/wp-content/uploads/2022/06/yangmills.pdf#page=6)
 
 [Seven stress tests](walls.md) · [Gapless controls](controls-gapless.md) · [Shared boundary and color singlets](tensor.md)
 
@@ -11,13 +11,13 @@
 The mass gap is open. The [proof map](proof-map.md) tracks the
 logical dependencies. The [source assessment](sources.md) records
 which outside inputs have been checked. For the latest work, read
-[the dynamic background test](response.md), [the positive sum
-for physical decay](memory.md) and [delayed response of a loop
-size](delayed.md). The one-loop background has the opposite
-separated-time sign from two physical slice actions. In the
-one-site SU(2) system the size signal still remembers delays
-on its own decay scale. The many-cell estimate, [exit test](escape.md)
-and continuum construction remain open.
+[the hidden partner](partner.md) and [delayed response](delayed.md).
+In the one-site SU(2) model an entire history of loop sizes can
+miss a signed orientation signal. At weak coupling its limiting
+correlation function matches that of the size imbalance. The
+[physical decay test](memory.md) still needs control of long
+delays in spatially extended systems. The [exit criterion](escape.md)
+and continuum construction also remain open.
 
 The first 18 commits reproduce the Yang–Mills directory of the
 [original research branch](https://github.com/nihilist-narwhal/ising-conformal-invariance/tree/906033924b6936d5e676f4538d176eba37c28051/yang-mills)
@@ -49,6 +49,7 @@ Numerical checks alone cannot turn a result green.
 | [Disagreement after a coupled update](disagreement.md) | 🟢 SU(2) obstruction in a shrinking physical collar |
 | [Second moment of remote sensitivity](scramble.md) | 🟢 Finite whole-box estimate and thin SU(2) color application |
 | [Tuned SU(2) corner](corner.md) | 🟢 Near-perfect correlation in the stated weak-coupling regime and exact separation of the extra color direction |
+| [Hidden orientation partner](partner.md) | 🟢 One-site symmetry and limiting rate equality. 🔴 Extended spatial lattice |
 | [Time-dependent background](response.md) | 🟢 Quadratic determinant in the specified background gauge only |
 | [Positive sum for the spectral edge](memory.md) | 🟢 Spectral identity. 🟡 Application assumes reconstruction and totality. 🔴 Uniform decay |
 | [Delayed response of a size reading](delayed.md) | 🟢 Reduced SU(2) transfer result. 🔴 Control over spatial volumes |

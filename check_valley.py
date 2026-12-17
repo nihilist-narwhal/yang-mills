@@ -4,7 +4,7 @@ from scipy.sparse.linalg import LinearOperator, eigsh
 from scipy.special import eval_gegenbauer, eval_legendre, ive, roots_legendre
 
 
-def model(beta, cutoff, points, interacting=True, inspect=None):
+def model(beta, cutoff, points, interacting=True, inspect=None, observe=None, partner=False):
     # q = (cos(theta), sin(theta) * axis). Midpoint nodes on (0, pi/2).
     # p even folds both center signs. Simultaneous conjugation leaves z=axis1.axis2.
     theta = (np.arange(points)+.5)*np.pi/(2*points)
@@ -27,11 +27,14 @@ def model(beta, cutoff, points, interacting=True, inspect=None):
     Z = np.array(angular)
     assert np.max(abs(Z@Z.T-np.eye(cutoff+1))) < 1e-10
 
-    def transfer(x, obs=1.):
+    def synthesize(x):
         grid = np.empty((len(blocks), points*points))
         for j, (sl, R, root) in enumerate(blocks):
             grid[j] = (R@(root*x[sl].reshape(root.shape))@R.T).ravel()
-        field = (grid.T@Z).reshape(points, points, points)*damping*obs
+        return (grid.T@Z).reshape(points, points, points)
+
+    def transfer(x, obs=1.):
+        field = synthesize(x)*damping*obs
         grid = Z@field.reshape(-1, points).T
         result = np.empty_like(x)
         for j, (sl, R, root) in enumerate(blocks):
@@ -60,6 +63,28 @@ def model(beta, cutoff, points, interacting=True, inspect=None):
     assert 0 < autocorr <= np.exp(-gap*lag)+1e-9
     if inspect is not None:
         inspect(transfer, top, u, vectors[:, 0], v0, var, gap)
+    if observe is not None:
+        # Map a harmonic eigenvector into the weighted slice quadrature.
+        def slice_vector(x):
+            return synthesize(x)*np.sqrt(damping/top)
+        odd = None
+        if partner:
+            # Inversion of one loop acts on angular degree ell by (-1)^ell.
+            indices = np.concatenate([np.arange(sl.start, sl.stop)
+                                      for sl, _, _ in blocks[1::2]])
+            def embed(x):
+                full = np.zeros(cursor)
+                full[indices] = x
+                return full
+            odd_op = LinearOperator((len(indices),)*2,
+                                    matvec=lambda x: transfer(embed(x))[indices], dtype=float)
+            ov, oe = eigsh(odd_op, k=1, which='LA', tol=1e-11, v0=start[indices])
+            vec = embed(oe[:, 0])
+            assert np.linalg.norm(transfer(vec)-ov[0]*vec) < 1e-8
+            ogap = -np.log(ov[0]/top)
+            odd = (slice_vector(vec)*np.exp(ogap/2), ogap, z)
+        observe(slice_vector(u), slice_vector(v), slice_vector(vectors[:, 0])*np.exp(gap/2),
+                a-mean, gap, var, autocorr, lag, odd)
     return gap, -np.log(top), autocorr
 
 

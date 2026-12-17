@@ -578,6 +578,18 @@ in the history. It sums over all inner color-invariant tests.
 * 🔴 Bound the entire tail in a spatially extended physical model.
   Passing the test on finitely many lags is insufficient.
 
+#### E17. Can the loop sizes alone see every slow signal?
+
+* 🟢 [Hidden partner](partner.md). Inverting one loop at every
+  time preserves the one-site law and every size reading while
+  reversing a signed relative trace. For equal all-pair interactions,
+  the weak-coupling oscillator mixes loop labels orthogonally.
+  The size imbalance and the signed reading therefore have the
+  same limiting normalized autocorrelation on the rescaled time axis.
+* 🔴 An extended spatial plaquette generally breaks this inversion.
+  Test which relative signals survive between cells. Exact spatial
+  reconstruction in E5 gives no estimate on the temporal decay.
+
 ### B. Compare successive net losses directly
 
 In [bridge.md §5](bridge.md#5-moving-both-cuts-avoids-the-short-arc-norm)

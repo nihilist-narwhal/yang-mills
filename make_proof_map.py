@@ -38,7 +38,7 @@ def link(x,y,s,url):
 def page(n,title,subt):
     box(0,0,W,H,bg)
     txt(36,34,'MATHEMATICAL PHYSICS     /     YANG–MILLS',9,'M',teal)
-    txt(624,34,'PROOF MAP     %02d / 16'%n,9,'M',sub,'r')
+    txt(624,34,'PROOF MAP     %02d / 17'%n,9,'M',sub,'r')
     ln(36,45,624,45)
     txt(36,87,title,28,'S')
     txt(36,112,subt,11,'R',sub,width=588)
@@ -660,5 +660,39 @@ row(52,745,['Bound the unmeasured tail in a spatially extended Wilson model, or 
 link(36,823,'Background sign',research+'response.md')
 link(229,823,'Positive sum test',research+'memory.md')
 link(453,823,'Delayed response',research+'delayed.md')
+c.showPage()
+page(17,'A hidden partner for the slow mode',
+     'In the one-site SU(2) system, even a complete record of both sizes can miss an equally slow signal.')
+box(36,136,588,90,ink,8)
+txt(52,161,'FLIP ONE LOOP THROUGH THE WHOLE HISTORY',10,'B','#89DAD0')
+row(52,185,['Every size and every squared commutator stays fixed. The signed relative',
+            'reading flips. Both signs are equally likely given the full size record.'],550,11,18,white)
+cap(262,'01     WHAT CAN THE TWO SIZES PREDICT?')
+badge(617,262,'COMPARISON')
+txt(52,293,'Fraction of mode variance recovered at β = 1024, two-loop transfer',11,'B',ink)
+for i,(label,value,col) in enumerate([('Swap-odd mode',.9999996,teal),('Inversion-odd mode',0,ochre)]):
+    y=331+i*39
+    txt(52,y+4,label,10,'B',ink)
+    box(195,y-8,306,15,pale,2)
+    if value: box(195,y-8,306*value,15,col,2)
+    txt(600,y+4,'> 99.999%' if value else '0%',11,'M',col,'r')
+row(52,411,['The first fraction is numerical. The second is exactly zero by symmetry. One',
+            'weighted relative trace captures about 99.63% of the hidden mode numerically.'],550,10.6,17)
+cap(479,'02     WHY THEIR RATES COME TOGETHER')
+badge(617,479,'ESTABLISHED')
+box(36,497,588,125,pale,8)
+row(52,526,['In the limiting oscillator, mix the two color vectors by a 45-degree change',
+            'of basis. Their difference of squared lengths becomes twice their dot product.',
+            'The dynamics are unchanged. The two readings have identical normalized',
+            'correlations at every fixed rescaled time in this weak-coupling limit.'],550,10.9,19,ink)
+box(36,665,588,109,'#F4EAD5',7)
+txt(52,690,'Test a connection between distinct sites',11,'B',ochre)
+badge(610,690,'OPEN')
+row(52,716,['A spatial plaquette generally changes when one link is inverted. Determine',
+            'whether the coupling between cells removes the signed signal or lets it travel.',
+            'The one-site calculation alone cannot decide the physical mass gap.'],545,10.4,17,ink)
+link(36,818,'Hidden partner',research+'partner.md')
+link(230,818,'Transfer check',research+'check_retained.py')
+link(454,818,'Spatial readings',research+'relative.md')
 c.showPage()
 c.save()
