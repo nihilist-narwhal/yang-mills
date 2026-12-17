@@ -1,6 +1,6 @@
 # Yang–Mills existence and mass gap research
 
-[Proof map](proof-map.md) · [Nineteen-page visual guide (PDF)](proof-map.pdf) · [Official problem](https://www.claymath.org/wp-content/uploads/2022/06/yangmills.pdf#page=6)
+[Proof map](proof-map.md) · [Visual guide (PDF)](proof-map.pdf) · [Official problem](https://www.claymath.org/wp-content/uploads/2022/06/yangmills.pdf#page=6)
 
 [Seven stress tests](walls.md) · [Gapless controls](controls-gapless.md) · [Shared boundary and color singlets](tensor.md)
 
@@ -10,14 +10,21 @@
 
 The mass gap is open. The [proof map](proof-map.md) tracks the
 logical dependencies. The [source assessment](sources.md) records
-which outside inputs have been checked. The latest work asks whether
-[two independent slices can share a neighbor](coupling.md).
-If so, a classical update preserving the vacuum pair law can
-erase every input signal. We give an [electric construction](midpoint.md)
-on arbitrary finite SU(2) graphs and [interacting examples](magnetic.md)
-on one and two spatial squares. The gap argument needs a uniform
-estimate for overlapping plaquettes at a bounded physical time.
-That estimate and the continuum construction remain open.
+which outside inputs have been checked. **Current question.** How large must
+a periodic SU(2) lattice be before the [one-box purity test](E21-pairing.md)
+can work at weak coupling? The [new neutral-sector estimate](E28-neutral.md)
+rules out even a center-projected test on cubes with $\beta\ge A L^{16}$,
+at times of order the side. The [winding barrier](E26-barrier.md)
+also gives exponentially close levels across the eight flux sectors.
+At fixed spatial size the [state count](E27-count.md) and
+[one-loop noise law](E25-periodic.md) give finer diagnostics.
+
+**The main open step** is to control the full interacting trace at
+a bounded physical scale, with lattice side growing much faster.
+See the [detector experiments](E22-E24-overview.md) and
+[reading log](E21-reading.md). The alternative
+[common-neighbor approach](E20-common-neighbor.md) works at strong
+coupling or with very weak magnetic interaction.
 
 For background see [local errors and center flux](cleaning.md),
 [finite precision on the low band](finite-code.md),
@@ -38,6 +45,11 @@ Numerical checks alone cannot turn a result green.
 
 | Claim | Status |
 |---|---|
+| [Growing cubes and low neutral states](E28-neutral.md) | 🟢 Finite SU(2) bounds for $\beta\ge A L^{16}$. [Checks](check_periodic.py) |
+| [Small winding-sector splittings](E26-barrier.md) | 🟢 Upper bounds in the same regime |
+| [Periodic trace](E25-periodic.md) and [state count](E27-count.md) | 🟢 Fixed lattice weak-coupling asymptotics |
+| [One-box criterion](E21-pairing.md) | 🟡 Requires the stated purity input. 🔴 Physical-scale estimate and continuum passage |
+| [Common neighbor in every volume](E20-common-neighbor.md) | 🟢 Restricted coupling ranges |
 | [Optimal erasure of a prescribed event](coupling.md) | 🟢 Classical pair law on standard Borel spaces |
 | [Common neighbor for independent slices](midpoint.md) | 🟢 Finite SU(2) graphs with zero magnetic action at the stated stride |
 | [Erasure with a magnetic interaction](magnetic.md) | 🟢 Specified one-square and two-square Wilson models |
@@ -366,7 +378,9 @@ for check in check_*.py; do
 done
 ```
 
-These checks test calculations and examples. They do not certify
+The periodic estimates can be checked separately with
+`python3 -B -W error check_periodic.py`. The E21–E24 JavaScript pilots
+run separately under Node.js. These checks test calculations and examples. They do not certify
 the proofs or the external assumptions. To run the separate seeded
 cube experiment, use `python3 -B -W error cube.py --pairs 20000 --seed 3291`.
 To regenerate the PDF, use `python3 -B make_proof_map.py` with the

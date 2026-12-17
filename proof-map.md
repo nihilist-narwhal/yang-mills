@@ -34,6 +34,9 @@ flowchart TD
     A["Strict bound on far recovery"] --> B
     B --> R
     V["Visibility with a suitable dense family"] --> R
+    PP["Periodic purity ≥ 0.981 on one box at each cutoff"] --> LG["Uniform large-volume lattice gap at bounded physical stride"]
+    LG --> LT["Control the limits and identify the same vacuum and total family"]
+    LT --> R
     E --> F["Existence and gap in the same theory for every G"]
 ```
 
@@ -638,6 +641,34 @@ in the history. It sums over all inner color-invariant tests.
   overlapping graphs at weak bare coupling. Products only cover
   independent copies. 🟡 A uniform physical stride bound would yield
   the gap estimate subject to the construction and limit requirements.
+
+#### E20–E24. What would one good periodic box buy?
+
+* 🟢 [Common neighbor](E20-common-neighbor.md) extends to arbitrary
+  finite volumes at strong coupling and in a weak magnetic range.
+* 🟡 [Periodic bootstrap](E21-pairing.md). For even $s\ge16$, purity
+  at least $0.981$ on $s\times(2s)^3$ suffices for lattice gap
+  $\ge 1/s$ on larger spatial rectangles at that coupling under the
+  stated transfer hypotheses. [Sources](E21-reading.md).
+* 🟢 [Detector comparison](E24-detector-tail.md). A projection error
+  controls missed pairing information. [Pilot results](E22-E24-overview.md)
+  cover free boundaries or truncated examples.
+
+#### E25–E28. How small a box is ruled out?
+
+* 🟢 [Fixed periodic box](E25-periodic.md). The purity falls like
+  $\beta^{-3/2}/\log\beta$. A center-invariant winding trace retains
+  pairing information down to a calculable precision.
+* 🟢 [Interacting barrier](E26-barrier.md). On spatial cubes with
+  $\beta\ge A L^{16}$ the top levels in all eight SU(2) electric
+  sectors are exponentially close in $\sqrt{\beta/L^3}$.
+* 🟢 [Fixed-side count](E27-count.md) and [growing cubes](E28-neutral.md).
+  Even in the neutral sector, many levels approach the ground.
+  Purity tends to zero for $s=O(L)$ in the same regime.
+* 🔴 At the physically relevant larger lengths, bound the full
+  thermal trace relative to its largest eigenvalue. The extensive
+  errors in the local quadratic comparison overwhelm the holonomy
+  cost there. The construction and continuum passage are also open.
 
 ### B. Compare successive net losses directly
 

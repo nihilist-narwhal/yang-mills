@@ -38,13 +38,13 @@ def link(x,y,s,url):
 def page(n,title,subt):
     box(0,0,W,H,bg)
     txt(36,34,'MATHEMATICAL PHYSICS     /     YANG–MILLS',9,'M',teal)
-    txt(624,34,'PROOF MAP     %02d / 19'%n,9,'M',sub,'r')
+    txt(624,34,'PROOF MAP     %02d / 21'%n,9,'M',sub,'r')
     ln(36,45,624,45)
     txt(36,87,title,28,'S')
     txt(36,112,subt,11,'R',sub,width=588)
     ln(36,851,624,851)
     link(36,871,'Official problem  /  Jaffe & Witten, §§3–5','https://www.claymath.org/wp-content/uploads/2022/06/yangmills.pdf#page=6')
-    link(411,871,'Research notes  /  Proofs and sources','https://github.com/nihilist-narwhal/yang-mills/blob/main/proof-map.md')
+    link(411,871,'Research notes  /  Proofs and sources','https://github.com/nihilist-narwhal/yang-mills/blob/codex/yang-mills-recon/proof-map.md')
 def cap(y,s):
     txt(36,y,s,10,'B',teal)
 page(1,'What a proof must establish','For every compact simple gauge group G, both obligations must hold in the same theory.')
@@ -789,5 +789,81 @@ link(36,818,'Erasure test',research+'coupling.md')
 link(188,818,'Electric proof',research+'midpoint.md')
 link(346,818,'Magnetic proof',research+'magnetic.md')
 link(499,818,'Certificate',research+'check_lift.py')
+c.showPage()
+page(20,'One periodic box could suffice',
+     'Sample two independent periodic systems. Keep both near slices and permute the two far slices.')
+box(36,137,588,157,pale,8)
+for x,title,flip in [(60,'True pairing',False),(362,'Exchanged pairing',True)]:
+    txt(x+101,163,title,11,'B',ink,'c')
+    for j in range(2):
+        y=199+55*j
+        y1=199+55*(1-j if flip else j)
+        ln(x+39,y,x+163,y1,teal,1.8)
+        circle(x+24,y,16,ink)
+        circle(x+178,y1,16,teal)
+        txt(x+24,y+4,['X','Z'][j],11,'B',white,'c')
+        txt(x+178,y1+4,['Y','V'][j],11,'B',white,'c')
+cap(330,'01     WHEN THE TWO LAWS ARE HARD TO TELL APART')
+badge(619,330,'CONDITIONAL')
+row(36,358,['Their Hellinger affinity B is exactly the purity of the normalized thermal transfer.',
+            'Under the periodic transfer assumptions, B ≥ 0.981 on a single s × (2s)³ torus,',
+            'even s ≥ 16, gives a lattice gap ≥ 1/s on all larger spatial rectangles.'],588,11,18)
+box(36,431,588,71,ink,6)
+txt(330,463,'B  =  Z(2s) / Z(s)²      •      pairing defect  =  1 − B',15,'S',white,'c')
+txt(330,485,'Both partition functions use the same spatial box and coupling.',10,'R',white,'c')
+cap(543,'02     WHEN A MEASUREMENT IS INCOMPLETE')
+badge(619,543,'ESTABLISHED')
+row(36,573,['A successful classifier can rule out a proposed box. A failed classifier may',
+            'have missed the right measurement. E24 bounds this error using the weight τ',
+            'lost when projecting the thermal amplitude onto the observed variables.'],588,11,18)
+txt(330,661,'√(full defect)  ≤  √(observed defect)  +  2√(2τ)',15,'S',ink,'c')
+box(36,693,588,85,'#F4EAD5',7)
+badge(610,719,'OPEN')
+txt(52,719,'The physical question',11,'B',ochre)
+row(52,743,['Reach this threshold while the lattice spacing times s stays bounded,',
+            'then control the continuum and infinite-volume limits.'],548,10.5,17,ink)
+for x,t,url in [(36,'Strong coupling','E20-common-neighbor.md'),(195,'One-box test','E21-pairing.md'),
+                (342,'Detector pilots','E22-E24-overview.md'),(493,'Tail bound','E24-detector-tail.md')]:
+    link(x,818,t,research+url)
+c.showPage()
+page(21,'When winding loops keep a memory',
+     'Four-dimensional SU(2) Wilson transfer at weak coupling. The order of limits matters.')
+cap(153,'01     A FIXED PERIODIC BOX')
+badge(619,153,'ESTABLISHED')
+row(36,181,['One center-invariant winding reading D = 1 − (Tr H / 2)² approaches zero.',
+            'Its logarithmic scale remains random and shared by both slices.'],588,11,18)
+box(36,223,588,216,pale,7)
+txt(64,249,'Limiting pairing defect',10,'B',ink)
+for v in (0,.5,1):
+    y=389-119*v
+    ln(92,y,372,y,line)
+    txt(80,y+4,'%g'%v,9,'R',sub,'r')
+for j in range(100):
+    y0=270+119*(1-j/100)**2
+    y1=270+119*(1-(j+1)/100)**2
+    ln(92+2.8*j,y0,92+2.8*(j+1),y1,teal,2.2)
+for v in (0,.125,.25,.375,.5):
+    txt(92+560*v,405,'%g'%v,9,'R',ink,'c')
+txt(232,426,'Precision exponent a',10,'B',ink,'c')
+circle(232,299.75,4,ochre)
+txt(396,277,'At a = 0.25',11,'B',ochre)
+txt(396,312,'0.75',24,'B',ink)
+row(396,342,['Each far reading gets','independent Gaussian','noise with standard','deviation β to power −a.'],217,10.2,16)
+cap(476,'02     GROWING SPATIAL CUBES WITH β ≥ A L¹⁶')
+badge(619,476,'ESTABLISHED')
+row(36,506,['The top states in all eight electric flux sectors lie exponentially close together.',
+            'Keeping only zero flux leaves many low states. For side L, their energy above',
+            'the ground is at most a constant times L³ / β to power 1/4 in lattice units.'],588,11,18)
+box(36,582,588,66,ink,6)
+txt(330,609,'Even neutral purity tends to zero for time of order L.',13,'B',white,'c')
+txt(330,631,'The periodic test requires purity near one.',10,'R',white,'c')
+cap(689,'03     WHERE THE PROOF STOPS')
+badge(619,689,'OPEN')
+row(36,718,['The comparison pays an error on every link to detect a cost of order 1/L.',
+            'At larger physical volumes this loses control. The estimate is an upper bound',
+            'on small-box energies and leaves the continuum mass gap open.'],588,11,18)
+for x,t,url in [(36,'Noise law','E25-periodic.md'),(184,'Winding barrier','E26-barrier.md'),
+                (344,'State count','E27-count.md'),(488,'Neutral trial states','E28-neutral.md')]:
+    link(x,818,t,research+url)
 c.showPage()
 c.save()
