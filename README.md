@@ -1,5 +1,7 @@
 # Yang–Mills reconnaissance from the 3D Ising campaign
 
+[Proof map](proof-map.md) · [Two-page visual guide (PDF)](proof-map.pdf) · [Official problem](https://www.claymath.org/wp-content/uploads/2022/06/yangmills.pdf#page=6)
+
 ## Proof status
 
 Green means established here within the stated scope. Yellow means
@@ -109,7 +111,11 @@ implement the four-dimensional continuum limit.
 
 ## Proof graph and decision rule
 
-The two routes below are alternatives.
+The [three-time matrix inequality](proof-map.md#3-a-direct-euclidean-target-with-three-readings)
+is an equivalent gap test in a reconstructed theory. The
+[net loss across two moves](proof-map.md#b-compare-successive-net-losses-directly)
+gives the same target on our cut geometry. The two sufficient
+routes below are alternatives.
 
 **Current route.** Periodic reconstruction plus exact Wilson
 bridge identity or observation test → prove near loss on raw predictions at

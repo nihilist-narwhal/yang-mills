@@ -1,0 +1,287 @@
+# Yang–Mills existence and mass gap | proof map
+
+[Visual map (PDF)](proof-map.pdf) · [Campaign status](README.md) ·
+[Source assessment](sources.md) · [Official problem, §§3–5](https://www.claymath.org/wp-content/uploads/2022/06/yangmills.pdf#page=6)
+
+**The full target is open.** For every compact simple gauge group
+$G$, construct a nontrivial quantum Yang–Mills theory on $\mathbb R^4$
+with the required axiomatic and physical properties, and in that
+**same theory** prove a strictly positive, finite mass gap.
+The gap may depend on the group and the physical unit.
+The problem does not ask for its numerical value.
+
+## 1. What a complete proof would contain
+
+```mermaid
+flowchart TD
+    G["Fix an arbitrary compact simple G"] --> C["Construct and identify a nontrivial 4D Yang–Mills theory"]
+    C --> H["Obtain the physical Hilbert space, vacuum and H"]
+    H --> E["Prove any one equivalent gap criterion"]
+    T["Three-time positivity on all finite word spans"] <--> E
+    R["Uniform exponential decay on a total family"] <--> E
+    P["Energy coercivity off the vacuum"] <--> E
+    N["Integrated observation bound"] --> L["Uniform near contraction"]
+    L --> B{"Both bounds"}
+    A["Strict bound on far recovery"] --> B
+    B --> R
+    V["Visibility with a suitable dense family"] --> R
+    E --> F["Existence and gap in the same theory for every G"]
+```
+
+The arrows from the research routes indicate sufficient inputs
+with the accompanying hypotheses in §4. In particular the
+observation bound addresses only the near half of route B1.
+
+1. **Construct the theory.** Construct a relativistic theory
+   directly or supply Euclidean data satisfying a valid
+   reconstruction theorem with all its hypotheses. In the second
+   approach verify the required covariance, positivity, regularity,
+   symmetry and vacuum or phase properties. Reflection positivity
+   alone is insufficient. The physical theory must satisfy
+   axioms at least as strong as those cited by Jaffe and Witten.
+   These include a positive Hilbert space, relativistic covariance,
+   the spectrum condition, locality and a vacuum sector with the
+   required uniqueness and cyclicity.
+2. **Identify it as pure Yang–Mills for $G$.** Address the
+   gauge-invariant local operators built from curvature and
+   covariant derivatives, with the renormalization qualifications
+   in §4 of the official description. Justify the required
+   short-distance physics, including asymptotic freedom,
+   perturbative matching, stress tensor and operator product
+   behavior. Establish nontriviality. A generic massive field
+   could pass every spectral test below.
+3. **Prove the spectral assertion.** Normalize $H\Omega=0$ and
+   show $0<m=\inf(\operatorname{spec}H\cap(0,\infty))<\infty$.
+   Exhibit a nonzero positive-energy component. It ensures a
+   finite upper bound on the spectral edge by spectral exhaustion.
+   An isolated eigenvalue at $m$ is unnecessary.
+
+For each equivalent test in §2, **existence and identification
+as above, plus that test, for every required group** is a
+reformulation of the full target. No gap test alone proves
+existence. On a Wilson route the continuum and volume limits
+and identification of physical observables must be justified.
+A subsequential limit can serve if its properties are proved.
+Mere compactness is explicitly excluded in the footnote on
+[page 12](https://www.claymath.org/wp-content/uploads/2022/06/yangmills.pdf#page=12).
+Uniqueness of the vacuum in the chosen theory differs from
+uniqueness across all possible constructions or subsequences.
+
+## 2. Equivalent gap tests in a specified theory
+
+Let $H\ge0$ be self-adjoint, $P_0=1_{\{0\}}(H)$ and
+$Q=I-P_0\ne0$. Set $T=e^{-bH}$ for one fixed physical time
+$b>0$. The spectral equations work even with multiple zero-energy
+states. In a vacuum phase $P_0$ is the vacuum projection
+under the usual unique translation-invariant vacuum assumption
+and spectrum condition. Removing all zero-energy states in a mixture
+does not establish that assumption. Let $\mathcal D$ be the
+complex linear span of a total family of physical vectors.
+“Total” means its span is dense. In a Euclidean construction
+these can be vectors prepared by smeared gauge-invariant fields
+and their finite products, provided totality is proved.
+
+Fix $\Delta>0$ and $q=e^{-b\Delta}<1$. The following tests are
+equivalent to $m\ge\Delta$.
+
+| Test | Exact claim |
+|---|---|
+| Spectrum | $1_{(0,\Delta)}(H)=0$. |
+| Energy inequality | $\lVert H^{1/2}v\rVert^2\ge\Delta\lVert Qv\rVert^2$ throughout the form domain. A form core suffices. |
+| Bounded inverse | On $Q\mathcal H$, $H$ has a bounded inverse of norm at most $1/\Delta$. |
+| One physical stride | $\lVert TQ\rVert\le q$. Equivalently $\lVert e^{-tH}Q\rVert\le e^{-t\Delta}$ for all $t\ge0$. |
+| Euclidean decay | For each member $v$ of a total family, $\langle v,e^{-tH}v\rangle-\lVert P_0v\rVert^2\le A_v e^{-\Delta t}$ at sufficiently large times. Prefactors and starting times may depend on the member. The exponent is common. |
+| Three-time inequality | For every $v\in\mathcal D$, the second drop in its raw Euclidean signal is at most $q$ times the first. See §3. |
+| Relativistic mass support | With a Lorentz-invariant joint spectrum in the forward cone, every nonzero energy-momentum point obeys $E^2-\lVert \mathbf p\rVert^2\ge\Delta^2$. |
+
+**Reasons.** The spectral theorem gives the first four rows.
+If a positive-energy interval below $\Delta$ has positive projection,
+some vector of a total family has positive spectral mass in
+$(0,\Delta']$ for some $\Delta'<\Delta$. Its diagonal Euclidean
+signal then decays at least as slowly as a positive multiple
+of $e^{-\Delta't}$. The converse follows by integration.
+Integer multiples of $b$ suffice. In the relativistic row,
+boost a timelike point to rest. A nonzero null point can be
+boosted to arbitrarily small positive energy. The reverse
+implication uses $E\ge0$. The spectrum includes continuous parts.
+
+**Two further formulations.** A positive gap exists exactly when
+there is no sequence of unit vectors orthogonal to $\ker H$ with
+form energy tending to zero. Equivalently there is a finite $K$ with
+$$
+ \int_0^\infty \langle Qv,e^{-tH}Qv\rangle\,dt
+                      \le K\|Qv\|^2
+$$
+for every $v\in\mathcal D$. Integrate the scalar exponential
+and use positivity. To pass from a dense span to all vectors,
+first truncate the time integral, a bounded operator, and then
+take the increasing limit. The optimal $K$ is $1/m$.
+Finiteness for each probe separately is weaker.
+
+## 3. A direct Euclidean target with three readings
+
+At a positive distance from a reflection plane prepare a word
+$F$ and its reflected conjugate. Translate the two apart by
+total extra separation $t$. Reconstruction gives the raw
+correlation $C_v(t)=\langle v,e^{-tH}v\rangle$. At $t=0$ the
+two supports are still separated by the initial collar.
+Coincident-point products are unnecessary.
+
+Put $D_0=C_v(0)-C_v(b)$ and $D_1=C_v(b)-C_v(2b)$.
+The target is one number $0<q<1$ such that
+$$
+                  D_1\le qD_0                               \tag{A}
+$$
+for **every finite linear combination** of the chosen words.
+No vacuum expectation needs estimating. Indeed
+$$
+ qD_0-D_1=\langle v,(I-T)(qI-T)v\rangle.
+$$
+For energy $E$ the multiplier is
+$(1-e^{-bE})(q-e^{-bE})$. It vanishes on the vacuum and is
+strictly negative precisely for $0<E<-b^{-1}\log q$. By
+boundedness and density the quadratic form is nonnegative
+everywhere iff the forbidden spectral interval is empty.
+Nontriviality of the positive sector requires $D_0>0$ for
+at least one word. The best constant is
+$$
+           q_*=\sup_{D_0>0}D_1/D_0=e^{-bm}.
+$$
+This follows also by the density of $(I-T)^{1/2}\mathcal D$
+in $Q\mathcal H$. The formula includes $q_*=1$ when $m=0$.
+
+**Matrix version.** For each finite family let
+$G_j=(\langle v_i,T^jv_k\rangle)_{ik}$, $j=0,1,2$.
+Equation (A) is the single positive-semidefinite condition
+$$
+        q(G_0-G_1)-(G_1-G_2)\succeq0.                         \tag{B}
+$$
+For nested families with dense union of spans the optimal
+finite constants increase to $q_*$. Each finite test gives
+an **upper** bound on $m$, so a positive fitted mass on a
+small family does not certify a gap. A proof needs one $q<1$
+uniform in the family size. For a lattice implementation,
+it suffices for every fixed finite family and the same $q$
+to bound (B) below by $-o(1)I$ in the specified iterated
+limits, assuming entrywise convergence to the claimed phase.
+This does not demand a gap uniform over all lattice states.
+
+**Why mixed readings matter.** Let two orthonormal excited vectors
+$h,\ell$ have transfer factors $1/4,99/100$, respectively.
+Take $v_\pm=h\pm\ell/10$. Each alone passes (A) with $q=1/2$,
+since its drops are $0.7501$ and $0.187599$. Their difference
+isolates $\ell$ and has drop ratio $0.99$. Now use orthogonal
+$\ell_n$ with factors $1-1/(100n)$, the same $h$, and all pairs $h\pm\ell_n/10$. Add a vacuum vector.
+The resulting family is total and every listed vector passes
+the individual test at $q=1/2$, yet the spectral gap is zero.
+This is a spectral counterexample, with no claim to be a gauge
+theory. The diagonal decay test in §2 avoids cross terms by
+requiring arbitrarily late times.
+
+**An exact scalar alternative.** In a separable physical space,
+choose a total sequence $v_i$ and any positive weights with
+$\sum w_i\|v_i\|^2<\infty$. Define
+$$
+ L_n=\sum_i w_i\langle v_i,T^n(I-T)v_i\rangle .
+$$
+Then $L_n>0$ and $L_{n+1}/L_n\uparrow e^{-bm}$, with equality
+allowed between successive ratios. These are moments of a finite
+positive measure on $[0,1]$ whose upper support edge is $e^{-bm}$
+by totality. Cauchy–Schwarz gives log convexity, and the $n$th
+roots tend to the upper support edge by testing neighborhoods
+of that edge. Thus a ratio **limit** strictly below one is
+equivalent to a gap. A long plateau at finite times can mislead.
+
+## 4. Research paths and where they meet
+
+The colors track the claims for the actual problem. The spectral
+implications above are elementary theorems. Establishing their
+hypotheses in continuum Yang–Mills is the outstanding work.
+
+| Path | Estimate to prove | Logical role | Status |
+|---|---|---|---|
+| Construction | Check the candidate construction, group coverage, physical observables, short-distance identification, phase and reconstruction. | Shared requirement | 🟡 External input [under review](sources.md) |
+| A. Direct | Prove (B) on every finite word span after the limits. | Equivalent gap test | 🔴 Open |
+| B. Moving cuts | Bound the net loss over two consecutive moves as below. | Equivalent given the limit dictionary | 🔴 Open |
+| B1. Split the losses | Show uniform near contraction and a strict bound on relative far recovery. | Sufficient for B | 🔴 Both physical bounds open |
+| B2. Observation | Early control plus a remaining integrated cost bound on enough steps. | Sufficient for the near half of B1 | 🟡 Early SU(2) result depends on source estimates. 🔴 Remaining cost open |
+| C. Visibility | Control translated overlaps relative to the whole propagated norm. | Sufficient for a fixed admissible family | 🔴 Open |
+| D. Hamiltonian | Exclude unit vectors with arbitrarily low energy off the vacuum, for example by a coercive quadratic-form bound. | Equivalent gap test | 🔴 Open |
+
+### B. Compare successive net losses directly
+
+In [bridge.md §5](bridge.md#5-moving-both-cuts-avoids-the-short-arc-norm)
+the reflected signal is $h(x)=C_v(2x)$, because the word and
+its reflection move apart symmetrically. Use cut stride $b/2$
+and repeat the same two-cut move starting at $x=0$ and $x=b/2$.
+Write $N_j$ for near loss and $A_j$ for far recovery on move
+$j=0,1$. On each periodic lattice (8) identifies their difference
+with the drop between antipodal norms. Thus for the same phase,
+word and limiting prescription as in (A),
+$$
+ D_j=\lim (N_j-A_j),\qquad
+ \lim\big[(N_1-A_1)-q(N_0-A_0)\big]\le0.                    \tag{C}
+$$
+The inequality is the **target**, not an estimate already proved.
+Only the combined quantities need limits. This permits cancellation
+between changes at both cuts. It may avoid demanding two
+independent inequalities or a Poincaré bound on rare configurations.
+The new wording alone gives no dynamics. If the limits describe
+a mixture, one must justify passage to a qualifying phase and
+the associated dense family before claiming the prize result.
+
+### B1 and B2. The probabilistic sufficient route
+
+The [near/far argument](bridge.md) instead asks for a retained
+near fraction $\rho<1$ and far recovery at most $\theta<1$
+times the near loss. Its conclusion contracts the vacuum-subtracted
+signal per cut stride $b/2$ by $1-(1-\theta)(1-\rho)$, giving
+a physical gap of at least
+$-b^{-1}\log[1-(1-\theta)(1-\rho)]$. Here it suffices to work
+on a total family of individual words at arbitrarily late times
+with common constants.
+
+For the near bound, [Gaussian observation](observation.md)
+cancels the interslice coupling at its endpoint. Our
+[conditional early result](nested.md) goes up to unscaled
+precision $a^{3/4+\epsilon}$ in a periodic SU(2) trajectory.
+It uses [ultraviolet hypotheses](scalar.md), at fixed period
+first, with exceptional pins negligible for the specified words.
+What remains is to control the [integrated rate](flow.md)
+on the rest of the interval by $\log(1/a)+O(1)$ on a positive
+fraction of steps, with constants giving physical contraction
+as the period grows. This bound is sufficient. A limiting
+average of $4/3$ alone lacks the required error control.
+The far estimate remains separate.
+
+### C. Translated observations
+
+[Visibility](visibility.md) gives a doubling argument for a
+weighted positive-energy heat signal $D(t)$. With its polynomial
+input $D(t)\le Ct^{-4}$, a bound
+$D(2t)\le Kt^{4-\epsilon}D(t)^2$ at large dyadic times suffices.
+The translated-probe version $tV(t)\to\infty$ also suffices.
+For a prescribed family it can be stronger than a gap. Section 5
+of that note explains the different quantifier involving existence
+of a suitable family. One can construct such a family using a
+known gap, which does not prove it.
+
+## 5. Tests that can mislead
+
+* A fixed set of apparently massive glueball channels can miss a
+  lighter sector. A gauge-dependent propagator can test the wrong
+  Hilbert space entirely.
+* Clustering without a rate, power-law decay, or arbitrarily small
+  low-energy spectral weight can coexist with positive spectrum
+  accumulating at zero. Exponential decay in Euclidean time for
+  a total family at a **common rate** is the precise test here.
+* A positive finite-box gap can come from the box walls.
+  [Our open-box calculation](open-box.md) is a control.
+  Strong-coupling results at fixed lattice spacing do not
+  establish a physical continuum gap.
+* The official discussion lists confinement and an isolated
+  one-particle state as further problems. Neither a claimed
+  Wilson-loop area law nor numerical glueball spectroscopy is
+  by itself an equivalent formulation.
+* An SU(2) proof would still need the remaining groups. No common
+  gap constant across different groups is demanded.
