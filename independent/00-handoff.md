@@ -26,6 +26,11 @@ not by itself cross the crossover.
   stride, losslessly for curved diffusions; for Wilson the missing input
   reduces to a lower bound on the vacuum curvature $-\nabla^2\log\psi$.
 
+**Later update.** Conjecture H is proved by Codex's E34 (two-sided,
+$\lvert\nabla^2S\rvert\le d$, any compact group); verified in
+[verify_e34.py](verify_e34.py). E36 refutes my pointwise
+vacuum-curvature route; the averaged route (E32, E37) remains.
+
 ## Read in this order
 
 1. [02-phase2-audit.md](02-phase2-audit.md), section "Two calibrations".

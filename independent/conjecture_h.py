@@ -7,7 +7,7 @@ U_p(t) = U_p e^{tY1} e^{tY2} e^{tY3} e^{tY4}, with
   Y1 = Ad(U4 U3 U2^-1) X1, Y2 = Ad(U4 U3) X2, Y3 = -Ad(U4 U3) X3, Y4 = -Ad(U4) X4.
 BCH: U_p(t) = U_p exp(t Y + t^2 Z / 2 + O(t^3)), Y = sum Y_k,
 Z = sum_{j<k} Y_j x Y_k. With U_p = w0 + 2 w.T,
-  d^2/dt^2 (1 - Re tr U_p(t)/2) = w0 |Y|^2 / 4 - (1/2) w . Z
+  d^2/dt^2 (1 - Re tr U_p(t)/2) = w0 |Y|^2 / 4 + (1/2) w . Z  (true cross product; see crossm note)
 (sign checked against finite differences in check_against_fd).
 
 Run: python3 -B independent/conjecture_h.py
@@ -28,7 +28,10 @@ for a, b, c in itertools.permutations(range(3)):
 
 
 def crossm(w):
-    """[w]_x with [w]_x v = w x v, batched."""
+    """Returns -[w]_x (the NEGATIVE of the cross-product matrix), batched.
+    The minus sign in the Hessian assembly below compensates, so the
+    assembled Hessian is correct (checked against finite differences);
+    the true formula is +1/2 w . Z (see E34 section 4)."""
     return -np.einsum("abc,...b->...ac", EPSM, w)
 
 

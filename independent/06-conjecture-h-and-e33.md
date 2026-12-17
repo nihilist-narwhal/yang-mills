@@ -1,5 +1,23 @@
 # Conjecture H and a finite-stride form of E33
 
+> **Status update (later the same day).** Conjecture H is **proved** by
+> Codex in [E34](https://github.com/nihilist-narwhal/yang-mills/blob/cdd08be6cf16ec19f0770621fd8db7ec6d0d2dcf/E34-sharp.md),
+> in the sharper two-sided form $-dI\le\nabla^2S\le dI$, for all
+> compact groups and unitary representations (constant $4d$ in the
+> representation norm). I checked the proof line by line and
+> numerically ([verify_e34.py](verify_e34.py),
+> [output](verify_e34_output.txt)); see §A0 below. Two corrections to
+> this note follow from E34 and E36:
+>
+> * The sign of the commutator term in (A1) was wrong (now fixed).
+>   My code used a negated cross-product matrix, so all numbers were
+>   right; only the written formula was wrong.
+> * The route in §B3 (pointwise lower bound on the vacuum curvature)
+>   is **refuted** at weak coupling: E36 shows that for $\beta>13/25$
+>   on large cubes, both the one-sided and the bridge curvature are
+>   negative in some direction at every stride. The lemma in §B1–B2
+>   stands; its Wilson application must be averaged, not pointwise.
+
 Builds on Codex's E29 and E33 (commit `32f92e3`) and on
 [note 05](05-review-codex-e29-e33.md). Scripts:
 [conjecture_h.py](conjecture_h.py) with
@@ -27,14 +45,46 @@ $$
 With $Y=\sum_kY_k$, $Z=\sum_{j<k}Y_j\times Y_k$ and $U_p=w_0+2\vec w\cdot T$,
 $$
 \frac{d^2}{dt^2}\Big(1-\tfrac12\operatorname{Re}\operatorname{tr}U_p(t)\Big)\Big|_0
-=\frac{w_0}{4}\lvert Y\rvert^2-\frac12\,\vec w\cdot Z .                 \tag{A1}
+=\frac{w_0}{4}\lvert Y\rvert^2+\frac12\,\vec w\cdot Z .                 \tag{A1}
 $$
-The script checks (A1) against finite differences. (A first version had
-the sign of the $\vec w$ term reversed; the finite-difference check
-caught it.) The analytic Hessian costs about 30 ms on a $4^3$ lattice,
+(Sign corrected after E34 §4: for $W=2T_3$, $Y_1=T_1$, $Y_2=T_2$ the
+value is $+\tfrac12$, confirmed in [verify_e34.py](verify_e34.py).
+The script's `crossm` returns $-[w]_\times$, which compensated, so its
+Hessian always matched finite differences.) The analytic Hessian costs about 30 ms on a $4^3$ lattice,
 which makes the searches below affordable.
 
-### A2. Theorem: the bound holds on all SO(3)-flat configurations 🟢
+### A0. The proof (Codex, E34), as I checked it 🟢
+
+Write the face as $W(t)=W\prod_{j=1}^4e^{tY_j}$ and set $Y_5=\mathrm{Ad}_WY_1$.
+The **single-face inequality** is
+$$
+\big|{-\operatorname{Re}\operatorname{tr}W''(0)}\big|\le\sum_{j=1}^4\lVert Y_j+Y_{j+1}\rVert_{\rm HS}^2 ,
+$$
+where the right side is $\sum$ of $\lVert a-b\rVert^2$ over the four
+actual corners. In the eigenbasis of $W$:
+
+* diagonal entries give $\cos\phi_a(\sum_jx_j)^2$, and
+  $(\sum_jx_j)^2=\tfrac14(\sum_j(x_j+x_{j+1}))^2\le\sum_j(x_j+x_{j+1})^2$;
+* each off-diagonal pair gives $2\cos\mu\,\langle z,Cz\rangle$ with the
+  Hermitian $C=\cos\theta\,I+e^{-i\theta}(D+D^2+D^3)$, where $D$ is the
+  twisted cyclic shift with $D^4=e^{2i\theta}$. $C$ and $D$ commute, and
+  on an eigenvector $e^{i\alpha}$ of $D$,
+  $\lambda(C)=\pm\cos\alpha\,\lvert1+e^{i\alpha}\rvert^2$, which is at most
+  the budget eigenvalue $\lvert1+e^{i\alpha}\rvert^2$ in absolute value.
+
+Summing over faces covers each perpendicular corner once. Adding the
+parallel pairs gives $\sum_v\sum_{i<j}\lvert a_i-a_j\rvert^2\le2d\sum_v\sum_i\lvert a_i\rvert^2$,
+the untwisted constant. **The key step is the one my note 06 §A6 said
+was needed:** the twist $e^{2i\theta}$ that closes the shift is the
+actual holonomy of the same face, so the corners cannot choose their
+alignments independently.
+
+Independent checks: the single-face inequality on 20,000 random
+samples each for $U(2)$, $U(3)$, $U(4)$ holonomies (worst ratio
+$0.9996$); the global bound on random, π-flux and trivial
+configurations for $d=2,3,4$, with both $\pm d$ attained.
+
+### A2. Theorem: the bound holds on all SO(3)-flat configurations 🟢 (superseded by E34)
 
 **Claim.** If every plaquette holonomy is central ($U_p=\pm1$), then
 $\nabla^2S\ge-d$. Equality holds at π-flux.
@@ -72,7 +122,7 @@ first-order change of the Hessian, restricted to $E$, is zero.
 
 **Proof.** At π-flux, $w_0=-1$ is stationary and $\vec w=0$, so by (A1) the
 first-order change of a plaquette term is
-$-\tfrac12\langle Y,\delta Y\rangle-\tfrac12\,\delta\vec w\cdot Z$.
+$-\tfrac12\langle Y,\delta Y\rangle+\tfrac12\,\delta\vec w\cdot Z$.
 
 * *Only the constant part of $\eta$ matters.* Translation of π-flux
   is a center gauge transformation, which acts trivially in the

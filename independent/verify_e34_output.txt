@@ -1,0 +1,7 @@
+single-face inequality (3), U(2) holonomy, 20000 samples: worst LHS/RHS = 0.999606
+single-face inequality (3), U(3) holonomy, 20000 samples: worst LHS/RHS = 0.998141
+single-face inequality (3), U(4) holonomy, 20000 samples: worst LHS/RHS = 0.998343
+sign example W=2T3, Y1=T1, Y2=T2: S_p'' = 0.500000  (E34: +0.5)
+d=2 L=4: lowest eigenvalue -2.000000 (bound -2), highest 2.000000 (bound 2)
+d=3 L=4: lowest eigenvalue -3.000000 (bound -3), highest 3.000000 (bound 3)
+d=4 L=3: lowest eigenvalue -2.202436 (bound -4), highest 3.000000 (bound 4)
