@@ -278,6 +278,11 @@ optimizing a different function at every precision can obscure
 this obstruction.
 The converse for arbitrary windows is not asserted.
 
+[Averaging over the window](window.md) gives a stronger
+measurement test and a restricted gradient inequality.
+[Local patch information](patch.md) constrains where such
+predictions can be read.
+
 ## 6. Finite checks
 
 [check_fixed_pin.py](check_fixed_pin.py) uses the electric

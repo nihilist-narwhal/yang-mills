@@ -22,6 +22,7 @@ flowchart TD
     P["Energy coercivity off the vacuum"] <--> E
     K["Fixed pin, uniform positive long-time loss"] <--> E
     J["Observation cost along the fixed-pin path"] --> K
+    W["Window gradient bound or raw link cost bound"] --> K
     N["Integrated observation bound on moving cuts"] --> L["Uniform near contraction"]
     L --> B{"Both bounds"}
     A["Strict bound on far recovery"] --> B
@@ -231,6 +232,26 @@ approximation improves. The [remaining probabilistic estimate](fixed-pin.md#4-a-
 concerns a single trajectory of successive predictions. Failure of the exact loss target
 would produce [persistent predictions](fixed-pin.md#5-a-falsifiable-consequence-of-a-zero-gap)
 on long physical windows.
+
+#### E1. Test local randomness on a physical window
+
+For SU(2), the [patch theorem](patch.md) bounds information
+between microscopic regions and distant links. With the
+bounded approximation input this excludes a prediction
+readable on a few small separated patches. It gives no control
+on a collective mode. A separate [window argument](window.md)
+uses independent noise to make a nearly persistent prediction
+readable to arbitrarily small multiples of $a^2$ in relative
+mean square. To exclude such windows it would suffice to prove
+either of the following.
+
+* A restricted Poincaré bound with constant $K/(\beta a^2)$
+  for the indicated additive functions.
+* An upper bound $2\log(1/a)+O(1)$ on the integrated raw-link
+  observation rate from weak to strong precision.
+
+Both are open. The endpoint estimates alone do not bound the
+gain between them.
 
 ### B. Compare successive net losses directly
 

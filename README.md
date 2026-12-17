@@ -14,12 +14,25 @@ Numerical checks alone cannot turn a result green.
 | [Early angular bound for SU(2)](early.md) | 🟢 Established |
 | [Early scalar bound and combined prediction estimate](nested.md) | 🟡 Conditional on the [ultraviolet source estimates](scalar.md) |
 | [Fixed-pin decay rate equals the spectral edge after normalization](fixed-pin.md) | 🟡 Conditional on reconstruction and bounded approximations |
+| [Microscopic patch information bound](patch.md) | 🟢 Finite SU(2) Wilson estimate. 🟡 Application to cutoff words uses bounded approximations |
+| [Averaging over time and raw link observation endpoints](window.md) | 🟢 Finite SU(2) estimates under the stated scaling |
+| [Bound the intermediate observation cost](window.md#4-a-direct-experiment-on-the-original-su2-links) | 🔴 Open |
 | [Uniform positive loss on the fixed-pin path](fixed-pin.md#4-a-single-open-probabilistic-estimate) | 🔴 Open |
 | [Remaining integrated information bound](flow.md#6-a-scale-by-scale-diagnostic) | 🔴 Open |
 | [Far-boundary recovery estimate](bridge.md#5-moving-both-cuts-avoids-the-short-arc-norm) | 🔴 Open on the moving-cut route only |
 | Four-dimensional Yang–Mills mass gap | 🔴 Open |
 
-**Current lead.** [Hold the far slice fixed](fixed-pin.md) and
+**Current lead.** A persistent signal would have to survive
+[averaging across a physical window](window.md). Independent
+measurement errors then give a test at the squared mesh scale.
+For a second experiment that measures the actual links, gauge
+symmetry controls weak observations and the single-link Wilson
+law controls strong ones. The open step is to bound the gain
+between the two. [The patch bound](patch.md) rules out decoding
+the prediction on a few sufficiently small, separated patches,
+even with the remote pin. It leaves collective signals open.
+
+**Underlying reduction.** [Hold the far slice fixed](fixed-pin.md) and
 propagate the prediction of a time difference away from the
 word. Bounded probes on the opposite side detect the energy
 edge even if the original word has divergent cutoff variance.
@@ -139,6 +152,17 @@ family. The integrated observation estimate below would suffice
 if established on this trajectory. The moving-cut estimate at
 antipodes alone does not imply it.
 
+**Local randomness.** A zero gap would produce persistent
+predictions. [Window averaging](window.md#1-a-finite-window-inequality)
+then constructs a particular additive function with order-one
+variance and arbitrarily small gradient energy in units of
+$\beta a^2$. A restricted Poincaré estimate for those functions
+would suffice. An alternative is the integrated observation
+bound of [window.md §4](window.md#4-a-direct-experiment-on-the-original-su2-links).
+This route avoids using the early scalar estimate from the
+two-slice approach. It still uses the same conditional
+fixed-pin reduction.
+
 **Two moving cuts.** Periodic reconstruction plus exact Wilson
 bridge identity or observation test → prove near loss on raw predictions at
 physical scale → obtain near contraction. In parallel prove
@@ -198,6 +222,8 @@ report used NumPy 2.3.5 and SciPy 1.17.0. See the scripts for
 the fixed seed, quadrature settings and rational checks.
 
 ```sh
+OPENBLAS_NUM_THREADS=1 python3 -B -W error check_patch.py
+OPENBLAS_NUM_THREADS=1 python3 -B -W error check_fixed_pin.py
 python3 -B -W error check_scalar.py
 python3 -B -W error check_early.py
 OPENBLAS_NUM_THREADS=1 python3 -B -W error check_flow.py
