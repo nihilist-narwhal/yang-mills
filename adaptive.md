@@ -408,6 +408,8 @@ already present, or to treat a growing neighborhood as one
 query with controlled cost. The result here also does not
 address the information in the exceptional labels of sparse.md.
 
+[Block update](blocks.md) addresses touching neighborhoods at short scales and gives a dense-slice comparison test.
+
 Run `OPENBLAS_NUM_THREADS=1 python3 -B -W error check_adaptive.py`
 for a finite check of the recursion, a selection bias example,
 and the dispersed-sign obstruction. These are algebraic controls.

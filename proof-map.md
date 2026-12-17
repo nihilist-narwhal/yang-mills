@@ -410,6 +410,28 @@ and starts with private randomness independent of the field.
   exceptional labels use the field. Combining separately safe
   transcripts in the same field still requires proof.
 
+#### E9. One neighborhood and many successive shells
+
+[Joint information in a block](blocks.md) allows nearby readings
+in the history. It sums over all inner color-invariant tests.
+
+* 🟢 In SU(2), for $k\ll R$, $R\le\lfloor\beta^{1/10}\rfloor/32$,
+  a $k$-cube of raw links shares at most
+  $C[(k/R)^8+R^4\log\beta/\lfloor\beta^{1/10}\rfloor]$ nats
+  with the exterior of the concentric $4R$-cube under the
+  hypotheses there. Nearby readings cost an additional
+  $O(R^3/(\beta\sigma)^2)$. Charge a touching family once if it
+  fits inside the inner cube.
+* 🟢 In a massless three-color Gaussian curl model, the information
+  from a dense noisy slice about a distant field is
+  $O_\epsilon(N^{-5+\epsilon})$. The argument conditions on the
+  actual earlier answers and uses successive shell contractions.
+* 🔴 On Wilson, the information bound alone does not control
+  maximal correlation. A sufficient test for dense invisibility
+  is a product of conditional shell contractions decaying faster
+  than $N^{-3/2}$ with the history exceptions controlled as in
+  (7) there. A physical mass gap would require a further argument.
+
 ### B. Compare successive net losses directly
 
 In [bridge.md §5](bridge.md#5-moving-both-cuts-avoids-the-short-arc-norm)

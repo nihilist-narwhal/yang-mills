@@ -1,6 +1,6 @@
 # Yang–Mills reconnaissance from the 3D Ising campaign
 
-[Proof map](proof-map.md) · [Eight-page visual guide (PDF)](proof-map.pdf) · [Official problem](https://www.claymath.org/wp-content/uploads/2022/06/yangmills.pdf#page=6)
+[Proof map](proof-map.md) · [Nine-page visual guide (PDF)](proof-map.pdf) · [Official problem](https://www.claymath.org/wp-content/uploads/2022/06/yangmills.pdf#page=6)
 
 [Seven stress tests](walls.md) · [Gapless controls](controls-gapless.md) · [Shared boundary and color singlets](tensor.md)
 
@@ -27,6 +27,8 @@ Numerical checks alone cannot turn a result green.
 | [Length-six reconstruction of the spatial orbit](relative.md#1-a-length-six-generating-set-up-to-the-center) | 🟢 Almost surely up to three winding signs on a finite SU(2) spatial torus |
 | [Cost of the relative winding signs](relative.md#3-spending-the-three-bits-once) | 🟢 Finite entropy bound averaged over the position of the pin |
 | [Gap test from local relative data](relative.md#4-the-gap-test-can-use-only-the-short-loop-arrays) | 🟡 Same spectral rate under the stated hypotheses, including bounded invariant witnesses |
+| [Information in a complete block](blocks.md) | 🟢 Finite Wilson bound with noisy neighboring history in a short scale range |
+| [Dense slice with all previous readings](blocks.md#4-a-test-that-would-cover-the-dense-slice) | 🟢 Gaussian curl comparison. 🔴 Wilson shell contraction open |
 | [Adaptive separated measurements](adaptive.md) | 🟢 Finite Wilson bound by number actually read. 🟡 Larger query budgets require smooth-stencil replication |
 | [Scattered groups of requested traces](sparse.md) | 🟢 Sparse sampling representation for Wilson. 🔴 Comparing joint conditional laws open |
 | [Handedness in a noisy block](noise-loops.md) | 🟢 SU(2) Wilson threshold in a small power range of block radii |
@@ -41,7 +43,14 @@ Numerical checks alone cannot turn a result green.
 | [Far-boundary recovery estimate](bridge.md#5-moving-both-cuts-avoids-the-short-arc-norm) | 🔴 Open on the moving-cut route only |
 | Four-dimensional Yang–Mills mass gap | 🔴 Open |
 
-**Latest test.** [Can earlier answers unlock a distant reading?](adaptive.md)
+**Latest test.** [Count touching neighborhoods once](blocks.md).
+For SU(2) a growing cube, including all its links, has a bound
+on information shared with the exterior. It survives nearby noisy
+readings in a limited scale range. A shell argument covers a whole
+dense slice for a massless comparison law. Extending that argument
+to the interacting Wilson posterior remains open.
+
+**Adaptive questions.** [Can earlier answers unlock a distant reading?](adaptive.md)
 Compare an adaptive observer on a single lattice with one who
 receives answers from a fresh lattice at every step. Replacing
 the earliest answers first gives a Wilson bound independent of
