@@ -1,10 +1,10 @@
 # Yang–Mills reconnaissance from the 3D Ising campaign
 
-[Proof map](proof-map.md) · [Four-page visual guide (PDF)](proof-map.pdf) · [Official problem](https://www.claymath.org/wp-content/uploads/2022/06/yangmills.pdf#page=6)
+[Proof map](proof-map.md) · [Five-page visual guide (PDF)](proof-map.pdf) · [Official problem](https://www.claymath.org/wp-content/uploads/2022/06/yangmills.pdf#page=6)
 
 [Seven stress tests](walls.md) · [Gapless controls](controls-gapless.md) · [Shared boundary and color singlets](tensor.md)
 
-[Combined gapless experiment](joint.md) · [Nonlinear SU(2) path selection](rotations.md)
+[Relative orientations and short-loop reconstruction](relative.md) · [Combined gapless experiment](joint.md) · [Nonlinear SU(2) path selection](rotations.md)
 
 ## Proof status
 
@@ -24,6 +24,9 @@ Numerical checks alone cannot turn a result green.
 | [Overlapping paths through narrow sections](walls.md#6-arbitrarily-many-paths-through-narrow-sections) | 🟢 Finite SU(2) Wilson estimate for the specified crossing classes |
 | [Nonlinear choice of one ordered transport](rotations.md) | 🟢 Finite SU(2) Wilson estimate conditional on the relative links, with the section restrictions stated there |
 | [Joint mixing of two selected transports](rotations.md#4-two-ordered-products-with-repeated-differences) | 🟢 Finite SU(2) estimate for the specified section and rotation conditions. High probability for distinct parallel selections of bounded width |
+| [Length-six reconstruction of the spatial orbit](relative.md#1-a-length-six-generating-set-up-to-the-center) | 🟢 Almost surely up to three winding signs on a finite SU(2) spatial torus |
+| [Cost of the relative winding signs](relative.md#3-spending-the-three-bits-once) | 🟢 Finite entropy bound averaged over the position of the pin |
+| [Gap test from local relative data](relative.md#4-the-gap-test-can-use-only-the-short-loop-arrays) | 🟡 Same spectral rate under the stated hypotheses, including bounded invariant witnesses |
 | [Joint gapless control](joint.md) | 🟢 Comparison model only. No Wilson conclusion |
 | [Local sums and separated products](walls.md#7a-different-scales-in-the-same-product) | 🟡 Conditional on ultraviolet estimates and bounded approximations |
 | [Centered pair across one boundary](tensor.md#3-a-finite-wilson-transfer-with-a-scale-cutoff) | 🟢 Finite SU(2) Wilson comparison with a small scale range and explicit error |
@@ -33,6 +36,16 @@ Numerical checks alone cannot turn a result green.
 | [Remaining integrated information bound](flow.md#6-a-scale-by-scale-diagnostic) | 🔴 Open |
 | [Far-boundary recovery estimate](bridge.md#5-moving-both-cuts-avoids-the-short-arc-norm) | 🔴 Open on the moving-cut route only |
 | Four-dimensional Yang–Mills mass gap | 🔴 Open |
+
+**Where the signal could hide.** [Relative orientations](relative.md)
+on overlapping sets of five spatial routes give traces of
+length four and six. Taken together, they reconstruct the
+SU(2) spatial slice almost surely up to three signs. Under
+the fixed-pin hypotheses with invariant witnesses, the
+spectral rate is accessible from these arrays alone at two
+cuts, averaging where the remote pin is placed. The remaining
+difficulty is controlling arbitrary functions of all those
+readings. Bounding the length of each loop cannot do it.
 
 **Current lead.** A persistent signal would have to survive
 [averaging across a physical window](window.md). Independent
@@ -52,9 +65,8 @@ For the Wilson action [continuous rotations](rotations.md)
 suppress this strategy when each section passes a single
 ordered group element with the stated equivariance. The [two-path extension](rotations.md#5-actual-parallel-choices-in-bounded-wilson-sections)
 also controls distinct choices through bounded sections with
-high probability. The relative labels used to select the paths
-are still exposed. Their contribution to a persistent prediction
-remains open.
+high probability. The local reconstruction result uses overlapping labels
+in all directions. A single strip need not have this property.
 
 **What remains after the tests.** [The section estimate](walls.md#6-arbitrarily-many-paths-through-narrow-sections)
 limits how much information a sum of overlapping paths can
@@ -262,6 +274,7 @@ Regenerate the PDF with `python3 -B make_proof_map.py` using
 ReportLab and the system DejaVu fonts.
 
 ```sh
+OPENBLAS_NUM_THREADS=1 python3 -B -W error check_relative.py
 OPENBLAS_NUM_THREADS=1 python3 -B -W error check_joint.py
 python3 -B -W error check_horizon.py
 OPENBLAS_NUM_THREADS=1 python3 -B -W error check_tensor.py

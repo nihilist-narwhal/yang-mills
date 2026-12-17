@@ -325,6 +325,32 @@ all polynomial readings through degree nine.
   rotation exactly. A general argument must also control the
   information in the labels and supply a physical decay rate.
 
+#### E5. What the relative labels contain
+
+[Reconstruction and its entropy cost](relative.md) change the
+interpretation of E4. At each spatial edge take the direct
+route and its four length-three detours. Record only their
+pairwise quaternion inner products. This uses square traces
+and six-link traces only.
+
+* 🟢 Across all three spatial directions, overlapping local
+  frames recover the generic slice orbit up to three center
+  winding signs. At a fixed pair of cuts the possible correction
+  to screening has conditional rank at most seven.
+* 🟢 For bounded invariant probes supported in a prefix of
+  $k$ steps, the mean squared prediction loss from omitting the
+  signs, averaged over $m$ successive remote cut positions, is
+  at most $16\log(8)\|A\|_\infty^2 k/m$.
+* 🟡 Under the fixed-pin assumptions with invariant bounded
+  approximations, a pin chosen uniformly in the remote half of
+  the forward semicircle and then held fixed gives the same
+  spectral rate from just the short-loop arrays. At logarithmic
+  running, sufficiently fine polynomial rounding suffices.
+* 🔴 The resulting functions of the arrays can involve every
+  site. The estimates give neither a microscopic step loss
+  nor a common positive rate. A natural next test is to quantify
+  how much precision this global decoder actually requires.
+
 ### B. Compare successive net losses directly
 
 In [bridge.md §5](bridge.md#5-moving-both-cuts-avoids-the-short-arc-norm)
