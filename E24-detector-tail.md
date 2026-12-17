@@ -78,6 +78,31 @@ include all higher harmonics and any invisible orientation data.
 This identity uses the actual conditional law. Randomizing those
 angles uniformly without checking that law can give a wrong answer.
 
+### The thermal choice is within a factor of two
+
+There is little to lose by using this reference even when an
+excellent unknown vacuum reference exists. Work in the thermal
+coordinates of this section. Given $t$, put $u_y=K(\cdot,y)/
+\sqrt{\rho(y,y)}$ in original near coordinates and define
+$A_t=E[|u_y\rangle\langle u_y|\mid t]$. It has trace one. A different
+positive reference on the far slice retains one unit amplitude
+direction per fiber, with squared retained norm at most
+$\lambda_{\max}(A_t)$ per unit thermal mass. Indeed for a conditional
+unit weight $h(y)$ this norm is $\|E[h(y)u_y\mid t]\|^2$, bounded
+by the largest eigenvalue by duality and Cauchy–Schwarz. The marginal
+weight assigned to $t$ by the reference cancels upon normalization
+of the direction. Independent conditional draws satisfy
+$0\le\langle u_y,u_{y'}\rangle\le1$. Thus
+$
+ 1-\|E[u_y\mid t]\|^2
+ \le 1-\operatorname{Tr}(A_t^2)
+ \le 2(1-\lambda_{\max}(A_t)).
+$
+After averaging, $\tau_{\rm thermal}\le 2\tau_{\rm ref}$ for **any**
+such reference, including the vacuum. Positivity of the original
+kernel matters in the first inequality. This comparison concerns
+the projection error, not the optimal classifier's error.
+
 ## 3. A volume-independent certificate in the Gaussian cube
 
 Use the vacuum probability reference of E23. Retain all color
