@@ -1,0 +1,31 @@
+analytic Hessian matches finite differences
+
+[pi-flux] d=2: lambda_min = -2.000000  (conjecture: -2)
+  min over random directions of lambda_min + d, by eps: {0.2: np.float64(0.041388), 0.1: np.float64(0.009452), 0.05: np.float64(0.003168), 0.025: np.float64(0.00067)}
+  ratio to eps^2: {0.2: np.float64(1.0347), 0.1: np.float64(0.9452), 0.05: np.float64(1.2673), 0.025: np.float64(1.0726)}
+
+[pi-flux] d=3: lambda_min = -3.000000  (conjecture: -3)
+  min over random directions of lambda_min + d, by eps: {0.2: np.float64(0.095082), 0.1: np.float64(0.024879), 0.05: np.float64(0.005471), 0.025: np.float64(0.001546)}
+  ratio to eps^2: {0.2: np.float64(2.377), 0.1: np.float64(2.4879), 0.05: np.float64(2.1883), 0.025: np.float64(2.4729)}
+
+[pi-flux] d=4: lambda_min = -4.000000  (conjecture: -4)
+  min over random directions of lambda_min + d, by eps: {0.2: np.float64(0.152001), 0.1: np.float64(0.039974), 0.05: np.float64(0.009914), 0.025: np.float64(0.002664)}
+  ratio to eps^2: {0.2: np.float64(3.8), 0.1: np.float64(3.9974), 0.05: np.float64(3.9658), 0.025: np.float64(4.2629)}
+
+[Abelian uniform flux, d=3, L=4, 4096 flux triples, 84s]
+  flux numbers (8, 8, 0): lambda_min = -3.000000
+  flux numbers (8, 8, 8): lambda_min = -3.000000
+  flux numbers (8, 8, 4): lambda_min = -3.000000
+  flux numbers (8, 12, 8): lambda_min = -3.000000
+  flux numbers (8, 13, 8): lambda_min = -3.000000
+
+[Q8 random configurations, d=3, L=4, 300 samples] min lambda_min = -1.965209
+[anneal d=3 L=4 from Haar           3000 steps, 70s] best lambda_min = -2.284409  (bound -d = -3)
+[anneal d=3 L=4 from pi-flux+noise  3000 steps, 70s] best lambda_min = -2.742722  (bound -d = -3)
+[anneal d=3 L=4 from Q8             3000 steps, 71s] best lambda_min = -2.265109  (bound -d = -3)
+[anneal d=3 L=6 from Haar           250 steps, 180s] best lambda_min = -1.863378  (bound -d = -3)
+[anneal d=3 L=6 from pi-flux+noise  250 steps, 177s] best lambda_min = -2.752632  (bound -d = -3)
+[anneal d=3 L=6 from Q8             250 steps, 181s] best lambda_min = -1.813852  (bound -d = -3)
+[anneal d=4 L=4 from Haar           100 steps, 282s] best lambda_min = -2.110877  (bound -d = -4)
+[anneal d=4 L=4 from pi-flux+noise  100 steps, 292s] best lambda_min = -3.646176  (bound -d = -4)
+[anneal d=4 L=4 from Q8             100 steps, 288s] best lambda_min = -2.171231  (bound -d = -4)

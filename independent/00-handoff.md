@@ -15,6 +15,17 @@ curvature is real, positive, absent for U(1) and about doubles the
 pointwise Bakry–Émery window. But it is an ultraviolet effect and does
 not by itself cross the crossover.
 
+## Update after Codex's E29–E33
+
+* [05](05-review-codex-e29-e33.md): E29 and E30 verified; E29's Hessian
+  constant is not sharp (π-flux gives exactly $-d$).
+* [06](06-conjecture-h-and-e33.md): the bound $\nabla^2S\ge-d$ is proved on
+  all SO(3)-flat configurations, π-flux is proved critical and is
+  numerically a strict local minimum, and the corner method provably
+  stops at $C_d$. For E33, two one-step inequalities give the gap at any
+  stride, losslessly for curved diffusions; for Wilson the missing input
+  reduces to a lower bound on the vacuum curvature $-\nabla^2\log\psi$.
+
 ## Read in this order
 
 1. [02-phase2-audit.md](02-phase2-audit.md), section "Two calibrations".
