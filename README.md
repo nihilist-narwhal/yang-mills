@@ -245,6 +245,7 @@ Regenerate the PDF with `python3 -B make_proof_map.py` using
 ReportLab and the system DejaVu fonts.
 
 ```sh
+python3 -B -W error check_horizon.py
 OPENBLAS_NUM_THREADS=1 python3 -B -W error check_tensor.py
 OPENBLAS_NUM_THREADS=1 python3 -B -W error check_walls.py
 OPENBLAS_NUM_THREADS=1 python3 -B -W error check_patch.py

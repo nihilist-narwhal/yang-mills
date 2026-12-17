@@ -183,6 +183,12 @@ This is a spectral counterexample, with no claim to be a gauge
 theory. The diagonal decay test in §2 avoids cross terms by
 requiring arbitrarily late times.
 
+**A finite-time obstruction.** In [an exact spectral control](horizon.md)
+a gapless channel and a gapped one agree at all integer times
+through 25 if the vacuum weight is unknown. The first mixed
+test rejecting the proposed gap uses time 26. Consecutive
+ratios need time 42. The examples concern transfer data only.
+
 **An exact scalar alternative.** In a separable physical space,
 choose a total sequence $v_i$ and any positive weights with
 $\sum w_i\|v_i\|^2<\infty$. Define
