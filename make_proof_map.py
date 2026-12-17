@@ -38,7 +38,7 @@ def link(x,y,s,url):
 def page(n,title,subt):
     box(0,0,W,H,bg)
     txt(36,34,'MATHEMATICAL PHYSICS     /     YANG–MILLS',9,'M',teal)
-    txt(624,34,'PROOF MAP     %02d / 13'%n,9,'M',sub,'r')
+    txt(624,34,'PROOF MAP     %02d / 14'%n,9,'M',sub,'r')
     ln(36,45,624,45)
     txt(36,87,title,28,'S')
     txt(36,112,subt,11,'R',sub,width=588)
@@ -551,5 +551,43 @@ row(52,711,['Can any starting exterior keep the expected end correlation high af
 link(36,819,'Corner construction',research+'corner.md')
 link(235,819,'Boundary sweep',research+'collar.md')
 link(460,819,'Finite checks',research+'check_collar.py')
+c.showPage()
+page(14,'What survives a color rotation?',
+     'Probabilistic gap route   /   Measure how well opposite ends of a box can predict each other.')
+box(36,136,588,86,ink,8)
+txt(52,159,'THE TEST AT FIXED LATTICE SIZE',10,'B','#89DAD0')
+row(52,182,['A sparse boundary refresh disrupts a common color direction on the faces.',
+            'A collective fluctuation can still transmit its size, even if we discard its direction.'],553,10.8,17,white)
+cap(258,'01     THE OVERLAP TEST')
+badge(618,258,'ESTABLISHED')
+txt(52,290,'Successive limits with child fraction 9 / 16',11,'B',ink)
+for j,(label,value,color) in enumerate([('One component',.565923,teal),('Squared length',.320269,teal),
+                                        ('Required ceiling',.15625,ochre)]):
+    y=320+34*j
+    txt(52,y+3,label,10,'R',ink)
+    box(170,y-8,620*value,14,color,2)
+    txt(600,y+3,'%.5f'%value,10,'M',ink,'r')
+row(52,425,['The teal bars are lower bounds. Take weak coupling first in each fixed lattice box,',
+            'then increase the box size. In this order even changing the symmetric overlap',
+            'cannot rescue the uniform test. The physical limit changes both scales together.'],550,10.6,17)
+cap(503,'02     WHICH BOUNDARIES MATTER?')
+badge(618,503,'CONDITIONAL')
+box(36,521,588,141,white,8)
+row(52,549,['At equilibrium, condition on an event with high average end correlation. How',
+            'often does a sweep of the boundary patches take the field out of that event?',
+            'Two 400-spin controls look equally bad from an all-positive start.'],555,10.8,17,ink)
+txt(52,621,'Independent spins',10,'B',ink)
+txt(52,644,'99.38% exit',13,'B',teal)
+txt(326,621,'Tilted mean-field model',10,'B',ink)
+txt(326,644,'3.54 × 10⁻¹⁷ exit probability',13,'B',ochre)
+box(36,689,588,99,'#F4EAD5',7)
+txt(52,713,'First test the ordinary Wilson mean',12,'B',ochre)
+badge(609,713,'OPEN')
+row(52,736,['If the mean misses the threshold at physical sizes, the whole space is a trap.',
+            'If it passes, a sufficient exit bound for all high-correlation events would give',
+            'the gap under the reconstruction and approximation assumptions.'],555,10.5,17,ink)
+link(36,823,'Surface calculation',research+'surface.md')
+link(234,823,'Exit criterion',research+'escape.md')
+link(457,823,'Finite controls',research+'check_escape.py')
 c.showPage()
 c.save()

@@ -522,6 +522,25 @@ in the history. It sums over all inner color-invariant tests.
   data remains open. Small unconditional probabilities alone
   do not resolve it.
 
+#### E14. Does a collective signal need a common color direction?
+
+* 🟢 [Surface test](surface.md). After a sparse exterior refresh,
+  sitewise rotations with nonzero imaginary parts on the faces
+  must pay a quantitative field mismatch with high probability.
+  Ordinary SU(2) exteriors still transmit a scalar signal above
+  the E13 threshold when weak coupling is taken first at fixed
+  lattice size. Every symmetric split fails the common-bound
+  test in this order of limits.
+* 🟡 [Exit criterion](escape.md). It suffices to bound the exit
+  probability of every exterior event with high mean correlation
+  from below by a constant times the inverse size ratio to a
+  power strictly below 3/2, with one surface sweep and the E12
+  assumptions. Some poor starting states can persist.
+* 🔴 First bound the equilibrium mean on the physical trajectory.
+  If this fails, even the whole space defeats the exit criterion.
+  If it passes, look for a persistent subevent. A successful
+  inference about the gap still requires continuum reconstruction.
+
 ### B. Compare successive net losses directly
 
 In [bridge.md §5](bridge.md#5-moving-both-cuts-avoids-the-short-arc-norm)
