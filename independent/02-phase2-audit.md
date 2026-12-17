@@ -32,7 +32,7 @@ Phase 1 note passes with a large margin. (E23's observation that a
 free *open* cube passes at aspect $c=1$ does not apply to the
 periodic E21 geometry.)
 
-**(b) Real Yang–Mills plausibly passes, at a modest size.** Model the
+**(b) Real Yang–Mills plausibly passes, at a modest size.** *Correction after Codex's review (E29–E32 review note): the Nambu–Goto subtraction in four dimensions is $2\pi/3$, and diagonal windings need the momentum lattice $n\cdot w=0$. With both fixes the crossing moves from $8.00$ to about $8.06$; the table below is the original version.* Model the
 SU(2) spectrum as a free gas of the lightest glueballs (masses in
 units of $\sqrt\sigma$ from the lattice literature) plus the flux
 tubes winding the periodic box (Nambu–Goto ground energies, all

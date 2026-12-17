@@ -50,16 +50,22 @@ def log_z_gas(t, side, nmax):
         for n in itertools.product(range(-nmax, nmax + 1), repeat=3):
             e = math.sqrt(m * m + k * k * (n[0] ** 2 + n[1] ** 2 + n[2] ** 2))
             total -= g * math.log1p(-math.exp(-t * e))
-    # torelons: flux winding along a lattice direction of length side*|w|,
-    # Nambu-Goto ground energy, transverse momenta only
-    for w, count in (((1, 0, 0), 3), ((1, 1, 0), 6), ((1, 1, 1), 4)):
+    # torelons: flux winding along w of length side*|w|. Nambu-Goto closed
+    # ground state in D = 4: E0^2 = (sigma l)^2 - pi sigma (D-2)/3, i.e. the
+    # subtraction is 2 pi / 3 (corrected after Codex's review; the first
+    # version used pi/3). Momenta n in Z^3 with n . w = 0 (also per review).
+    windings = [w for w in itertools.product((-1, 0, 1), repeat=3)
+                if w != (0, 0, 0) and next(c for c in w if c != 0) == 1]
+    for w in windings:  # 13 unoriented directions
         length = side * math.sqrt(sum(c * c for c in w))
-        e0sq = length ** 2 - math.pi / 3  # sigma = 1
+        e0sq = length ** 2 - 2 * math.pi / 3  # sigma = 1
         if e0sq <= 0:
             return math.inf  # Hagedorn-like breakdown: box too small for this model
-        for n in itertools.product(range(-nmax, nmax + 1), repeat=2):
-            e = math.sqrt(e0sq + k * k * (n[0] ** 2 + n[1] ** 2))
-            total -= count * math.log1p(-math.exp(-t * e))
+        for n in itertools.product(range(-nmax, nmax + 1), repeat=3):
+            if n[0] * w[0] + n[1] * w[1] + n[2] * w[2] != 0:
+                continue
+            e = math.sqrt(e0sq + k * k * (n[0] ** 2 + n[1] ** 2 + n[2] ** 2))
+            total -= math.log1p(-math.exp(-t * e))
     return total
 
 
