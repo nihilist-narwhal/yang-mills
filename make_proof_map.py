@@ -38,7 +38,7 @@ def link(x,y,s,url):
 def page(n,title,subt):
     box(0,0,W,H,bg)
     txt(36,34,'MATHEMATICAL PHYSICS     /     YANG–MILLS',9,'M',teal)
-    txt(624,34,'PROOF MAP     %02d / 11'%n,9,'M',sub,'r')
+    txt(624,34,'PROOF MAP     %02d / 12'%n,9,'M',sub,'r')
     ln(36,45,624,45)
     txt(36,87,title,28,'S')
     txt(36,112,subt,11,'R',sub,width=588)
@@ -457,5 +457,49 @@ row(52,726,['Under the fixed-pin assumptions, a zero gap forces a high overlap s
 link(36,819,'Whole-box argument',research+'redraw.md')
 link(253,819,'Exterior color',research+'anchor.md')
 link(472,819,'Finite checks',research+'check_redraw.py')
+c.showPage()
+
+page(12,'Which disagreements matter?',
+     'Three tests separate microscopic differences from the transmission of a slow physical signal.')
+box(36,133,588,75,ink,8)
+txt(52,155,'01     COUNTING ANY DISAGREEMENT',9,'B','#89DAD0')
+row(52,177,['Two coupled redraws can still differ on many gauge-invariant readings near a face.',
+            'The affected collar shrinks in physical units. A mismatch alone says little about mass.'],555,10.6,16,white)
+cap(241,'02     CHANGE A DISTANT COLOR REFERENCE')
+badge(620,241,'ESTABLISHED')
+box(36,258,588,110,pale,8)
+for j in range(4):
+    for i in range(7):
+        color=ochre if i==0 and j==1 else (teal if i in (4,6) and j in (0,2) else '#C7DCD9')
+        box(55+i*19,278+j*19,15,15,color,2)
+row(218,282,['For a slow signal, the effect of redrawing the gold',
+            'box changes little when distant, separated boxes',
+            'are redrawn. This limits thin color transports. A',
+            'direction encoded across many regions may survive.'],385,10.7,17,ink)
+cap(407,'03     ALTERNATE BETWEEN THE TWO ENDS')
+badge(620,407,'COMPARISON')
+row(36,433,['Draw the right end given the left, then the left given the right. Closing a cycle of',
+            'these conditional draws suppresses weak channels in a bound on correlation.'],588,11,17)
+box(36,479,588,167,white,7)
+txt(52,501,'Three-color Gaussian test',11,'B',ink)
+txt(602,501,'128 sites per direction  /  mass × side = 16',9,'R',sub,'r')
+for j,(label,value) in enumerate([('Two rounds',.253513),('Four rounds',.143607),('Exact maximum',.106341)]):
+    y=527+j*30
+    txt(52,y+4,label,10,'R',ink)
+    box(177,y-7,value*1410,14,teal if j<2 else sub,2)
+    txt(602,y+4,'%.3f'%value,10,'M',ink,'r')
+mark=177+1410*5/32
+ln(mark,511,mark,606,red,1.5)
+txt(mark,625,'5 / 32',9,'B',red,'c')
+box(36,674,588,116,'#F4EAD5',7)
+txt(52,699,'Can the cycle bound hold for physical Wilson boxes?',12,'B',ochre)
+badge(609,699,'OPEN')
+row(52,724,['Uniform control on a finite list of rectangles would avoid the infinite update-time',
+            'integral. This asks for control even on rare exteriors. The alternative is to swap',
+            'only the target predictions and estimate their weighted rejections, including at',
+            'late times. Neither Wilson estimate has been established.'],555,10.6,16,ink)
+link(36,819,'Disagreement',research+'disagreement.md')
+link(227,819,'Color sensitivity',research+'scramble.md')
+link(452,819,'Replica cycles',research+'replica.md')
 c.showPage()
 c.save()

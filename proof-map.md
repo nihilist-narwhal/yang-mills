@@ -21,6 +21,8 @@ flowchart TD
     R["Uniform exponential decay on a total family"] <--> E
     P["Energy coercivity off the vacuum"] <--> E
     K["Fixed pin, uniform positive long-time loss"] <--> E
+    CY["Uniform conditional replica cycles on a finite list of shapes"] --> BG["Unpinned block gap and separated-support contraction"]
+    BG --> R
     U["Whole-box end overlaps or integrated two-copy loss"] --> K
     J["Observation cost along the fixed-pin path"] --> K
     Z["Conditional box gap above threshold at one physical size"] --> W
@@ -475,6 +477,28 @@ in the history. It sums over all inner color-invariant tests.
   the end overlap from below to above $5/32$ for the same singlet.
 * 🔴 The averaged bound for the actual target remains open.
   The integrated version must control late update times.
+
+#### E12. Three tests of the whole-box route
+
+1. 🟢 [Disagreement](disagreement.md). Coupling the next update
+   optimally still leaves a positive density of different
+   gauge-invariant readings near a face in the stated SU(2)
+   experiment. These distances vanish in physical units.
+2. 🟢 [Color sensitivity](scramble.md). The mixed change caused
+   by two distant redraws has a bounded truncated second spatial
+   moment for a slow response. One may redraw an entire separated
+   mask at small relative cost. This excludes dependence on
+   certain thin remote color transports. A redundant reference
+   across many regions is still possible.
+3. 🟢 [Replica exchange and cycles](replica.md). Swapping only
+   the two scalar predictions reduces the weighted rejection
+   cost. Alternating end draws give a finite upper bound on
+   maximal correlation via a normalized cycle integral.
+   🟡 A uniform bound on a finite list would give an unpinned
+   block gap and exponential decay on bounded words, implying
+   the physical gap with the approximation and reconstruction
+   inputs. 🔴 The uniform bound, including rare exteriors, is
+   open. The weaker integrated swap test retains the E11 tail.
 
 ### B. Compare successive net losses directly
 
