@@ -38,7 +38,7 @@ def link(x,y,s,url):
 def page(n,title,subt):
     box(0,0,W,H,bg)
     txt(36,34,'MATHEMATICAL PHYSICS     /     YANG–MILLS',9,'M',teal)
-    txt(624,34,'PROOF MAP     %02d / 15'%n,9,'M',sub,'r')
+    txt(624,34,'PROOF MAP     %02d / 16'%n,9,'M',sub,'r')
     ln(36,45,624,45)
     txt(36,87,title,28,'S')
     txt(36,112,subt,11,'R',sub,width=588)
@@ -624,5 +624,41 @@ row(52,736,['Static Gaussian comparison at L = 128. Internal fluctuations reduce
 link(36,823,'One-site proof',research+'valley.md')
 link(228,823,'Spatial calculation',research+'holonomy.md')
 link(460,823,'Transfer check',research+'check_valley.py')
+c.showPage()
+page(16,'How long does size remember?',
+     'A physical slice reading can retain delayed responses after hidden variables are integrated out.')
+box(36,136,588,88,ink,8)
+txt(52,160,'A SIGN CHECK AT SEPARATED TIMES',10,'B','#89DAD0')
+row(52,184,['From lag two onward the one-loop background gives positive action coefficients.',
+            'The inverse covariance of a physical reading has nonpositive ones. Changing',
+            'only the nearest-neighbor coupling cannot make these tails agree.'],550,10.5,16,white)
+cap(260,'01     KEEP TRACK OF DELAYS')
+badge(617,260,'ESTABLISHED')
+row(52,286,['Turn the negative coefficients into positive weights. The spectral test counts',
+            'every delay, giving long delays more weight. A small slow component can',
+            'determine the decay rate even when it barely affects short measurements.'],548,10.7,17)
+box(36,351,588,225,pale,8)
+txt(52,377,'Size of one SU(2) loop in the two-loop model',12,'B',ink)
+txt(52,397,'Numerical rate per time step at β = 1024. The first-lag estimate retains the static response.',10,'R',sub)
+for i,(label,value,col) in enumerate([('First lag only',.214798,ochre),('Full transfer',.192383,teal)]):
+    y=433+i*34
+    txt(52,y+4,label,10,'B',ink)
+    box(163,y-8,1570*value,15,col,2)
+    txt(600,y+4,'%.4f'%value,11,'M',ink,'r')
+txt(52,509,'The first-lag estimate is about 12% too high.',11,'B',ink)
+row(52,532,['The reduced-model proof shows that some delays grow in proportion to the',
+            'signal lifetime. No fixed number of time steps captures the full weighted sum.'],550,10.5,16)
+cap(617,'02     THE PHYSICAL GAP TEST')
+badge(617,617,'CONDITIONAL')
+row(52,645,['After reconstruction, a common exponential rate passing the positive sum test',
+            'on a total family gives a mass gap. The converse holds for every smaller rate.'],550,10.7,17)
+box(36,698,588,83,'#F4EAD5',7)
+txt(52,722,'What would move the proof forward?',11,'B',ochre)
+badge(610,722,'OPEN')
+row(52,745,['Bound the unmeasured tail in a spatially extended Wilson model, or keep enough',
+            'of the hidden variables to estimate that tail uniformly as the volume grows.'],543,10.3,16,ink)
+link(36,823,'Background sign',research+'response.md')
+link(229,823,'Positive sum test',research+'memory.md')
+link(453,823,'Delayed response',research+'delayed.md')
 c.showPage()
 c.save()

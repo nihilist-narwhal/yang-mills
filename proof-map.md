@@ -19,6 +19,7 @@ flowchart TD
     H --> E["Prove any one equivalent gap criterion"]
     T["Three-time positivity on all finite word spans"] <--> E
     R["Uniform exponential decay on a total family"] <--> E
+    Y["Positive jump sum with one common exponent"] <--> R
     P["Energy coercivity off the vacuum"] <--> E
     K["Fixed pin, uniform positive long-time loss"] <--> E
     CY["Uniform conditional replica cycles on a finite list of shapes"] --> BG["Unpinned block gap and separated-support contraction"]
@@ -557,6 +558,25 @@ in the history. It sums over all inner color-invariant tests.
 * 🔴 Control the normalized transfer across many interacting
   spatial cells. Neither the homogeneous ansatz nor the static
   cost establishes a volume-independent rate or E14's criterion.
+
+#### E16. Which delays matter for a physical reading?
+
+* 🟢 [Dynamic background](response.md). At one loop in background
+  Feynman gauge the time-dependent coupling of the vector components
+  reverses the kinetic sign relative to two scalar waves. At lags of
+  two or more the quadratic action has positive coefficients.
+* 🟢 [Physical sign and positive sum](memory.md). A physical inverse
+  slice covariance has nonpositive coefficients away from time zero.
+  Their negatives define jump weights. No finite-range correction
+  can reconcile the two tails. 🟡 A common exponential tilt passing
+  the jump test on a total family is equivalent to a positive gap
+  in a reconstructed vacuum sector.
+* 🟢 [Delayed size response](delayed.md). On one SU(2) site,
+  a positive fraction of a tilted jump sum comes from delays
+  at least a fixed fraction of the inverse even-sector gap.
+  The proof uses the presence of multiple excitation energies.
+* 🔴 Bound the entire tail in a spatially extended physical model.
+  Passing the test on finitely many lags is insufficient.
 
 ### B. Compare successive net losses directly
 

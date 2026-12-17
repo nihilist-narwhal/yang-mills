@@ -4,7 +4,7 @@ from scipy.sparse.linalg import LinearOperator, eigsh
 from scipy.special import eval_gegenbauer, eval_legendre, ive, roots_legendre
 
 
-def model(beta, cutoff, points, interacting=True):
+def model(beta, cutoff, points, interacting=True, inspect=None):
     # q = (cos(theta), sin(theta) * axis). Midpoint nodes on (0, pi/2).
     # p even folds both center signs. Simultaneous conjugation leaves z=axis1.axis2.
     theta = (np.arange(points)+.5)*np.pi/(2*points)
@@ -58,6 +58,8 @@ def model(beta, cutoff, points, interacting=True):
     autocorr = v0@v/var
     gap = -np.log(values[0]/top)
     assert 0 < autocorr <= np.exp(-gap*lag)+1e-9
+    if inspect is not None:
+        inspect(transfer, top, u, vectors[:, 0], v0, var, gap)
     return gap, -np.log(top), autocorr
 
 
