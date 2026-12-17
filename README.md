@@ -1,12 +1,17 @@
 # Yang–Mills reconnaissance from the 3D Ising campaign
 
-**Latest result.** At the earliest observation precision on a
-fixed physical SU(2) volume, [only electric plaquette scalars
-can retain a nonvanishing signal](early.md). The angular part
-contributes at most order $Vt^4$ when this product is small,
-where $V$ counts spatial vertices and $t$ is the observation
-precision. A bound on small signed tilts of the electric
-plaquette energies would settle the scalar part. It is open.
+**Latest result, conditional on ultraviolet source estimates.**
+At fixed physical period the earliest noisy measurement of two
+adjacent SU(2) slices has vanishing predictive power. This includes
+the electric plaquette scalars. [The single-scale proof](scalar.md)
+derives a small signed-tilt bound from the November manuscript's
+source estimates. [The nested proof](nested.md) reaches unscaled
+precision $t=a^{3/4+\epsilon}$ for every fixed $0<\epsilon<1/4$.
+It uses the [angular and radial comparisons](early.md).
+It excludes a set of remote pins whose probability is smaller
+than every fixed power of the lattice spacing. Its effect on the
+specified cutoff words vanishes. We do not claim a bound for
+arbitrary exceptional pins or at the exponent $3/4$ itself.
 
 [Following the entire observation path](flow.md) gives an
 alternative to worst-case magnetic-field bounds. The estimate
@@ -15,8 +20,8 @@ open Wilson box at weak coupling, optimizing the input anew at
 every precision gives the same limiting cost as a single
 quadratic Gaussian mode. This fixed-box statement and the
 early-precision result have different volume regimes. Neither
-settles the full physical-volume problem. The two outstanding
-near-cut tests are in [§6](flow.md#6-a-scale-by-scale-diagnostic).
+settles the full physical-volume problem. The remaining near-cut test is the
+integrated cost beyond this early range. See [the two diagnostics](flow.md#6-a-scale-by-scale-diagnostic).
 
 **Near contraction.** [Revealing the sum of adjacent slices](observation.md)
 makes them independent at a finite observation precision.
@@ -96,7 +101,11 @@ bridge identity or observation test → prove near loss on raw predictions at
 physical scale → obtain near contraction. In parallel prove
 (9) on the same raw words → use (10) to subtract the full
 zero-energy projection in the limit → density gives a gap.
-The main risk is that the Poincaré constant grows too fast.
+On the observation route the first segment is controlled under
+the hypotheses in [scalar.md](scalar.md). What remains is an
+upper bound $\log(1/a)+O(1)$ on the cost of the rest of the
+path on sufficiently many steps, with constants giving a uniform
+physical contraction. The far recovery bound is independent.
 Compare the near loss to the conditional variance on increasing
 periods. A small far recovery alone passes a massless control.
 
@@ -146,6 +155,7 @@ report used NumPy 2.3.5 and SciPy 1.17.0. See the scripts for
 the fixed seed, quadrature settings and rational checks.
 
 ```sh
+python3 -B -W error check_scalar.py
 python3 -B -W error check_early.py
 OPENBLAS_NUM_THREADS=1 python3 -B -W error check_flow.py
 OPENBLAS_NUM_THREADS=1 python3 -B -W error check_near.py

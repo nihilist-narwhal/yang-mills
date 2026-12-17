@@ -1,5 +1,10 @@
 # At low precision, only electric plaquette scalars survive
 
+**Update.** [scalar.md](scalar.md) and [nested.md](nested.md)
+use a weaker tilt estimate with exceptional pins to control the
+radial channel under specified ultraviolet hypotheses. They do
+not require the all-pin version of (2) below.
+
 Consider the [early observation test](flow.md#6-a-scale-by-scale-diagnostic)
 on a simple cubic spatial graph with $V$ vertices, bounded degree
 and girth at least four (including a large periodic cube).
