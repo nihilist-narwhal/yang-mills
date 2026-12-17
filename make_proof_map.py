@@ -38,7 +38,7 @@ def link(x,y,s,url):
 def page(n,title,subt):
     box(0,0,W,H,bg)
     txt(36,34,'MATHEMATICAL PHYSICS     /     YANG–MILLS',9,'M',teal)
-    txt(624,34,'PROOF MAP     0%d / 06'%n,9,'M',sub,'r')
+    txt(624,34,'PROOF MAP     0%d / 07'%n,9,'M',sub,'r')
     ln(36,45,624,45)
     txt(36,87,title,28,'S')
     txt(36,112,subt,11,'R',sub,width=588)
@@ -260,5 +260,39 @@ badge(609,715,'OPEN')
 row(52,741,['A fixed physical region contains more and more lattice sites as the mesh shrinks.','Does any signal from a physical probe survive noise on all the short traces?','To establish a mass gap we would still need a common positive decay rate.'],555,10.8,16,ink)
 link(36,819,'Noise threshold and proof',base+'noise-loops.md')
 link(442,819,'Noisy decoder experiment',base+'check_noise_loops.py')
+c.showPage()
+
+page(7,'Which readings need the field?','A noisy short trace can often be drawn from a distribution shared by all nearly flat inputs.')
+box(36,133,588,72,ink,8)
+txt(52,154,'THE ORDER MATTERS',9,'B','#89DAD0')
+row(52,175,['First select the readings that still depend on the trace values. Then try to match','two possible fields on just those readings. Each group can use its own color frame.'],552,11,16,white)
+cap(234,'01     SMALL GROUPS ON THE WILSON TORUS')
+badge(620,234,'ESTABLISHED')
+box(36,250,220,147,pale,8)
+for j in range(6):
+    for i in range(10):
+        x,y=56+20*i,272+20*j
+        if i<9:ln(x,y,x+20,y,line,.5)
+        if j<5:ln(x,y,x,y+20,line,.5)
+        circle(x,y,1.4,sub)
+for i,j in [(0,1),(1,1),(1,2),(4,4),(6,0),(7,0),(8,3)]:
+    x,y=56+20*i,272+20*j
+    for dx,dy,ex,ey in [(0,0,20,0),(20,0,20,20),(20,20,0,20),(0,20,0,0)]:
+        ln(x+dx,y+dy,x+ex,y+ey,teal,2.2)
+txt(274,269,'The requested loops are sparse',13,'B',ink)
+row(274,293,['At fixed positive noise, large connected groups','become unlikely. The Gaussian split reproduces the','exact measurement law. Detecting exceptional','loops still uses the field. The selection itself can','carry information.'],347,10.9,17)
+txt(46,414,'Illustration of requested loops',9,'R',sub)
+cap(459,'02     WHY A SINGLE FRAME CAN MISLEAD')
+badge(620,459,'COMPARISON')
+row(36,484,['For independent isotropic link errors around a flat background, a global twist disappears','from every group that does not wrap the torus. Matching the same random errors in a','single fixed frame can instead give a growing total mismatch.'],588,11,17)
+cap(574,'03     A BIT SPREAD ACROSS THE GROUPS')
+badge(620,574,'CONTROL')
+row(36,598,['Choose distant signs whose product is the answer. Each small group is individually','uninformative. Repeating this pattern in many places allows even a noisy observer to','recover the answer. This constructed law has no Wilson dynamics.'],588,11,17)
+box(36,684,588,105,'#F4EAD5',7)
+txt(52,707,'The next question',12,'B',ochre)
+badge(609,707,'OPEN')
+row(52,732,['After reading the first groups, how much does a new group reveal about a distant','physical probe? A bound on the accumulated information, including the selection','labels, could settle visibility. The physical decay rate would still need proof.'],555,10.8,16,ink)
+link(36,819,'Sparse representation and proof',base+'sparse.md')
+link(429,819,'Frame and parity checks',base+'check_sparse.py')
 c.showPage()
 c.save()

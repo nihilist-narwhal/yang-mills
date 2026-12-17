@@ -370,6 +370,23 @@ per distinct trace. Write $r$ for a block radius in lattice steps.
   covariances with physical witnesses. A physical support can
   contain a diverging number of lattice sites.
 
+#### E7. Choose the color frames after selecting the readings
+
+[Scattered groups and the cost of matching them](sparse.md)
+give a way to test E6 without aligning the whole lattice.
+
+* 🟢 On the dyadic SU(2) Wilson torus, when $\beta\sigma\to\infty$,
+  an exact Gaussian split leaves small scattered groups of requested
+  traces. The labels include an exceptional-field test.
+* 🟢 In a comparison model with independent isotropic link errors,
+  each group can choose its own frame. Smooth backgrounds become
+  invisible at fixed noise. A separate model hides a bit across
+  distant groups even from every fixed-degree polynomial.
+* 🔴 For Wilson, compare the two joint measurement laws tilted
+  by opposite signs of a physical witness. Include selection costs
+  and condition on earlier readings. Controlling one group at a
+  time without that history would miss the dispersed bit.
+
 ### B. Compare successive net losses directly
 
 In [bridge.md §5](bridge.md#5-moving-both-cuts-avoids-the-short-arc-norm)
