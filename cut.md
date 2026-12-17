@@ -27,7 +27,7 @@ $$
 $$
 So even the two-step diagonal tests miss a positive term if
 the readings do not close. This is the boundary analogue of
-[the checkerboard test](../ising-conformal-invariance/cloud/20261215/panorama/routing/separator.md).
+[the checkerboard test](https://github.com/nihilist-narwhal/ising-conformal-invariance/blob/906033924b6936d5e676f4538d176eba37c28051/ising-conformal-invariance/cloud/20261215/panorama/routing/separator.md).
 A small norm on the compression alone cannot certify a gap.
 
 ## 2. A non-Abelian test on the cubic lattice

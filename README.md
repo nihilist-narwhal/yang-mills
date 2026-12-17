@@ -1,10 +1,26 @@
-# Yang–Mills reconnaissance from the 3D Ising campaign
+# Yang–Mills existence and mass gap research
 
 [Proof map](proof-map.md) · [Nine-page visual guide (PDF)](proof-map.pdf) · [Official problem](https://www.claymath.org/wp-content/uploads/2022/06/yangmills.pdf#page=6)
 
 [Seven stress tests](walls.md) · [Gapless controls](controls-gapless.md) · [Shared boundary and color singlets](tensor.md)
 
 [Relative orientations and short-loop reconstruction](relative.md) · [Combined gapless experiment](joint.md) · [Nonlinear SU(2) path selection](rotations.md)
+
+## Start here
+
+The mass gap is open. The [proof map](proof-map.md) tracks the
+logical dependencies. The [source assessment](sources.md) records
+which outside inputs have been checked. For the latest work, read
+[blocks.md](blocks.md), then [adaptive.md](adaptive.md) and
+[sparse.md](sparse.md). The immediate question is how much of a
+measured signal survives successive shells in the interacting
+Wilson law. The Gaussian control is massless.
+
+The first 18 commits reproduce the Yang–Mills directory of the
+[original research branch](https://github.com/nihilist-narwhal/ising-conformal-invariance/tree/906033924b6936d5e676f4538d176eba37c28051/yang-mills)
+at each revision through `9060339`. The commit IDs changed because
+the directory became the repository root. The earlier Ising notes
+are linked separately.
 
 ## Proof status
 
@@ -294,37 +310,31 @@ periods. A small far recovery alone passes a massless control.
    and observable-identification requirements. The $SU(2)$
    experiment is only a pilot.
 
-The closest earlier work of ours is [two-copy surgery](../ising-conformal-invariance/cloud/20261215/panorama/surgery.md),
-[conditional prediction](../ising-conformal-invariance/cloud/20261215/panorama/routing/noise.md)
-and [the hidden checkerboard interaction](../ising-conformal-invariance/cloud/20261215/panorama/routing/separator.md).
+The closest earlier work of ours is [two-copy surgery](https://github.com/nihilist-narwhal/ising-conformal-invariance/blob/906033924b6936d5e676f4538d176eba37c28051/ising-conformal-invariance/cloud/20261215/panorama/surgery.md),
+[conditional prediction](https://github.com/nihilist-narwhal/ising-conformal-invariance/blob/906033924b6936d5e676f4538d176eba37c28051/ising-conformal-invariance/cloud/20261215/panorama/routing/noise.md)
+and [the hidden checkerboard interaction](https://github.com/nihilist-narwhal/ising-conformal-invariance/blob/906033924b6936d5e676f4538d176eba37c28051/ising-conformal-invariance/cloud/20261215/panorama/routing/separator.md).
 Huang's most relevant sections are 15, 16 and 32. This project
 uses the algebra of sharing a cut across replicas. The Ising
 parity-switching inequalities have not been imported into gauge theory.
 
 ## Reproduce
 
-Run from this directory with Python 3, NumPy and SciPy. The
-report used NumPy 2.3.5 and SciPy 1.17.0. See the scripts for
-the fixed seed, quadrature settings and rational checks.
-Regenerate the PDF with `python3 -B make_proof_map.py` using
-ReportLab and the system DejaVu fonts.
+From the repository root, use Python 3. The recorded dependency
+versions are in [requirements.txt](requirements.txt). To run every
+finite check in a clean environment, use
 
 ```sh
-OPENBLAS_NUM_THREADS=1 python3 -B -W error check_relative.py
-OPENBLAS_NUM_THREADS=1 python3 -B -W error check_joint.py
-python3 -B -W error check_horizon.py
-OPENBLAS_NUM_THREADS=1 python3 -B -W error check_tensor.py
-OPENBLAS_NUM_THREADS=1 python3 -B -W error check_walls.py
-OPENBLAS_NUM_THREADS=1 python3 -B -W error check_patch.py
-OPENBLAS_NUM_THREADS=1 python3 -B -W error check_fixed_pin.py
-python3 -B -W error check_scalar.py
-python3 -B -W error check_early.py
-OPENBLAS_NUM_THREADS=1 python3 -B -W error check_flow.py
-OPENBLAS_NUM_THREADS=1 python3 -B -W error check_near.py
-OPENBLAS_NUM_THREADS=1 python3 -B -W error check_orbit.py
-python3 -B -W error check_bridge.py
-OPENBLAS_NUM_THREADS=1 python3 -B -W error check_plaquette.py
-python3 -B -W error check_cut.py
-OPENBLAS_NUM_THREADS=1 python3 -B -W error check_visibility.py
-python3 -B -W error cube.py --pairs 20000 --seed 3291
+python3 -m venv .venv
+. .venv/bin/activate
+python3 -m pip install -r requirements.txt
+export OPENBLAS_NUM_THREADS=1
+for check in check_*.py; do
+    python3 -B -W error "$check" || exit 1
+done
 ```
+
+These checks test calculations and examples. They do not certify
+the proofs or the external assumptions. To run the separate seeded
+cube experiment, use `python3 -B -W error cube.py --pairs 20000 --seed 3291`.
+To regenerate the PDF, use `python3 -B make_proof_map.py` with the
+system DejaVu fonts available under `/usr/share/fonts/truetype/dejavu/`.
