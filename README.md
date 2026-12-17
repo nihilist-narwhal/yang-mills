@@ -1,5 +1,23 @@
 # Yang–Mills reconnaissance from the 3D Ising campaign
 
+**Latest result.** At the earliest observation precision on a
+fixed physical SU(2) volume, [only electric plaquette scalars
+can retain a nonvanishing signal](early.md). The angular part
+contributes at most order $Vt^4$ when this product is small,
+where $V$ counts spatial vertices and $t$ is the observation
+precision. A bound on small signed tilts of the electric
+plaquette energies would settle the scalar part. It is open.
+
+[Following the entire observation path](flow.md) gives an
+alternative to worst-case magnetic-field bounds. The estimate
+combines independent copies without a volume penalty. In a fixed
+open Wilson box at weak coupling, optimizing the input anew at
+every precision gives the same limiting cost as a single
+quadratic Gaussian mode. This fixed-box statement and the
+early-precision result have different volume regimes. Neither
+settles the full physical-volume problem. The two outstanding
+near-cut tests are in [§6](flow.md#6-a-scale-by-scale-diagnostic).
+
 **Near contraction.** [Revealing the sum of adjacent slices](observation.md)
 makes them independent at a finite observation precision.
 A bound on the integrated response after projection onto
@@ -128,6 +146,8 @@ report used NumPy 2.3.5 and SciPy 1.17.0. See the scripts for
 the fixed seed, quadrature settings and rational checks.
 
 ```sh
+python3 -B -W error check_early.py
+OPENBLAS_NUM_THREADS=1 python3 -B -W error check_flow.py
 OPENBLAS_NUM_THREADS=1 python3 -B -W error check_near.py
 OPENBLAS_NUM_THREADS=1 python3 -B -W error check_orbit.py
 python3 -B -W error check_bridge.py
