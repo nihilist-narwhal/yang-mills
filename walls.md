@@ -708,6 +708,11 @@ the *centered pair together* on a cell much larger than the
 pair. This is a limitation of the estimate. It supplies no
 evidence for a physical transition at that separation.
 
+**Update.** [The shared-boundary calculation](tensor.md) treats
+the centered pair at short distances and supplies a coefficient
+argument for mixed local and distant terms at order two. The
+required larger-scale pair estimate is still open.
+
 **Remaining geometry.** This covers isolated factors on
 macroscopic scales and even some shrinking separations.
 Products with all factors inside a fixed lattice stencil

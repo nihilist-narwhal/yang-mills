@@ -2,7 +2,7 @@
 
 [Proof map](proof-map.md) · [Three-page visual guide (PDF)](proof-map.pdf) · [Official problem](https://www.claymath.org/wp-content/uploads/2022/06/yangmills.pdf#page=6)
 
-[Seven stress tests](walls.md) · [Gapless controls](controls-gapless.md)
+[Seven stress tests](walls.md) · [Gapless controls](controls-gapless.md) · [Shared boundary and color singlets](tensor.md)
 
 ## Proof status
 
@@ -21,6 +21,8 @@ Numerical checks alone cannot turn a result green.
 | [Strong measurement and stochastic spectral comparison](walls.md#an-exact-comparison-at-the-strong-endpoint) | 🟢 Finite SU(2) comparison under the window scaling |
 | [Overlapping paths through narrow sections](walls.md#6-arbitrarily-many-paths-through-narrow-sections) | 🟢 Finite SU(2) Wilson estimate for the specified crossing classes |
 | [Local sums and separated products](walls.md#7a-different-scales-in-the-same-product) | 🟡 Conditional on ultraviolet estimates and bounded approximations |
+| [Centered pair across one boundary](tensor.md#3-a-finite-wilson-transfer-with-a-scale-cutoff) | 🟢 Finite SU(2) Wilson comparison with a small scale range and explicit error |
+| [Extend the pair estimate to polynomial distances](tensor.md#4-how-much-extension-would-actually-suffice) | 🔴 Open. 🟡 Together with the other inputs this would cover all polynomials through degree nine |
 | [Bound the intermediate observation cost](window.md#4-a-direct-experiment-on-the-original-su2-links) | 🔴 Open |
 | [Uniform positive loss on the fixed-pin path](fixed-pin.md#4-a-single-open-probabilistic-estimate) | 🔴 Open |
 | [Remaining integrated information bound](flow.md#6-a-scale-by-scale-diagnostic) | 🔴 Open |
@@ -42,9 +44,11 @@ limits how much information a sum of overlapping paths can
 carry through narrow layers. Under additional source hypotheses
 we can also exclude fixed-range polynomial sums and products
 of a fixed number of sufficiently separated plaquettes.
-The next target is a pair at an intermediate distance. Can
-one bound its response to distant data after subtracting its
-mean? Broad networks and growing degrees are also open.
+[The tensor calculation](tensor.md) gives a centered pair
+estimate at short distances. Extending a weaker version across
+the interval up to a power of the inverse mesh would let us
+combine local and distant terms through degree nine under the
+other hypotheses. Broad networks and growing degrees are also open.
 [Two comparison models](controls-gapless.md) show why the
 noise endpoints and the failure of local sums alone are
 insufficient to infer a physical gap.
@@ -241,6 +245,7 @@ Regenerate the PDF with `python3 -B make_proof_map.py` using
 ReportLab and the system DejaVu fonts.
 
 ```sh
+OPENBLAS_NUM_THREADS=1 python3 -B -W error check_tensor.py
 OPENBLAS_NUM_THREADS=1 python3 -B -W error check_walls.py
 OPENBLAS_NUM_THREADS=1 python3 -B -W error check_patch.py
 OPENBLAS_NUM_THREADS=1 python3 -B -W error check_fixed_pin.py

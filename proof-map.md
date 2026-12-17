@@ -276,10 +276,23 @@ endpoint checks with a closing gap.
 * 🔴 [Test 4](controls-gapless.md#3-hiding-the-sign) explains
   why collective decoding remains a concern. In a gapless
   comparison model the best additive local tests miss a mode
-  that strings recover. For Wilson, the next estimate to test
-  is the response of a centered pair at intermediate separation
-  to faraway data. Wide networks and increasing degree also
+  that strings recover. Wide networks and increasing degree
   remain open.
+
+#### E3. A pair through one boundary
+
+[Keep the boundary shared](tensor.md) and decompose the free
+curl response by its polynomial degree in the Gaussian field.
+The first surviving color-invariant component is quadratic.
+For a centered pair at separation $r$ and boundary distance
+$R$ this gives $O(r^{-4}R^{-4}+R^{-8})$. The finite Wilson
+estimate adds an explicit comparison error. It preserves these
+powers over a small range growing with the coupling parameter.
+The next target is the weaker $R^{-3}r^{-2}$ estimate of
+[tensor.md (9)](tensor.md#4-how-much-extension-would-actually-suffice)
+at $R=a^{-3/4+o(1)}$. That extension remains open. Together
+with the other source and approximation inputs it would cover
+all polynomial readings through degree nine.
 
 ### B. Compare successive net losses directly
 
