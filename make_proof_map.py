@@ -38,7 +38,7 @@ def link(x,y,s,url):
 def page(n,title,subt):
     box(0,0,W,H,bg)
     txt(36,34,'MATHEMATICAL PHYSICS     /     YANG–MILLS',9,'M',teal)
-    txt(624,34,'PROOF MAP     %02d / 14'%n,9,'M',sub,'r')
+    txt(624,34,'PROOF MAP     %02d / 15'%n,9,'M',sub,'r')
     ln(36,45,624,45)
     txt(36,87,title,28,'S')
     txt(36,112,subt,11,'R',sub,width=588)
@@ -589,5 +589,40 @@ row(52,736,['If the mean misses the threshold at physical sizes, the whole space
 link(36,823,'Surface calculation',research+'surface.md')
 link(234,823,'Exit criterion',research+'escape.md')
 link(457,823,'Finite controls',research+'check_escape.py')
+c.showPage()
+page(15,'Can size lose its memory?',
+     'A one-site SU(2) transfer calculation tests a way to weaken the scalar signal on page 14.')
+box(36,136,588,88,ink,8)
+txt(52,160,'THE COST OF STAYING ALIGNED',10,'B','#89DAD0')
+row(52,184,['Two large, parallel color vectors pay zero magnetic energy. Small sideways',
+            'fluctuations spoil the alignment. Preventing that motion costs kinetic energy.'],555,11,18,white)
+cap(261,'01     CORRELATION OF A SQUARED LENGTH')
+badge(618,261,'COMPARISON')
+row(52,287,['Two spatial loops at one site, measured at two times. At β = 1024, after ten steps,',
+            'the numerical transfer calculation gives the following correlations.'],550,10.6,16)
+for j,(label,value,color) in enumerate([('Free',.961672,sub),('Interacting',.123162,teal)]):
+    y=337+35*j
+    txt(52,y+4,label,10,'B',ink)
+    box(151,y-8,400*value,15,color,2)
+    txt(600,y+4,'%.3f'%value,11,'M',ink,'r')
+box(36,409,588,103,pale,7)
+txt(52,434,'What the one-site proof covers',11,'B',teal)
+row(52,459,['At weak coupling the memory time of size grows like the cube root of β with',
+            'the interaction, compared with β for the free loop. The optimal rate applies',
+            'to readings invariant under each center flip. Loop signs retain longer memory.'],555,10.6,17,ink)
+cap(555,'02     INCREASE THE SPATIAL VOLUME')
+badge(618,555,'OPEN')
+row(52,581,['Force every spatial cell to move together. The decay rate then falls in inverse',
+            'proportion to the side length L. This simple model cannot give a uniform gap.'],555,10.6,17)
+box(36,626,588,145,white,7)
+txt(52,653,'Free-energy cost of a half-turn, multiplied by L',11,'B',ink)
+for x,label,val in [(52,'Constant mode','+6.283'),(245,'Other modes','−3.072'),(436,'Total','+3.211')]:
+    txt(x,681,label,10,'R',sub)
+    txt(x,708,val,16,'B',teal)
+row(52,736,['Static Gaussian comparison at L = 128. Internal fluctuations reduce the cost.',
+            'A proof still needs the time-dependent response of the interacting system.'],555,10.6,17)
+link(36,823,'One-site proof',research+'valley.md')
+link(228,823,'Spatial calculation',research+'holonomy.md')
+link(460,823,'Transfer check',research+'check_valley.py')
 c.showPage()
 c.save()

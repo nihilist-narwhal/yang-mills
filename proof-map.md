@@ -541,6 +541,23 @@ in the history. It sums over all inner color-invariant tests.
   If it passes, look for a persistent subevent. A successful
   inference about the gap still requires continuum reconstruction.
 
+#### E15. Does an interaction shorten the memory of size?
+
+* 🟢 [One-site transfer](valley.md). For fixed interacting SU(2)
+  loops without isolated vertices, alignment suppresses transverse
+  motion. In the sector invariant under each center flip, the
+  optimal correlation time scales as $\beta^{1/3}$ instead of
+  the free size reading's order $\beta$. Winding signs give
+  far slower channels if admitted. This connects E14 to the
+  Hamiltonian approach D in a reduced system only.
+* 🟢 [Static spatial test](holonomy.md). In a specified transverse
+  Gaussian system the nonconstant modes lower the free-energy
+  cost of a half-turn in adjoint holonomy at large side $L$.
+  The total stays positive and scales as $1/L$.
+* 🔴 Control the normalized transfer across many interacting
+  spatial cells. Neither the homogeneous ansatz nor the static
+  cost establishes a volume-independent rate or E14's criterion.
+
 ### B. Compare successive net losses directly
 
 In [bridge.md §5](bridge.md#5-moving-both-cuts-avoids-the-short-arc-norm)
