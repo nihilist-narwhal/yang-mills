@@ -351,6 +351,25 @@ and six-link traces only.
   nor a common positive rate. A natural next test is to quantify
   how much precision this global decoder actually requires.
 
+#### E6. Independent noise on the short traces
+
+[Noisy block estimates and experiment](noise-loops.md) use a
+single independent Gaussian error of standard deviation $\sigma$
+per distinct trace. Write $r$ for a block radius in lattice steps.
+
+* 🟢 For $r_0\le r\le\beta^\delta$ with some small $\delta>0$,
+  the sign of the determinant of three local color vectors is
+  recoverable with vanishing error exactly when
+  $\beta^{3/2}\sigma/r^{3/2}\to0$. It becomes a fair guess when
+  this ratio diverges. The upper and lower tests use the same readings.
+* 🟢 At $\beta\sigma\to\infty$ even the whole array loses any
+  bounded invariant observable on a fixed lattice patch.
+* 🟡 Under E5's hypotheses sufficiently small polynomial noise
+  on both cuts preserves the spectral rate.
+* 🔴 At fixed noise, estimate the integrated squared posterior
+  covariances with physical witnesses. A physical support can
+  contain a diverging number of lattice sites.
+
 ### B. Compare successive net losses directly
 
 In [bridge.md §5](bridge.md#5-moving-both-cuts-avoids-the-short-arc-norm)

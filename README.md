@@ -1,6 +1,6 @@
 # Yang–Mills reconnaissance from the 3D Ising campaign
 
-[Proof map](proof-map.md) · [Five-page visual guide (PDF)](proof-map.pdf) · [Official problem](https://www.claymath.org/wp-content/uploads/2022/06/yangmills.pdf#page=6)
+[Proof map](proof-map.md) · [Six-page visual guide (PDF)](proof-map.pdf) · [Official problem](https://www.claymath.org/wp-content/uploads/2022/06/yangmills.pdf#page=6)
 
 [Seven stress tests](walls.md) · [Gapless controls](controls-gapless.md) · [Shared boundary and color singlets](tensor.md)
 
@@ -27,6 +27,8 @@ Numerical checks alone cannot turn a result green.
 | [Length-six reconstruction of the spatial orbit](relative.md#1-a-length-six-generating-set-up-to-the-center) | 🟢 Almost surely up to three winding signs on a finite SU(2) spatial torus |
 | [Cost of the relative winding signs](relative.md#3-spending-the-three-bits-once) | 🟢 Finite entropy bound averaged over the position of the pin |
 | [Gap test from local relative data](relative.md#4-the-gap-test-can-use-only-the-short-loop-arrays) | 🟡 Same spectral rate under the stated hypotheses, including bounded invariant witnesses |
+| [Handedness in a noisy block](noise-loops.md) | 🟢 SU(2) Wilson threshold in a small power range of block radii |
+| [Fixed positive noise on the entire slice](noise-loops.md#4-all-sites-one-local-target) | 🟢 Loses every bounded fixed-patch invariant target. 🔴 Physical targets open |
 | [Joint gapless control](joint.md) | 🟢 Comparison model only. No Wilson conclusion |
 | [Local sums and separated products](walls.md#7a-different-scales-in-the-same-product) | 🟡 Conditional on ultraviolet estimates and bounded approximations |
 | [Centered pair across one boundary](tensor.md#3-a-finite-wilson-transfer-with-a-scale-cutoff) | 🟢 Finite SU(2) Wilson comparison with a small scale range and explicit error |
@@ -36,6 +38,13 @@ Numerical checks alone cannot turn a result green.
 | [Remaining integrated information bound](flow.md#6-a-scale-by-scale-diagnostic) | 🔴 Open |
 | [Far-boundary recovery estimate](bridge.md#5-moving-both-cuts-avoids-the-short-arc-norm) | 🔴 Open on the moving-cut route only |
 | Four-dimensional Yang–Mills mass gap | 🔴 Open |
+
+**Latest test.** [Noise on short loops](noise-loops.md) separates
+relative alignment from absolute handedness. A block can pool
+a sign that every fixed neighborhood loses. At fixed positive
+noise even the whole array cannot read a bounded microscopic
+observable in the weak-coupling limit. The [decoder experiment](check_noise_loops.py)
+uses synthetic weak links.
 
 **Where the signal could hide.** [Relative orientations](relative.md)
 on overlapping sets of five spatial routes give traces of

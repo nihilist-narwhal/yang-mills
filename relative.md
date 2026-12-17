@@ -1,6 +1,6 @@
 # How much of a Wilson slice do relative orientations reveal?
 
-[Map](proof-map.md) · [One and two paths](rotations.md) ·
+[Map](proof-map.md) · [Noise test](noise-loops.md) · [One and two paths](rotations.md) ·
 [Fixed pin](fixed-pin.md) · [Checks](check_relative.py)
 
 **Finding.** In three spatial dimensions the exact local relative
