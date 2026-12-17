@@ -44,7 +44,7 @@ def page(n,title,subt):
     txt(36,112,subt,11,'R',sub,width=588)
     ln(36,851,624,851)
     link(36,871,'Official problem  /  Jaffe & Witten, §§3–5','https://www.claymath.org/wp-content/uploads/2022/06/yangmills.pdf#page=6')
-    link(411,871,'Research notes  /  Proofs and sources','https://github.com/nihilist-narwhal/ising-conformal-invariance/blob/codex/yang-mills-recon/yang-mills/proof-map.md')
+    link(411,871,'Research notes  /  Proofs and sources','https://github.com/nihilist-narwhal/yang-mills/blob/main/proof-map.md')
 def cap(y,s):
     txt(36,y,s,10,'B',teal)
 page(1,'What a proof must establish','For every compact simple gauge group G, both obligations must hold in the same theory.')
@@ -194,7 +194,7 @@ txt(52,681,'03     TWO PATHS AND THE REMAINING INFORMATION',10,'B',ochre)
 badge(609,681,'OPEN')
 txt(52,710,'Two paths can also mix jointly.',15,'S',ink)
 row(52,734,['This holds with high probability for distinct choices through bounded sections in','fixed order. The proof reveals relative rotations within each section. How much of','a persistent signal could those rotations carry on their own?'],552,10.6,16,ink)
-base='https://github.com/nihilist-narwhal/ising-conformal-invariance/blob/codex/yang-mills-recon/yang-mills/'
+base='https://github.com/nihilist-narwhal/yang-mills/blob/main/'
 link(36,815,'Comparison model and proof',base+'joint.md')
 link(408,815,'Continuous rotation estimate',base+'rotations.md')
 c.showPage()
