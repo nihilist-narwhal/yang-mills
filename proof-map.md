@@ -300,6 +300,31 @@ at $R=a^{-3/4+o(1)}$. That extension remains open. Together
 with the other source and approximation inputs it would cover
 all polynomial readings through degree nine.
 
+#### E4. A joint test and the remaining relative orientation
+
+* 🟢 [The gapless control](joint.md) is a free curvature field
+  with local hidden orientations and erasures. It survives
+  both raw-noise endpoint tests, singlet tensor contraction,
+  and exact Gaussian screening across successive boundaries.
+  Every fixed polynomial degree misses the persistent mode.
+  A nonlinear decoder uses short detours and growing degree.
+  This control tests selected properties of the route. It
+  does not realize the Wilson action or the exact pin regression.
+* 🟢 [The Wilson obstruction](rotations.md) applies to independent
+  sections given the complement. Even with all relative labels
+  revealed, one equivariantly selected rotation per section
+  tends to Haar after composition if (2) there tends to zero.
+  The estimate covers all representation indices.
+* 🟢 [Two products](rotations.md#4-two-ordered-products-with-repeated-differences)
+  also mix jointly when relative rotations differ sufficiently
+  from the center in many sections, with the smoothing triples
+  in (6). This holds with high probability for distinct parallel
+  choices from bounded lists in every section, in fixed order.
+* 🔴 The relative labels are still revealed. A pair differing
+  only in its last section can transmit the last relative
+  rotation exactly. A general argument must also control the
+  information in the labels and supply a physical decay rate.
+
 ### B. Compare successive net losses directly
 
 In [bridge.md §5](bridge.md#5-moving-both-cuts-avoids-the-short-arc-norm)

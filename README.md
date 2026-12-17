@@ -1,8 +1,10 @@
 # Yang–Mills reconnaissance from the 3D Ising campaign
 
-[Proof map](proof-map.md) · [Three-page visual guide (PDF)](proof-map.pdf) · [Official problem](https://www.claymath.org/wp-content/uploads/2022/06/yangmills.pdf#page=6)
+[Proof map](proof-map.md) · [Four-page visual guide (PDF)](proof-map.pdf) · [Official problem](https://www.claymath.org/wp-content/uploads/2022/06/yangmills.pdf#page=6)
 
 [Seven stress tests](walls.md) · [Gapless controls](controls-gapless.md) · [Shared boundary and color singlets](tensor.md)
+
+[Combined gapless experiment](joint.md) · [Nonlinear SU(2) path selection](rotations.md)
 
 ## Proof status
 
@@ -20,6 +22,9 @@ Numerical checks alone cannot turn a result green.
 | [Averaging over time and raw link observation endpoints](window.md) | 🟢 Finite SU(2) estimates under the stated scaling |
 | [Strong measurement and stochastic spectral comparison](walls.md#an-exact-comparison-at-the-strong-endpoint) | 🟢 Finite SU(2) comparison under the window scaling |
 | [Overlapping paths through narrow sections](walls.md#6-arbitrarily-many-paths-through-narrow-sections) | 🟢 Finite SU(2) Wilson estimate for the specified crossing classes |
+| [Nonlinear choice of one ordered transport](rotations.md) | 🟢 Finite SU(2) Wilson estimate conditional on the relative links, with the section restrictions stated there |
+| [Joint mixing of two selected transports](rotations.md#4-two-ordered-products-with-repeated-differences) | 🟢 Finite SU(2) estimate for the specified section and rotation conditions. High probability for distinct parallel selections of bounded width |
+| [Joint gapless control](joint.md) | 🟢 Comparison model only. No Wilson conclusion |
 | [Local sums and separated products](walls.md#7a-different-scales-in-the-same-product) | 🟡 Conditional on ultraviolet estimates and bounded approximations |
 | [Centered pair across one boundary](tensor.md#3-a-finite-wilson-transfer-with-a-scale-cutoff) | 🟢 Finite SU(2) Wilson comparison with a small scale range and explicit error |
 | [Extend the pair estimate to polynomial distances](tensor.md#4-how-much-extension-would-actually-suffice) | 🔴 Open. 🟡 Together with the other inputs this would cover all polynomials through degree nine |
@@ -38,6 +43,18 @@ law controls strong ones. The open step is to bound the gain
 between the two. [The patch bound](patch.md) rules out decoding
 the prediction on a few sufficiently small, separated patches,
 even with the remote pin.
+
+**What the joint test changes.** A [single gapless model](joint.md)
+passes both raw-noise endpoint checks and the Gaussian singlet
+and pair estimates. Its collective signal escapes every fixed
+polynomial degree. A nonlinear choice of detours recovers it.
+For the Wilson action [continuous rotations](rotations.md)
+suppress this strategy when each section passes a single
+ordered group element with the stated equivariance. The [two-path extension](rotations.md#5-actual-parallel-choices-in-bounded-wilson-sections)
+also controls distinct choices through bounded sections with
+high probability. The relative labels used to select the paths
+are still exposed. Their contribution to a persistent prediction
+remains open.
 
 **What remains after the tests.** [The section estimate](walls.md#6-arbitrarily-many-paths-through-narrow-sections)
 limits how much information a sum of overlapping paths can
@@ -245,6 +262,7 @@ Regenerate the PDF with `python3 -B make_proof_map.py` using
 ReportLab and the system DejaVu fonts.
 
 ```sh
+OPENBLAS_NUM_THREADS=1 python3 -B -W error check_joint.py
 python3 -B -W error check_horizon.py
 OPENBLAS_NUM_THREADS=1 python3 -B -W error check_tensor.py
 OPENBLAS_NUM_THREADS=1 python3 -B -W error check_walls.py
