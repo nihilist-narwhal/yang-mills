@@ -38,7 +38,7 @@ def link(x,y,s,url):
 def page(n,title,subt):
     box(0,0,W,H,bg)
     txt(36,34,'MATHEMATICAL PHYSICS     /     YANG–MILLS',9,'M',teal)
-    txt(624,34,'PROOF MAP     %02d / 18'%n,9,'M',sub,'r')
+    txt(624,34,'PROOF MAP     %02d / 19'%n,9,'M',sub,'r')
     ln(36,45,624,45)
     txt(36,87,title,28,'S')
     txt(36,112,subt,11,'R',sub,width=588)
@@ -743,5 +743,51 @@ link(36,818,'Center flux',research+'cleaning.md')
 link(177,818,'Finite precision',research+'finite-code.md')
 link(330,818,'Surviving bit',research+'surviving-bit.md')
 link(451,818,'Maxwell control',research+'softcode.md')
+c.showPage()
+page(19,'Can independent slices share a neighbor?',
+     'A stronger erasure test preserves each observed pair at equilibrium.')
+box(36,135,588,175,pale,8)
+for x,lab in [(124,'X'),(330,'Y'),(536,'X′')]:
+    circle(x,202,24,teal)
+    txt(x,208,lab,16,'B',white,'c')
+for x in (148,354):
+    ln(x,202,x+158,202,teal,1.4)
+    txt(x+79,186,'Vacuum pair',10,'B',ink,'c')
+ln(124,230,124,248,ochre,1.3)
+ln(124,248,536,248,ochre,1.3)
+ln(536,230,536,248,ochre,1.3)
+txt(330,269,'Independent endpoints',11,'B',ochre,'c')
+txt(330,291,'The observer gets only X′. Every input density then gives the same output law.',10,'R',ink,'c')
+cap(350,'01     THE ELECTRIC CONSTRUCTION')
+badge(617,350,'ESTABLISHED')
+row(36,377,['For SU(2) with the magnetic action off, draw two independent links. Put a',
+            'neighbor at equal distance from them on the unit three-sphere. A single',
+            'density bound ensures the correct distribution of distances. This works',
+            'link by link in any volume at a stride of about 0.324 β steps for large β.'],588,11,18)
+cap(486,'02     WITH MAGNETIC INTERACTIONS')
+badge(617,486,'ESTABLISHED')
+for j,(heading,lines) in enumerate([
+    ('One square',['At equal couplings β = 8, a finite',
+                   'positive expansion and rational',
+                   'error bounds certify one step for',
+                   'continuous SU(2) variables.']),
+    ('Two squares sharing a link',['At electric β = 1.6, an exact bound',
+                   'covers all finite magnetic strengths',
+                   'in the ferromagnetic range, including',
+                   'the relative color orientation.'])]):
+    x=36+300*j
+    box(x,506,288,126,white,7)
+    txt(x+14,530,heading,11,'B',ink)
+    row(x+14,555,lines,261,10.4,17)
+box(36,661,588,116,'#F4EAD5',7)
+txt(52,686,'The remaining volume problem',11,'B',ochre)
+badge(610,686,'OPEN')
+row(52,710,['A common neighbor bounds the centered transfer norm by 1/√2. To use',
+            'this for the physical gap we need a bounded physical stride as volume',
+            'and β grow together, as well as a constructed continuum limit.'],550,10.5,18,ink)
+link(36,818,'Erasure test',research+'coupling.md')
+link(188,818,'Electric proof',research+'midpoint.md')
+link(346,818,'Magnetic proof',research+'magnetic.md')
+link(499,818,'Certificate',research+'check_lift.py')
 c.showPage()
 c.save()

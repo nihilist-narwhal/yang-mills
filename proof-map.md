@@ -620,6 +620,25 @@ in the history. It sums over all inner color-invariant tests.
   🔴 The erasing rotations fail the pair constraint. A replacement
   with a sufficient contraction estimate remains open.
 
+#### E19. Can two independent slices share the same neighbor?
+
+* 🟢 [Exact test](coupling.md). Prescribe the two stationary neighbor
+  pairs and independent endpoints. A feasible triple erases all
+  classical slice signals and bounds the centered transfer norm by
+  $1/\sqrt{2}$. For a single event there is an exact cut formula.
+  Short strides can fail even in gapped Gaussian models.
+* 🟢 [Electric limit](midpoint.md). On any finite SU(2) graph,
+  with no spatial magnetic weight, a spherical construction succeeds
+  at a stride asymptotic to $0.32373\beta$ lattice steps.
+* 🟢 [Wilson interaction](magnetic.md). One lattice step suffices
+  for a continuous single square at $(\beta,\beta_s)=(8,8)$ and
+  $(10,2/5)$, and for two adjacent squares at $\beta=8/5$ with
+  any finite nonnegative magnetic coupling.
+* 🔴 The interacting estimates do not yet extend uniformly to large
+  overlapping graphs at weak bare coupling. Products only cover
+  independent copies. 🟡 A uniform physical stride bound would yield
+  the gap estimate subject to the construction and limit requirements.
+
 ### B. Compare successive net losses directly
 
 In [bridge.md §5](bridge.md#5-moving-both-cuts-avoids-the-short-arc-norm)

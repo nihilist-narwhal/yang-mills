@@ -1,6 +1,6 @@
 # Yang–Mills existence and mass gap research
 
-[Proof map](proof-map.md) · [Eighteen-page visual guide (PDF)](proof-map.pdf) · [Official problem](https://www.claymath.org/wp-content/uploads/2022/06/yangmills.pdf#page=6)
+[Proof map](proof-map.md) · [Nineteen-page visual guide (PDF)](proof-map.pdf) · [Official problem](https://www.claymath.org/wp-content/uploads/2022/06/yangmills.pdf#page=6)
 
 [Seven stress tests](walls.md) · [Gapless controls](controls-gapless.md) · [Shared boundary and color singlets](tensor.md)
 
@@ -10,16 +10,19 @@
 
 The mass gap is open. The [proof map](proof-map.md) tracks the
 logical dependencies. The [source assessment](sources.md) records
-which outside inputs have been checked. For the latest work, read
-[local errors and center flux](cleaning.md),
-[finite precision on the low band](finite-code.md) and
-[the soft-photon counterexample](softcode.md). A designed
-sequence of local random errors on the finite SU(2) spatial
-torus leaves only a classical flux distribution in the stated
-limit. [A slow signal protects a bit](surviving-bit.md) against
-a different class of updates preserving a neighboring slice.
-Obtaining erasure for those physical updates remains open. The physical gap and the continuum
-construction remain open.
+which outside inputs have been checked. The latest work asks whether
+[two independent slices can share a neighbor](coupling.md).
+If so, a classical update preserving the vacuum pair law can
+erase every input signal. We give an [electric construction](midpoint.md)
+on arbitrary finite SU(2) graphs and [interacting examples](magnetic.md)
+on one and two spatial squares. The gap argument needs a uniform
+estimate for overlapping plaquettes at a bounded physical time.
+That estimate and the continuum construction remain open.
+
+For background see [local errors and center flux](cleaning.md),
+[finite precision on the low band](finite-code.md),
+[the soft-photon counterexample](softcode.md) and
+[the bit that a slow signal protects](surviving-bit.md).
 
 The first 18 commits reproduce the Yang–Mills directory of the
 [original research branch](https://github.com/nihilist-narwhal/ising-conformal-invariance/tree/906033924b6936d5e676f4538d176eba37c28051/yang-mills)
@@ -35,6 +38,10 @@ Numerical checks alone cannot turn a result green.
 
 | Claim | Status |
 |---|---|
+| [Optimal erasure of a prescribed event](coupling.md) | 🟢 Classical pair law on standard Borel spaces |
+| [Common neighbor for independent slices](midpoint.md) | 🟢 Finite SU(2) graphs with zero magnetic action at the stated stride |
+| [Erasure with a magnetic interaction](magnetic.md) | 🟢 Specified one-square and two-square Wilson models |
+| [Gap from a common neighbor](coupling.md) | 🟡 Requires uniform control in the interacting theory, reconstruction and totality |
 | [Exact cancellation at the final observation precision](observation.md) | 🟢 Established |
 | [Early angular bound for SU(2)](early.md) | 🟢 Established |
 | [Early scalar bound and combined prediction estimate](nested.md) | 🟡 Conditional on the [ultraviolet source estimates](scalar.md) |
