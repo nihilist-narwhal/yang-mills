@@ -1,0 +1,46 @@
+sanity checks passed (group Ricci 1/2, Abelian O'Neill = 0, A-tensor formula, T-tensor symmetry and finite difference)
+
+=== L = 2  (links 24, horizontal dim 48)
+Haar (beta = 0)            dimH=  48  ONeill[min,mean]=[0.341,0.626]  T[min,mean]=[0.006,0.043]  Ric_B min=0.656  Ric_inf[min,mean]=[0.798,0.960]  soft-dir Ric_inf=0.934  BE beta*: full=0.3101 base-vol=0.5738 weighted=0.5861
+near identity eps=0.5      dimH=  48  ONeill[min,mean]=[0.345,1.046]  T[min,mean]=[0.001,0.047]  Ric_B min=0.615  Ric_inf[min,mean]=[0.865,1.244]  soft-dir Ric_inf=1.220  BE beta*: full=0.4898 base-vol=2.6351 weighted=2.4842
+near identity eps=0.2      dimH=  48  ONeill[min,mean]=[0.381,5.546]  T[min,mean]=[0.001,0.120]  Ric_B min=0.684  Ric_inf[min,mean]=[2.504,4.318]  soft-dir Ric_inf=4.070  BE beta*: full=2.0287 base-vol=94.7540 weighted=75.2346
+near identity eps=0.05     dimH=  48  ONeill[min,mean]=[0.381,75.462]  T[min,mean]=[0.000,1.236]  Ric_B min=0.686  Ric_inf[min,mean]=[24.703,52.044]  soft-dir Ric_inf=57.083  BE beta*: full=8.4841 base-vol=16384.0000 weighted=11852.9241
+Metropolis beta=1.0        dimH=  48  ONeill[min,mean]=[0.345,0.699]  T[min,mean]=[0.003,0.044]  Ric_B min=0.647  Ric_inf[min,mean]=[0.813,1.010]  soft-dir Ric_inf=1.029  BE beta*: full=0.3379 base-vol=0.7208 weighted=0.7112
+Metropolis beta=3.0        dimH=  48  ONeill[min,mean]=[0.369,0.674]  T[min,mean]=[0.010,0.044]  Ric_B min=0.671  Ric_inf[min,mean]=[0.827,0.993]  soft-dir Ric_inf=0.933  BE beta*: full=0.6767 base-vol=1.3452 weighted=1.4877
+Metropolis beta=8.0        dimH=  48  ONeill[min,mean]=[0.346,1.241]  T[min,mean]=[0.005,0.052]  Ric_B min=0.639  Ric_inf[min,mean]=[0.962,1.379]  soft-dir Ric_inf=1.127  BE beta*: full=1.5435 base-vol=5.2063 weighted=5.9500
+
+=== L = 3  (links 81, horizontal dim 162)
+Haar (beta = 0)            dimH= 162  ONeill[min,mean]=[0.537,0.627]  T[min,mean]=[0.026,0.042]  Ric_B min=0.866  Ric_inf[min,mean]=[0.916,0.960]  soft-dir Ric_inf=0.963  BE beta*: full=0.3367 base-vol=0.6924 weighted=0.6884
+near identity eps=0.5      dimH= 162  ONeill[min,mean]=[0.540,0.758]  T[min,mean]=[0.026,0.042]  Ric_B min=0.865  Ric_inf[min,mean]=[0.950,1.047]  soft-dir Ric_inf=1.040  BE beta*: full=0.6095 base-vol=2.3898 weighted=2.3513
+near identity eps=0.2      dimH= 162  ONeill[min,mean]=[0.498,1.791]  T[min,mean]=[0.025,0.047]  Ric_B min=0.823  Ric_inf[min,mean]=[1.264,1.741]  soft-dir Ric_inf=1.766  BE beta*: full=1.8279 base-vol=27.8092 weighted=22.7670
+near identity eps=0.05     dimH= 162  ONeill[min,mean]=[0.485,19.207]  T[min,mean]=[0.025,0.128]  Ric_B min=0.809  Ric_inf[min,mean]=[7.050,13.432]  soft-dir Ric_inf=13.201  BE beta*: full=8.0071 base-vol=3511.1545 weighted=2506.7009
+Metropolis beta=1.0        dimH= 162  ONeill[min,mean]=[0.538,0.630]  T[min,mean]=[0.028,0.042]  Ric_B min=0.866  Ric_inf[min,mean]=[0.917,0.962]  soft-dir Ric_inf=0.961  BE beta*: full=0.4103 base-vol=0.8323 weighted=0.8322
+Metropolis beta=3.0        dimH= 162  ONeill[min,mean]=[0.542,0.654]  T[min,mean]=[0.026,0.042]  Ric_B min=0.870  Ric_inf[min,mean]=[0.924,0.978]  soft-dir Ric_inf=0.966  BE beta*: full=0.5824 base-vol=1.2924 weighted=1.3009
+Metropolis beta=8.0        dimH= 162  ONeill[min,mean]=[0.525,0.706]  T[min,mean]=[0.029,0.042]  Ric_B min=0.853  Ric_inf[min,mean]=[0.920,1.013]  soft-dir Ric_inf=0.963  BE beta*: full=0.9118 base-vol=3.3867 weighted=3.4828
+
+=== L = 4  (links 192, horizontal dim 384)
+Haar (beta = 0)            dimH= 384  ONeill[min,mean]=[0.586,0.624]  T[min,mean]=[0.035,0.042]  Ric_B min=0.918  Ric_inf[min,mean]=[0.939,0.958]  soft-dir Ric_inf=0.963  BE beta*: full=0.2963 base-vol=0.5866 weighted=0.5816
+near identity eps=0.5      dimH= 384  ONeill[min,mean]=[0.580,0.689]  T[min,mean]=[0.035,0.042]  Ric_B min=0.910  Ric_inf[min,mean]=[0.954,1.001]  soft-dir Ric_inf=0.996  BE beta*: full=0.6334 base-vol=2.2601 weighted=2.2294
+near identity eps=0.2      dimH= 384  ONeill[min,mean]=[0.571,1.151]  T[min,mean]=[0.034,0.043]  Ric_B min=0.900  Ric_inf[min,mean]=[1.102,1.310]  soft-dir Ric_inf=1.324  BE beta*: full=1.7844 base-vol=18.2291 weighted=16.1361
+near identity eps=0.05     dimH= 384  ONeill[min,mean]=[0.571,9.572]  T[min,mean]=[0.033,0.059]  Ric_B min=0.900  Ric_inf[min,mean]=[3.919,6.940]  soft-dir Ric_inf=7.019  BE beta*: full=9.4380 base-vol=2266.4560 weighted=1591.9463
+Metropolis beta=1.0        dimH= 384  ONeill[min,mean]=[0.590,0.632]  T[min,mean]=[0.034,0.042]  Ric_B min=0.921  Ric_inf[min,mean]=[0.943,0.963]  soft-dir Ric_inf=0.971  BE beta*: full=0.3483 base-vol=0.7131 weighted=0.7068
+Metropolis beta=3.0        dimH= 384  ONeill[min,mean]=[0.594,0.645]  T[min,mean]=[0.034,0.042]  Ric_B min=0.925  Ric_inf[min,mean]=[0.948,0.971]  soft-dir Ric_inf=0.964  BE beta*: full=0.5508 base-vol=1.1986 weighted=1.2016
+Metropolis beta=8.0        dimH= 384  ONeill[min,mean]=[0.605,0.695]  T[min,mean]=[0.033,0.042]  Ric_B min=0.936  Ric_inf[min,mean]=[0.966,1.005]  soft-dir Ric_inf=0.984  BE beta*: full=1.2294 base-vol=3.8628 weighted=3.9040
+
+=== L = 5  (links 375, horizontal dim 750)
+Haar (beta = 0)            dimH= 750  ONeill[min,mean]=[0.589,0.625]  T[min,mean]=[0.035,0.042]  Ric_B min=0.921  Ric_inf[min,mean]=[0.942,0.958]  soft-dir Ric_inf=0.968  BE beta*: full=0.2868 base-vol=0.5785 weighted=0.5718
+near identity eps=0.5      dimH= 750  ONeill[min,mean]=[0.598,0.657]  T[min,mean]=[0.035,0.042]  Ric_B min=0.929  Ric_inf[min,mean]=[0.953,0.980]  soft-dir Ric_inf=0.970  BE beta*: full=0.5579 base-vol=1.6910 weighted=1.6921
+near identity eps=0.2      dimH= 750  ONeill[min,mean]=[0.617,0.940]  T[min,mean]=[0.034,0.042]  Ric_B min=0.948  Ric_inf[min,mean]=[1.055,1.169]  soft-dir Ric_inf=1.159  BE beta*: full=1.7052 base-vol=18.2347 weighted=17.0485
+near identity eps=0.05     dimH= 750  ONeill[min,mean]=[0.628,5.590]  T[min,mean]=[0.033,0.047]  Ric_B min=0.959  Ric_inf[min,mean]=[2.610,4.273]  soft-dir Ric_inf=4.320  BE beta*: full=9.1260 base-vol=1440.1909 weighted=1040.8171
+Metropolis beta=1.0        dimH= 750  ONeill[min,mean]=[0.589,0.629]  T[min,mean]=[0.035,0.042]  Ric_B min=0.921  Ric_inf[min,mean]=[0.941,0.961]  soft-dir Ric_inf=0.964  BE beta*: full=0.3391 base-vol=0.6928 weighted=0.6877
+Metropolis beta=3.0        dimH= 750  ONeill[min,mean]=[0.601,0.650]  T[min,mean]=[0.035,0.042]  Ric_B min=0.932  Ric_inf[min,mean]=[0.951,0.975]  soft-dir Ric_inf=0.967  BE beta*: full=0.5697 base-vol=1.2633 weighted=1.2664
+Metropolis beta=8.0        dimH= 750  ONeill[min,mean]=[0.623,0.691]  T[min,mean]=[0.034,0.042]  Ric_B min=0.953  Ric_inf[min,mean]=[0.970,1.002]  soft-dir Ric_inf=0.987  BE beta*: full=0.9269 base-vol=3.4935 weighted=3.5085
+
+=== L = 6  (links 648, horizontal dim 1296)
+Haar (beta = 0)            dimH=1296  ONeill[min,mean]=[0.589,0.624]  T[min,mean]=[0.035,0.042]  Ric_B min=0.921  Ric_inf[min,mean]=[0.941,0.958]  soft-dir Ric_inf=0.967  BE beta*: full=0.2795 base-vol=0.5537 weighted=0.5470
+near identity eps=0.5      dimH=1296  ONeill[min,mean]=[0.599,0.660]  T[min,mean]=[0.034,0.042]  Ric_B min=0.928  Ric_inf[min,mean]=[0.951,0.982]  soft-dir Ric_inf=0.973  BE beta*: full=0.5913 base-vol=2.2277 weighted=2.2314
+near identity eps=0.2      dimH=1296  ONeill[min,mean]=[0.646,0.827]  T[min,mean]=[0.033,0.042]  Ric_B min=0.978  Ric_inf[min,mean]=[1.029,1.093]  soft-dir Ric_inf=1.080  BE beta*: full=1.7611 base-vol=16.3511 weighted=15.8084
+near identity eps=0.05     dimH=1296  ONeill[min,mean]=[0.667,3.557]  T[min,mean]=[0.032,0.043]  Ric_B min=0.999  Ric_inf[min,mean]=[1.945,2.914]  soft-dir Ric_inf=2.940  BE beta*: full=9.1481 base-vol=992.5473 weighted=748.5646
+Metropolis beta=1.0        dimH=1296  ONeill[min,mean]=[0.588,0.626]  T[min,mean]=[0.035,0.042]  Ric_B min=0.919  Ric_inf[min,mean]=[0.941,0.959]  soft-dir Ric_inf=0.967  BE beta*: full=0.3263 base-vol=0.6491 weighted=0.6424
+Metropolis beta=3.0        dimH=1296  ONeill[min,mean]=[0.601,0.650]  T[min,mean]=[0.034,0.042]  Ric_B min=0.931  Ric_inf[min,mean]=[0.949,0.975]  soft-dir Ric_inf=0.973  BE beta*: full=0.5323 base-vol=1.2138 weighted=1.2123
+Metropolis beta=8.0        dimH=1296  ONeill[min,mean]=[0.627,0.696]  T[min,mean]=[0.033,0.042]  Ric_B min=0.957  Ric_inf[min,mean]=[0.972,1.006]  soft-dir Ric_inf=0.988  BE beta*: full=0.9076 base-vol=3.2959 weighted=3.3137

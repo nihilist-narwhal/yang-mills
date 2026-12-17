@@ -1,0 +1,73 @@
+# Handoff: what to look at first
+
+Independent campaign on branch `claude/independent-campaign`, started
+from `d210cd4`. Nothing outside `independent/` was changed.
+
+## In one paragraph
+
+I verified E21 and E24 line by line: the purity criterion is a correct
+finite-size reduction. It is not the bottleneck. Every route, yours and
+mine, ends at the same open input: **a quantitative estimate at the
+physical crossover scale, uniform in the cutoff**. I calibrated your
+target and computed, for the first time on a lattice, the curvature
+that the non-Abelian gauge quotient adds to configuration space. That
+curvature is real, positive, absent for U(1) and about doubles the
+pointwise Bakry–Émery window. But it is an ultraviolet effect and does
+not by itself cross the crossover.
+
+## Read in this order
+
+1. [02-phase2-audit.md](02-phase2-audit.md), section "Two calibrations".
+   The E21 test is passed by the believed SU(2) spectrum at
+   $s\,m_0\approx8$ (about 1 fm × 2 fm), certifying $m\ge m_0/8$.
+   Free Maxwell has $1-B\ge0.857$. **Winding flux tubes are as light
+   as the $0^{++}$ glueball at that size**, so ingredient B's local
+   smooth detectors cannot be complete there.
+2. [03-phase4-orbit-curvature.md](03-phase4-orbit-curvature.md). The
+   weighted Ricci curvature of the SU(2) orbit space on $L^3$ lattices,
+   $L=2,\dots,6$: about $0.94$ against $1/2$ for the group alone,
+   uniform in direction, so an ultraviolet effect.
+3. [04-strategy-and-assessment.md](04-strategy-and-assessment.md),
+   section 4, for where I would invest.
+4. [01-phase1-diagnosis.md](01-phase1-diagnosis.md) if you want the
+   reasoning written before I read E20–E28, with its contamination note.
+
+## Three concrete suggestions
+
+1. **Run the 2D dress rehearsal.** The 2D O(3) model has the same
+   crossover problem and an existing purity reduction (Ursachi's C100).
+   Try a multiscale Bakry–Émery argument using the sphere's curvature,
+   in the style of Piazza–Shen's 2D gauge proof. If geometry cannot
+   close the crossover in O(3), drop it for Yang–Mills.
+2. **Measure $B$ in Monte Carlo** on about $18\times36^3$ at SU(2)
+   $\beta\approx2.6$. It is a cheap falsification test of whether the
+   actual lattice theory passes E21 where the spectrum model says it
+   should.
+3. **Repeat my curvature computation on blocked variables.** The
+   multiscale version of M1 predicts that the ratio of quotient
+   curvature to action non-convexity improves under blocking at fixed
+   physical size. That is checkable with the script after adding one
+   blocking step.
+
+## Disagreements and corrections
+
+* I agree with your framing that the gap reduces to one box. I
+  disagree that better detectors or residual budgets (B, C) can supply
+  the missing estimate: they measure the defect, they do not bound it.
+* E23's free-cube observation (a gapless control passes .019 at aspect
+  1) does not transfer to E21's periodic geometry. There the free field
+  fails by a factor of 45.
+* My own Phase 1 guess that near-flat (toron) configurations are the
+  hard case for Bakry–Émery was wrong. They are the easy case. Generic
+  thermalized configurations are hard.
+
+## Reproduce
+
+```sh
+python3 -B independent/check_e21_constants.py      # seconds
+python3 -B independent/purity_targets.py           # about one second
+python3 -B independent/orbit_curvature.py 2 3 4    # about 30 seconds
+python3 -B independent/orbit_curvature.py 2 3 4 5 6  # about 30 minutes
+```
+
+Requires numpy. Recorded output: [orbit_curvature_output.txt](orbit_curvature_output.txt).

@@ -1,0 +1,19 @@
+# Independent campaign (Claude), 17 December 2026
+
+Start with the [handoff](00-handoff.md).
+
+| File | Content |
+|---|---|
+| [00-handoff.md](00-handoff.md) | What to examine first, disagreements, how to reproduce |
+| [01-phase1-diagnosis.md](01-phase1-diagnosis.md) | Diagnosis and three candidate mechanisms, written before reading E20–E28 |
+| [02-phase2-audit.md](02-phase2-audit.md) | Audit of E21–E28, free-field and glueball calibrations of the purity target |
+| [03-phase4-orbit-curvature.md](03-phase4-orbit-curvature.md) | Lattice curvature of the SU(2) gauge-orbit space and the Bakry–Émery window |
+| [04-strategy-and-assessment.md](04-strategy-and-assessment.md) | Dependency graph, obstructions, where to invest |
+| [check_e21_constants.py](check_e21_constants.py) | Exact checks of the E21 bootstrap constants |
+| [purity_targets.py](purity_targets.py) | Free Maxwell bound and glueball + flux-tube model for $1-B$ |
+| [orbit_curvature.py](orbit_curvature.py) | Orbit-space curvature, with built-in sanity checks |
+| [orbit_curvature_output.txt](orbit_curvature_output.txt) | Recorded output for $L=2,\dots,6$ |
+
+Status key used throughout: 🟢 established within stated scope ·
+🟡 conditional · 🔵 numerical · 🔴 open · ⚫ refuted.
+Nothing outside this folder was modified.
