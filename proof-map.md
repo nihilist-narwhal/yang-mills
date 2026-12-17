@@ -590,6 +590,36 @@ in the history. It sums over all inner color-invariant tests.
   Test which relative signals survive between cells. Exact spatial
   reconstruction in E5 gives no estimate on the temporal decay.
 
+#### E18. Does local error correction force a topological signal?
+
+* 🟢 [Local operations](cleaning.md). On a finite SU(2) spatial
+  torus, an operator commuting with all the specified errors
+  is a linear combination of eight flat center twists. The sum
+  of commutator defects over a bounded number of dispersed
+  layers controls the operator-norm distance to that algebra.
+* 🟢 [Erasure on a low transfer band](finite-code.md). Apply the
+  link rotations and then random phases of the E5 short traces.
+  With polynomial trace resolution, all that survives up to
+  the stated error is a measurement of center flux, even for
+  inputs entangled with a reference.
+* 🟢 [Gapless stress test](softcode.md). In free Maxwell theory
+  a soft pair passes the approximate local Knill–Laflamme test
+  even for extensive arrays of separated balls. A connected
+  detector on the scale of one wavelength sees it.
+* 🔴 The error layers can inject high energy. No implication
+  from long physical lifetime to survival of those layers has
+  been proved.
+* 🟢 [A surviving classical bit](surviving-bit.md). A slow
+  transfer vector and the vacuum encode a bit that remains
+  distinguishable under every update preserving the stationary
+  pair law with an untouched neighboring slice. This includes
+  vectors concentrated on rare configurations.
+* 🟡 For these errors a uniform output distance below $2/\pi$
+  on all the binary tests gives contraction at the chosen stride,
+  with reconstruction and totality needed for the physical gap.
+  🔴 The erasing rotations fail the pair constraint. A replacement
+  with a sufficient contraction estimate remains open.
+
 ### B. Compare successive net losses directly
 
 In [bridge.md §5](bridge.md#5-moving-both-cuts-avoids-the-short-arc-norm)

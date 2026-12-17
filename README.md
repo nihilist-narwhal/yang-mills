@@ -1,6 +1,6 @@
 # Yang–Mills existence and mass gap research
 
-[Proof map](proof-map.md) · [Seventeen-page visual guide (PDF)](proof-map.pdf) · [Official problem](https://www.claymath.org/wp-content/uploads/2022/06/yangmills.pdf#page=6)
+[Proof map](proof-map.md) · [Eighteen-page visual guide (PDF)](proof-map.pdf) · [Official problem](https://www.claymath.org/wp-content/uploads/2022/06/yangmills.pdf#page=6)
 
 [Seven stress tests](walls.md) · [Gapless controls](controls-gapless.md) · [Shared boundary and color singlets](tensor.md)
 
@@ -11,13 +11,15 @@
 The mass gap is open. The [proof map](proof-map.md) tracks the
 logical dependencies. The [source assessment](sources.md) records
 which outside inputs have been checked. For the latest work, read
-[the hidden partner](partner.md) and [delayed response](delayed.md).
-In the one-site SU(2) model an entire history of loop sizes can
-miss a signed orientation signal. At weak coupling its limiting
-correlation function matches that of the size imbalance. The
-[physical decay test](memory.md) still needs control of long
-delays in spatially extended systems. The [exit criterion](escape.md)
-and continuum construction also remain open.
+[local errors and center flux](cleaning.md),
+[finite precision on the low band](finite-code.md) and
+[the soft-photon counterexample](softcode.md). A designed
+sequence of local random errors on the finite SU(2) spatial
+torus leaves only a classical flux distribution in the stated
+limit. [A slow signal protects a bit](surviving-bit.md) against
+a different class of updates preserving a neighboring slice.
+Obtaining erasure for those physical updates remains open. The physical gap and the continuum
+construction remain open.
 
 The first 18 commits reproduce the Yang–Mills directory of the
 [original research branch](https://github.com/nihilist-narwhal/ising-conformal-invariance/tree/906033924b6936d5e676f4538d176eba37c28051/yang-mills)
@@ -49,6 +51,10 @@ Numerical checks alone cannot turn a result green.
 | [Disagreement after a coupled update](disagreement.md) | 🟢 SU(2) obstruction in a shrinking physical collar |
 | [Second moment of remote sensitivity](scramble.md) | 🟢 Finite whole-box estimate and thin SU(2) color application |
 | [Tuned SU(2) corner](corner.md) | 🟢 Near-perfect correlation in the stated weak-coupling regime and exact separation of the extra color direction |
+| [Local errors and topology](cleaning.md) | 🟢 Finite SU(2) commutant and strong-noise discrimination limit. 🔴 Link to physical persistence |
+| [Finite precision erasure](finite-code.md) | 🟢 Engineered channel on a low transfer band, including a reference system |
+| [Bit protected by slow decay](surviving-bit.md) | 🟢 Stationary pair inequality. 🟡 Gap implication under reconstruction and totality. 🔴 Physical erasure |
+| [Soft photons and separated detectors](softcode.md) | 🟢 Gapless comparison in free Maxwell theory |
 | [Hidden orientation partner](partner.md) | 🟢 One-site symmetry and limiting rate equality. 🔴 Extended spatial lattice |
 | [Time-dependent background](response.md) | 🟢 Quadratic determinant in the specified background gauge only |
 | [Positive sum for the spectral edge](memory.md) | 🟢 Spectral identity. 🟡 Application assumes reconstruction and totality. 🔴 Uniform decay |

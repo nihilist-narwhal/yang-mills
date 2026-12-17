@@ -38,7 +38,7 @@ def link(x,y,s,url):
 def page(n,title,subt):
     box(0,0,W,H,bg)
     txt(36,34,'MATHEMATICAL PHYSICS     /     YANG–MILLS',9,'M',teal)
-    txt(624,34,'PROOF MAP     %02d / 17'%n,9,'M',sub,'r')
+    txt(624,34,'PROOF MAP     %02d / 18'%n,9,'M',sub,'r')
     ln(36,45,624,45)
     txt(36,87,title,28,'S')
     txt(36,112,subt,11,'R',sub,width=588)
@@ -694,5 +694,54 @@ row(52,716,['A spatial plaquette generally changes when one link is inverted. De
 link(36,818,'Hidden partner',research+'partner.md')
 link(230,818,'Transfer check',research+'check_retained.py')
 link(454,818,'Spatial readings',research+'relative.md')
+c.showPage()
+page(18,'What can survive local errors?',
+     'On a finite SU(2) spatial torus, the answer depends on which errors the signal must survive.')
+box(36,136,588,89,ink,8)
+txt(52,160,'A DESIGNED NOISE PROCESS',10,'B','#89DAD0')
+row(52,184,['Rotate links in local color frames. Randomize phases using short loop readings.',
+            'Hide the random choices. The circuit depth stays bounded as the lattice grows.'],555,11,18,white)
+cap(265,'01     THREE FLUX BITS CAN REMAIN')
+badge(617,265,'ESTABLISHED')
+box(36,285,588,140,pale,8)
+for j in range(8):
+    x=54+(j%4)*54
+    y=310+44*(j//4)
+    box(x,y,45,33,white,4)
+    txt(x+22.5,y+21,format(j,'03b'),11,'M',teal,'c')
+txt(157,411,'Eight classical labels',10,'B',teal,'c')
+row(288,310,['For a low transfer band the output can be',
+             'made arbitrarily close to a measurement',
+             'of global center flux followed by preparation',
+             'of a fixed state for that flux. Even an',
+             'entangled reference cannot restore a',
+             'qubit hidden within one sector.'],324,10.4,17,ink)
+cap(469,'02     A GAPLESS SIGNAL CAN HIDE LOCALLY')
+badge(617,469,'COMPARISON')
+for j in range(2):
+    x=50+103*j
+    box(x,502,90,90,pale,4)
+    if j==0:
+        for a in range(4):
+            for b in range(4):
+                circle(x+15+20*a,517+20*b,4.5,teal)
+    else:
+        circle(x+45,547,36,ochre)
+    txt(x+45,612,['Separated','Connected'][j],9,'B',ink,'c')
+row(268,509,['A soft photon pair can hide from a joint',
+             'measurement on many separated detectors.',
+             'One connected detector spanning its wavelength',
+             'can read a signal. This happens in the vacuum',
+             'sector of free Maxwell theory, without winding.'],349,10.6,18)
+box(36,657,588,120,'#F4EAD5',7)
+txt(52,682,'What does a long lifetime actually protect?',11,'B',ochre)
+badge(610,682,'OPEN')
+row(52,706,['A slow mode protects a bit under updates that preserve the joint law with',
+            'an untouched neighbor in time. The designed errors fail this condition.',
+            'Can an update meeting that condition still erase the bit at a fixed stride?'],550,10.5,18,ink)
+link(36,818,'Center flux',research+'cleaning.md')
+link(177,818,'Finite precision',research+'finite-code.md')
+link(330,818,'Surviving bit',research+'surviving-bit.md')
+link(451,818,'Maxwell control',research+'softcode.md')
 c.showPage()
 c.save()
