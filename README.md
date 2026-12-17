@@ -1,6 +1,6 @@
 # Yang–Mills existence and mass gap research
 
-[Proof map](proof-map.md) · [Ten-page visual guide (PDF)](proof-map.pdf) · [Official problem](https://www.claymath.org/wp-content/uploads/2022/06/yangmills.pdf#page=6)
+[Proof map](proof-map.md) · [Eleven-page visual guide (PDF)](proof-map.pdf) · [Official problem](https://www.claymath.org/wp-content/uploads/2022/06/yangmills.pdf#page=6)
 
 [Seven stress tests](walls.md) · [Gapless controls](controls-gapless.md) · [Shared boundary and color singlets](tensor.md)
 
@@ -11,12 +11,14 @@
 The mass gap is open. The [proof map](proof-map.md) tracks the
 logical dependencies. The [source assessment](sources.md) records
 which outside inputs have been checked. For the latest work, read
-[the twist bound](twist.md) and [the box resampling test](boxes.md).
-A slow Wilson response must twist even when it can adapt to the
-whole configuration. Curvature can pay that cost. The open test
-is whether resampling one physical size of box changes the signal
-too little to sustain a massless excitation. The earlier
-[noisy measurement test](blocks.md) also passes in a massless model.
+[whole-box updates](redraw.md) and [shared exterior color](anchor.md).
+The whole-box test removes the starting estimate from the
+[earlier box argument](boxes.md). Two copies evolving from a
+common field give a direct way to express the effect of a single
+redraw. The open part is to control that effect at fixed physical
+sizes, including the contribution of arbitrarily late updates.
+A shared exterior can let a color-neutral observable respond
+linearly to fluctuations inside.
 
 The first 18 commits reproduce the Yang–Mills directory of the
 [original research branch](https://github.com/nihilist-narwhal/ising-conformal-invariance/tree/906033924b6936d5e676f4538d176eba37c28051/yang-mills)
@@ -45,6 +47,8 @@ Numerical checks alone cannot turn a result green.
 | [Length-six reconstruction of the spatial orbit](relative.md#1-a-length-six-generating-set-up-to-the-center) | 🟢 Almost surely up to three winding signs on a finite SU(2) spatial torus |
 | [Cost of the relative winding signs](relative.md#3-spending-the-three-bits-once) | 🟢 Finite entropy bound averaged over the position of the pin |
 | [Gap test from local relative data](relative.md#4-the-gap-test-can-use-only-the-short-loop-arrays) | 🟡 Same spectral rate under the stated hypotheses, including bounded invariant witnesses |
+| [Whole-box dynamics and two-copy experiment](redraw.md) | 🟢 Finite inequalities. 🟡 The physical consequence uses the fixed-pin hypotheses |
+| [Exterior color in a Wilson box](anchor.md) | 🟢 Fixed-size SU(2) weak-coupling example. 🔴 Averaged physical end overlaps |
 | [Minimum twist and signed cancellation](twist.md) | 🟢 Finite SU(2) bound for slow stochastic modes. 🟡 Link to physical predictions uses the fixed-pin hypotheses |
 | [Resampling overlapping boxes](boxes.md) | 🟢 Finite SU(2) inequality. 🔴 Clearing its threshold at a fixed physical size |
 | [Information in a complete block](blocks.md) | 🟢 Finite Wilson bound with noisy neighboring history in a short scale range |

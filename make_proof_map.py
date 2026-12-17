@@ -38,7 +38,7 @@ def link(x,y,s,url):
 def page(n,title,subt):
     box(0,0,W,H,bg)
     txt(36,34,'MATHEMATICAL PHYSICS     /     YANG–MILLS',9,'M',teal)
-    txt(624,34,'PROOF MAP     %02d / 10'%n,9,'M',sub,'r')
+    txt(624,34,'PROOF MAP     %02d / 11'%n,9,'M',sub,'r')
     ln(36,45,624,45)
     txt(36,87,title,28,'S')
     txt(36,112,subt,11,'R',sub,width=588)
@@ -402,10 +402,60 @@ txt(52,712,'The interacting test',12,'B',ochre)
 badge(609,712,'OPEN')
 row(52,737,['Hide the middle eighth. Can predictions from opposite ends keep their normalized',
             'overlap below 5 / 32? That would reduce the scaled response on enlargement.',
-            'Both the initial bound and sustained reduction remain open for Wilson.'],555,10.6,16,ink)
+            'Page 11 removes the initial bound by changing the update rule.'],555,10.6,16,ink)
 research='https://github.com/nihilist-narwhal/yang-mills/blob/codex/yang-mills-recon/'
 link(36,819,'Twist and curvature',research+'twist.md')
 link(253,819,'Box test',research+'boxes.md')
 link(472,819,'Calibration',research+'check_boxes.py')
+c.showPage()
+
+page(11,'Redraw one box, then compare',
+     'Replacing link derivatives with whole-box updates removes the need for a starting estimate.')
+box(36,133,588,77,ink,8)
+txt(52,155,'THE EXPERIMENT',9,'B','#89DAD0')
+row(52,177,['Make two copies of an equilibrium field. Redraw one box in one copy. Evolve both',
+            'independently. How much did that single change reduce their final agreement?'],555,11,16,white)
+cap(244,'01     THE INITIAL COST IS NOW KNOWN')
+badge(620,244,'ESTABLISHED')
+box(36,265,588,123,pale,8)
+for start in (58,160):
+    for i in range(6):
+        for j in range(6):
+            shade=teal if (2*i+j)%5>1 else ink
+            if start==160 and i in (2,3) and j in (2,3):
+                shade=ochre
+            box(start+i*11,286+j*11,9,9,shade,1)
+txt(91,370,'Original',9,'B',ink,'c')
+txt(193,370,'One redraw',9,'B',ink,'c')
+row(252,287,['The change in the expected product equals a',
+            'conditional variance. Integrated over update',
+            'time, the cost for the initial box equals the',
+            'variance left after one unit of evolution.',
+            'This identity holds at every finite cutoff.'],356,10.8,17,ink)
+cap(427,'02     THE EXTERIOR CAN SUPPLY A COLOR DIRECTION')
+badge(620,427,'CONTROL')
+row(36,454,['One color-neutral observable in a four-dimensional SU(2) box. The boundary touching',
+            'the interior stays fixed. Only an exterior loop used by the observable changes.'],588,11,17)
+box(36,497,588,153,white,7)
+txt(52,520,'Overlap of predictions from opposite ends',11,'B',ink)
+txt(603,520,'128 sites per direction',9,'R',sub,'r')
+for j,(label,value) in enumerate([('Trivial loop',.096126),('Small rotation',.238736)]):
+    y=547+j*32
+    txt(52,y+4,label,10,'R',ink)
+    box(177,y-7,value*1400,14,teal,2)
+    txt(602,y+4,'%.3f'%value,10,'M',ink,'r')
+mark=177+1400*5/32
+ln(mark,530,mark,596,red,1.5)
+txt(mark,610,'5 / 32',9,'B',red,'c')
+txt(52,633,'Fixed box, weak-coupling limit. The physical experiment averages over exteriors.',10,'R',sub)
+box(36,677,588,109,'#F4EAD5',7)
+txt(52,701,'Can the shared direction survive at large scales?',12,'B',ochre)
+badge(609,701,'OPEN')
+row(52,726,['Under the fixed-pin assumptions, a zero gap forces a high overlap somewhere on',
+            'a finite list of physical sizes. The proof allows that list to span a huge range.',
+            'A test using two copies must also account for arbitrarily late updates.'],555,10.6,17,ink)
+link(36,819,'Whole-box argument',research+'redraw.md')
+link(253,819,'Exterior color',research+'anchor.md')
+link(472,819,'Finite checks',research+'check_redraw.py')
 c.showPage()
 c.save()

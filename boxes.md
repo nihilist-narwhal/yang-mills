@@ -2,6 +2,10 @@
 
 [Map](proof-map.md) · [Why the curvature sign matters](twist.md) · [Checks](check_boxes.py)
 
+**Follow-up.** [Whole-box dynamics](redraw.md) removes the
+starting bound from the iteration in §5 and gives a two-copy
+test with the same end threshold.
+
 Freeze the exterior of a four-dimensional cube and resample its
 interior. Can this change a candidate slow mode by a large amount
 compared with its link gradient? A zero physical gap would require

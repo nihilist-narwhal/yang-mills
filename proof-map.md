@@ -21,6 +21,7 @@ flowchart TD
     R["Uniform exponential decay on a total family"] <--> E
     P["Energy coercivity off the vacuum"] <--> E
     K["Fixed pin, uniform positive long-time loss"] <--> E
+    U["Whole-box end overlaps or integrated two-copy loss"] --> K
     J["Observation cost along the fixed-pin path"] --> K
     Z["Conditional box gap above threshold at one physical size"] --> W
     W["Window gradient bound or raw link cost bound"] --> K
@@ -454,6 +455,26 @@ in the history. It sums over all inner color-invariant tests.
   a starting bound and a uniform margin at successive scales.
 * 🔴 Neither box estimate at the required strength has been
   obtained for Wilson. The numerical calibration is scalar.
+
+#### E11. Update a physical box in one move
+
+* 🟢 [Whole-box resampling](redraw.md) removes the starting
+  estimate in E10. For two close predictions on separated
+  slices, a finite list of end tests must contain a high overlap.
+  The proof uses conditional independence outside the one-plaquette
+  neighborhood, with volume-independent constants.
+* 🟢 [Two copies](redraw.md#6-a-two-copy-version-without-spectral-projection)
+  express the alternative integrated test directly on a smoothed
+  predictor. A single redraw before independent evolution changes
+  the expected product of the final readings by a conditional variance.
+* 🟡 Under the fixed-pin hypotheses a zero physical gap would force
+  such persistent predictions. Bounds below $5/32$ by a uniform
+  margin over sufficiently many fixed sizes would contradict them.
+* 🟢 [One Wilson counterexample to a symmetry shortcut](anchor.md)
+  at fixed size and weak coupling lets a shared exterior change
+  the end overlap from below to above $5/32$ for the same singlet.
+* 🔴 The averaged bound for the actual target remains open.
+  The integrated version must control late update times.
 
 ### B. Compare successive net losses directly
 
