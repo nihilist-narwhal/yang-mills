@@ -387,6 +387,29 @@ give a way to test E6 without aligning the whole lattice.
   and condition on earlier readings. Controlling one group at a
   time without that history would miss the dispersed bit.
 
+#### E8. Can earlier answers change where the observer should look?
+
+[Adaptive queries and fresh samples](adaptive.md) compare a
+single SU(2) Wilson lattice to independent lattices answering
+successive questions. The policy sees its own previous answers
+and starts with private randomness independent of the field.
+
+* 🟢 For fixed-size patches outside one another’s buffers and
+  far from the target, replacing the first answer first bounds
+  total variation by the number of queries times the largest
+  single patch versus exterior TV distance. Even exact patch data
+  are allowed. The available Wilson estimate gives a small power
+  of the inverse coupling for the query budget.
+* 🟡 Assume (2) in adaptive.md for every fixed smooth invariant
+  stencil along one sequence with exponent three. For spacing
+  $N^b$ up to fixed factors and subpower corrections on a spatial
+  slice of side $N$, an entire packing of noisy queries then
+  loses the exterior signal when $b>1/3$. For exact readings
+  $b>1/2$ suffices.
+* 🔴 The sparse requests from E7 have smaller spacings and their
+  exceptional labels use the field. Combining separately safe
+  transcripts in the same field still requires proof.
+
 ### B. Compare successive net losses directly
 
 In [bridge.md §5](bridge.md#5-moving-both-cuts-avoids-the-short-arc-norm)

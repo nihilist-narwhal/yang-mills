@@ -279,7 +279,8 @@ fixed noise level. The group relation is very nonlocal. This law
 shows precisely why (1), flat local marginals and all fixed-degree
 tests would be insufficient on their own.
 
-**Next test.** For the genuine Wilson law expose the requested
+**Next test.** [The adaptive comparison](adaptive.md) covers a separated subclass.
+For the genuine Wilson law expose the requested
 components in a fixed order. At each component compare its two
 conditional marginal laws *given the actual earlier readings*.
 A sum of expected conditional KL divergences tending to zero,
