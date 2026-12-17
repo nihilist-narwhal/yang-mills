@@ -35,6 +35,9 @@ flowchart TD
     B --> R
     V["Visibility with a suitable dense family"] --> R
     PP["Periodic purity ≥ 0.981 on one box at each cutoff"] --> LG["Uniform large-volume lattice gap at bounded physical stride"]
+    AC["Averaged two-redraw cost below 1/4 by a fixed margin"] --> LG
+    BC["Worst three-step bridge correlation below 1/2 by a fixed margin"] --> LG
+    EV["Invariant space-time variance bound at scale β a²"] --> LG
     LG --> LT["Control the limits and identify the same vacuum and total family"]
     LT --> R
     E --> F["Existence and gap in the same theory for every G"]
@@ -669,6 +672,26 @@ in the history. It sums over all inner color-invariant tests.
   thermal trace relative to its largest eigenvalue. The extensive
   errors in the local quadratic comparison overwhelm the holonomy
   cost there. The construction and continuum passage are also open.
+
+#### E29–E33. Where can a volume factor cancel?
+
+* 🟢 [Independent review](E29-E32-review.md) and [gauge curvature](E29-ward.md).
+  Invariant functions have a mandatory Hessian cost on simple graphs.
+  [E30](E30-transfer.md) converts a space-time variance estimate to
+  a physical transfer bound. It gives an explicit strong-coupling
+  result. The needed weak-coupling estimate remains open.
+* 🟡 [Bridge test](E31-bridge.md). Maximal correlation below $1/2$
+  by a uniform margin between the two interiors of a three-stride
+  bridge would suffice. A rare corridor defeats this worst-case test.
+* 🟡 [Averaged criterion](E32-average.md). Instead bound $c_2$
+  strictly below $1/4$ at a stride bounded in physical units.
+  Both criteria need the relevant spatial volumes. They do not
+  inherit E21's enlargement argument.
+* 🟢 [Midpoint identity](E33-midpoint.md). A signed quadratic form
+  measures the difference from the threshold. The averaged test
+  tensorizes and passes the exact corridor control. 🔴 Prove a
+  uniform positive difference relative to conditional variance
+  on the interacting SU(2) lattice.
 
 ### B. Compare successive net losses directly
 

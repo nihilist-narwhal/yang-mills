@@ -10,7 +10,17 @@
 
 The mass gap is open. The [proof map](proof-map.md) tracks the
 logical dependencies. The [source assessment](sources.md) records
-which outside inputs have been checked. **Current question.** How large must
+which outside inputs have been checked.
+
+**Current direction.** [Review of the independent branch](E29-E32-review.md).
+[E29](E29-ward.md) bounds the curvature gain from gauge invariance
+at every configuration on simple graphs. [E30](E30-transfer.md)
+uses this gain for a strong-coupling transfer gap. At weak coupling
+the main candidate is [E32](E32-average.md), an averaged variance
+inequality that tensorizes over independent systems. [E33](E33-midpoint.md)
+gives its exact error term and small interacting tests.
+
+**Periodic criterion.** How large must
 a periodic SU(2) lattice be before the [one-box purity test](E21-pairing.md)
 can work at weak coupling? The [new neutral-sector estimate](E28-neutral.md)
 rules out even a center-projected test on cubes with $\beta\ge A L^{16}$,
@@ -19,7 +29,7 @@ also gives exponentially close levels across the eight flux sectors.
 At fixed spatial size the [state count](E27-count.md) and
 [one-loop noise law](E25-periodic.md) give finer diagnostics.
 
-**The main open step** is to control the full interacting trace at
+**The open step for this route** is to control the full interacting trace at
 a bounded physical scale, with lattice side growing much faster.
 See the [detector experiments](E22-E24-overview.md) and
 [reading log](E21-reading.md). The alternative
@@ -45,6 +55,10 @@ Numerical checks alone cannot turn a result green.
 
 | Claim | Status |
 |---|---|
+| [Gauge Hessian cost](E29-ward.md) | 🟢 Uniform on simple graphs. Uses the independent branch's radius-two convention |
+| [Euclidean to physical gap](E30-transfer.md) | 🟢 SU(2) for $\beta<3/[4(2+\sqrt6)]$ and spatial periods ≥ 3. 🟡 Beyond this needs variance input |
+| [Three-step bridge](E31-bridge.md) and [averaged test](E32-average.md) | 🟡 Physical application needs a uniform bound. 🟢 Product rules and exact rare-event example |
+| [Midpoint cancellation](E33-midpoint.md) | 🟢 Identity and smooth diffusion limit. 🔴 Wilson bound at physical stride |
 | [Growing cubes and low neutral states](E28-neutral.md) | 🟢 Finite SU(2) bounds for $\beta\ge A L^{16}$. [Checks](check_periodic.py) |
 | [Small winding-sector splittings](E26-barrier.md) | 🟢 Upper bounds in the same regime |
 | [Periodic trace](E25-periodic.md) and [state count](E27-count.md) | 🟢 Fixed lattice weak-coupling asymptotics |

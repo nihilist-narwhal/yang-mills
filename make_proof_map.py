@@ -38,7 +38,7 @@ def link(x,y,s,url):
 def page(n,title,subt):
     box(0,0,W,H,bg)
     txt(36,34,'MATHEMATICAL PHYSICS     /     YANG–MILLS',9,'M',teal)
-    txt(624,34,'PROOF MAP     %02d / 21'%n,9,'M',sub,'r')
+    txt(624,34,'PROOF MAP     %02d / 22'%n,9,'M',sub,'r')
     ln(36,45,624,45)
     txt(36,87,title,28,'S')
     txt(36,112,subt,11,'R',sub,width=588)
@@ -864,6 +864,42 @@ row(36,718,['The comparison pays an error on every link to detect a cost of orde
             'on small-box energies and leaves the continuum mass gap open.'],588,11,18)
 for x,t,url in [(36,'Noise law','E25-periodic.md'),(184,'Winding barrier','E26-barrier.md'),
                 (344,'State count','E27-count.md'),(488,'Neutral trial states','E28-neutral.md')]:
+    link(x,818,t,research+url)
+c.showPage()
+page(22,'Averaging over the starting slice',
+     'Independent curvature work and its connection to a transfer test with no count of modes.')
+cap(153,'01     WHAT GAUGE INVARIANCE BUYS')
+badge(619,153,'ESTABLISHED')
+row(36,181,['On a simple lattice the gauge constraint forces a nonzero Hessian cost.',
+            'For four-dimensional SU(2) the curvature lower bound rises from 1/2 to 3/4.',
+            'A Gaussian observation then gives a physical lattice gap at β below 0.1685.'],588,11,18)
+box(36,245,588,163,pale,7)
+txt(54,271,'TWO CONDITIONAL REDRAWS',10,'B',teal)
+for j in range(4):
+    ln(112+108*j,323,181+108*j,323,teal,1.5)
+for j,label in enumerate(['Y','X₁','Y₁','X₂','Y₂']):
+    x=92+108*j
+    circle(x,323,20,ink if j%2==0 else teal)
+    txt(x,327,label,11,'B',white,'c')
+row(54,371,['Hold the starting slice A. Draw each X from the bridge between A and the',
+            'current Y, then draw a new endpoint from X. Finally average over A.'],550,10.5,17,ink)
+cap(446,'02     HOW MUCH OF THE ENDPOINT SURVIVES?')
+badge(619,446,'CONDITIONAL')
+row(36,474,['Compare the covariance between readings of Y and Y₂ with the original',
+            'conditional variance. A ratio below 1/4 by a fixed margin for every reading',
+            'would suffice at a bounded physical stride, uniformly over the required boxes.'],588,11,18)
+box(36,553,588,108,ink,7)
+txt(54,579,'SIX INTERACTING BINARY PLAQUETTES    /    SLOW CONTROL',9,'B','#89DAD0')
+for x,value,lab in [(54,'0.01889','Lower estimate from the test'),(346,'0.01895','Direct transfer gap')]:
+    txt(x,619,value,22,'S',white)
+    txt(x,641,lab,10,'R',white)
+cap(704,'03     OPEN AT THE PHYSICAL SCALE')
+badge(619,704,'OPEN')
+row(36,733,['Independent copies leave the worst ratio unchanged. The interacting estimate',
+            'needs control of the midpoint error in E33, including the vacuum average.',
+            'The small binary experiment is a numerical check only.'],588,11,18)
+for x,t,url in [(36,'Independent review','E29-E32-review.md'),(201,'Physical gap','E30-transfer.md'),
+                (349,'Averaged test','E32-average.md'),(491,'Midpoint error','E33-midpoint.md')]:
     link(x,818,t,research+url)
 c.showPage()
 c.save()
