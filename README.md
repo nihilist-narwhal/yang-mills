@@ -12,13 +12,19 @@ The mass gap is open. The [proof map](proof-map.md) tracks the
 logical dependencies. The [source assessment](sources.md) records
 which outside inputs have been checked.
 
-**Current direction.** [Review of the independent branch](E29-E32-review.md).
-[E29](E29-ward.md) bounds the curvature gain from gauge invariance
-at every configuration on simple graphs. [E30](E30-transfer.md)
-uses this gain for a strong-coupling transfer gap. At weak coupling
-the main candidate is [E32](E32-average.md), an averaged variance
-inequality that tensorizes over independent systems. [E33](E33-midpoint.md)
-gives its exact error term and small interacting tests.
+**Latest results.** [E34](E34-sharp.md) proves the independent
+branch's sharp Wilson Hessian conjecture by a Fourier transform
+around one plaquette. [E35](E35-transfer.md) gives an explicit
+strong-coupling transfer gap for compact connected simple groups.
+For four-dimensional SU(2) its range is $0<\beta<3/16$.
+
+**Which approach survives at weak coupling?** [E36](E36-vacuum.md)
+rules out a pointwise vacuum-curvature hypothesis even for arbitrarily
+long transfer steps. The [averaged criterion](E32-average.md) and
+[its midpoint error](E33-midpoint.md) remain open on the interacting
+physical trajectory. [E37](E37-seven-eighths.md) proves a sharp
+seven-eighths guarantee in the Gaussian singlet control with free
+spatial boundary. See also the [first independent review](E29-E32-review.md).
 
 **Periodic criterion.** How large must
 a periodic SU(2) lattice be before the [one-box purity test](E21-pairing.md)
@@ -55,8 +61,12 @@ Numerical checks alone cannot turn a result green.
 
 | Claim | Status |
 |---|---|
+| [Sharp Wilson Hessian](E34-sharp.md) | 🟢 All link configurations. Both endpoints attained on even SU($N$) grids |
+| [Strong-coupling gap](E35-transfer.md) | 🟢 Physical transfer, periodic spatial sides ≥ 3, within stated ranges. 🔴 Continuum limit |
+| [Pointwise vacuum curvature](E36-vacuum.md) | 🟢 Obstruction on regular orbits at all strides for SU(2), $\beta>13/25$ and large even cubes |
+| [Averaged mass estimate](E37-seven-eighths.md) | 🟢 Gaussian singlets, weak coupling first on fixed free cubes. 🔴 Joint scaling regime |
 | [Gauge Hessian cost](E29-ward.md) | 🟢 Uniform on simple graphs. Uses the independent branch's radius-two convention |
-| [Euclidean to physical gap](E30-transfer.md) | 🟢 SU(2) for $\beta<3/[4(2+\sqrt6)]$ and spatial periods ≥ 3. 🟡 Beyond this needs variance input |
+| [Euclidean to physical gap](E30-transfer.md) | 🟢 SU(2) for $\beta<3/[4(2+\sqrt6)]$ and spatial periods ≥ 3. See E35 for a stronger range |
 | [Three-step bridge](E31-bridge.md) and [averaged test](E32-average.md) | 🟡 Physical application needs a uniform bound. 🟢 Product rules and exact rare-event example |
 | [Midpoint cancellation](E33-midpoint.md) | 🟢 Identity and smooth diffusion limit. 🔴 Wilson bound at physical stride |
 | [Growing cubes and low neutral states](E28-neutral.md) | 🟢 Finite SU(2) bounds for $\beta\ge A L^{16}$. [Checks](check_periodic.py) |

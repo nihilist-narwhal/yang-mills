@@ -693,6 +693,24 @@ in the history. It sums over all inner color-invariant tests.
   uniform positive difference relative to conditional variance
   on the interacting SU(2) lattice.
 
+#### E34–E37. How far can curvature take us?
+
+* 🟢 [E34](E34-sharp.md) proves the sharp bound
+  $-d I\le\nabla^2 S\le d I$ for SU(2), with an extension to unitary
+  representations. [E35](E35-transfer.md) gives a physical lattice
+  gap for compact connected simple groups at strong coupling,
+  including four-dimensional SU(2) for $0<\beta<3/16$.
+* 🟢 [E36](E36-vacuum.md) shows why a uniform positive lower bound
+  on one-sided vacuum curvature cannot supply the missing estimate.
+  A regular SU(2) orbit defeats every stride on sufficiently large
+  even spatial tori at $\beta>13/25$. This only blocks the pointwise
+  argument, leaving conditional variance estimates open.
+* 🟢 [E37](E37-seven-eighths.md) proves the E32 test recovers at
+  least $7/8$ of the true gap in the free-cube Gaussian singlet
+  limit, sharply at fixed stride as the cube grows. 🔴 Control
+  the averaged midpoint error when interactions persist at
+  physical scales. The control's own gap vanishes as its side grows.
+
 ### B. Compare successive net losses directly
 
 In [bridge.md §5](bridge.md#5-moving-both-cuts-avoids-the-short-arc-norm)

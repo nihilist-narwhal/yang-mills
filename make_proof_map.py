@@ -38,7 +38,7 @@ def link(x,y,s,url):
 def page(n,title,subt):
     box(0,0,W,H,bg)
     txt(36,34,'MATHEMATICAL PHYSICS     /     YANG–MILLS',9,'M',teal)
-    txt(624,34,'PROOF MAP     %02d / 22'%n,9,'M',sub,'r')
+    txt(624,34,'PROOF MAP     %02d / 23'%n,9,'M',sub,'r')
     ln(36,45,624,45)
     txt(36,87,title,28,'S')
     txt(36,112,subt,11,'R',sub,width=588)
@@ -872,7 +872,7 @@ cap(153,'01     WHAT GAUGE INVARIANCE BUYS')
 badge(619,153,'ESTABLISHED')
 row(36,181,['On a simple lattice the gauge constraint forces a nonzero Hessian cost.',
             'For four-dimensional SU(2) the curvature lower bound rises from 1/2 to 3/4.',
-            'A Gaussian observation then gives a physical lattice gap at β below 0.1685.'],588,11,18)
+            'The improved E35 calculation gives a lattice gap for 0 < β < 3/16.'],588,11,18)
 box(36,245,588,163,pale,7)
 txt(54,271,'TWO CONDITIONAL REDRAWS',10,'B',teal)
 for j in range(4):
@@ -900,6 +900,41 @@ row(36,733,['Independent copies leave the worst ratio unchanged. The interacting
             'The small binary experiment is a numerical check only.'],588,11,18)
 for x,t,url in [(36,'Independent review','E29-E32-review.md'),(201,'Physical gap','E30-transfer.md'),
                 (349,'Averaged test','E32-average.md'),(491,'Midpoint error','E33-midpoint.md')]:
+    link(x,818,t,research+url)
+c.showPage()
+page(23,'How far does curvature take us?',
+     'The independent branch posed a sharp plaquette inequality and a test of vacuum curvature.')
+cap(152,'01     THE FOURTH CORNER')
+badge(619,152,'ESTABLISHED')
+box(36,172,588,162,pale,7)
+for x,y,x1,y1 in [(81,210,177,210),(177,210,177,296),(177,296,81,296),(81,296,81,210)]:
+    ln(x,y,x1,y1,teal,2)
+for j,(x,y) in enumerate([(81,210),(177,210),(177,296),(81,296)]):
+    circle(x,y,13,teal if j<3 else ochre)
+    txt(x,y+4,str(j+1),11,'B',white,'c')
+txt(237,207,'One rotation links the four corners.',12,'B',ink)
+row(237,232,['Carry the color rotation all the way around the square.',
+            'A four-mode Fourier transform gives the sharp Hessian',
+            'bound. In four dimensions this yields a transfer gap',
+            'for SU(2) up to β < 3/16 at fixed lattice spacing.'],366,10.8,19)
+cap(376,'02     WHERE THE POINTWISE PROOF FAILS')
+badge(619,376,'ESTABLISHED')
+row(36,405,['On sufficiently large even SU(2) cubes at β > 0.52, a single regular orbit',
+            'has negative conditional curvature for every time stride. This obstruction',
+            'still leaves open the possibility of a positive variance bound on average.'],588,11,18)
+box(36,492,588,122,ink,7)
+txt(54,517,'THE AVERAGED TEST    /    GAUSSIAN SINGLET CONTROL',9,'B','#89DAD0')
+txt(57,574,'7/8',33,'S',white)
+row(170,546,['Minimum fraction of the true gap recovered by the test.',
+            'This bound is sharp as the free cube grows at fixed stride.',
+            'In this ordered limit the gap itself tends to zero.'],435,10.6,19,white)
+cap(659,'03     THE REMAINING QUESTION')
+badge(619,659,'OPEN')
+row(36,691,['The Gaussian calculation sends β to infinity before increasing the side.',
+            'At fixed physical size the lattice grows together with β. The outstanding',
+            'estimate must keep track of interactions in that joint limit.'],588,11,19)
+for x,t,url in [(36,'Plaquette proof','E34-sharp.md'),(189,'Transfer bound','E35-transfer.md'),
+                (344,'Vacuum obstruction','E36-vacuum.md'),(509,'Gaussian test','E37-seven-eighths.md')]:
     link(x,818,t,research+url)
 c.showPage()
 c.save()
