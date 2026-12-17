@@ -6,7 +6,7 @@
 distinct numeric IDs parsed from [mirrored arXiv RSS](https://github.com/ehijano/rss_fetch)
 for December 1–17 in hep-lat, math-ph, math.PR, cond-mat.stat-mech
 and quant-ph. This includes cross-lists and updates to older papers.
-[Example feed](https://github.com/ehijano/rss_fetch/blob/main/rss_data/math-ph/2026-12-17_math-ph.xml).
+[Example feed](https://github.com/ehijano/rss_fetch/blob/master/rss_data/math-ph/2026-12-17_math-ph.xml).
 I read selected Hexagon works through author-hosted sources, including
 the December 17 release below. No live Hexagon index scan. I inspected
 source files and selected statements in the OpenAI and Anthropic
@@ -22,7 +22,7 @@ The assessments below concern usefulness for this project.
    The paper supplies a numerical verification pipeline. I found no
    Lean link for family 268 in the release contents.
 2. [Grover, arXiv:2611.07400](https://arxiv.org/abs/2611.07400),
-   [abstract mirror](https://github.com/ehijano/rss_fetch/blob/main/rss_data/cond-mat.str-el/2026-11-06_cond-mat.str-el.xml).
+   [abstract mirror](https://github.com/ehijano/rss_fetch/blob/master/rss_data/cond-mat.str-el/2026-11-06_cond-mat.str-el.xml).
    Extension to higher dimensions and to several near-degenerate
    states by symmetry twists. The distinction matters for flux sectors.
    Also see [Sussman and Alpöge, working archive](https://github.com/ethanwsussman/Yang--Mills-LLM-experiment),
@@ -96,7 +96,7 @@ The assessments below concern usefulness for this project.
   and block Gibbs-sampler criteria are possible comparisons. One
   would need a physical transfer comparison and uniform truncation bounds.
 * [Boban et al., 2612.26738](https://arxiv.org/abs/2612.26738),
-  December 17, and [Ke Shih's Hexagon 2612.00325v2](https://hexagonmath.org/2612.00325v2)
+  December 17, and [Hexagon 2612.00325v2](https://hexagonmath.org/2612.00325v2)
   with [later formal work](https://github.com/KeShih/proper-coloring-rapid-mixing).
   Tree updates and a local curvature budget are suggestive for
   constrained variables. Color availability at large degree is
