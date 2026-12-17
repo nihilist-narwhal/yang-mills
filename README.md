@@ -1,5 +1,20 @@
 # Yang–Mills reconnaissance from the 3D Ising campaign
 
+## Proof status
+
+Green means established here within the stated scope. Yellow means
+the conclusion depends on an unverified input. Red means open.
+Numerical checks alone cannot turn a result green.
+
+| Claim | Status |
+|---|---|
+| [Exact cancellation at the final observation precision](observation.md) | 🟢 Established |
+| [Early angular bound for SU(2)](early.md) | 🟢 Established |
+| [Early scalar bound and combined prediction estimate](nested.md) | 🟡 Conditional on the [ultraviolet source estimates](scalar.md) |
+| [Remaining integrated information bound](flow.md#6-a-scale-by-scale-diagnostic) | 🔴 Open |
+| [Far-boundary recovery estimate](bridge.md#5-moving-both-cuts-avoids-the-short-arc-norm) | 🔴 Open |
+| Four-dimensional Yang–Mills mass gap | 🔴 Open |
+
 **Latest result, conditional on ultraviolet source estimates.**
 At fixed physical period the earliest noisy measurement of two
 adjacent SU(2) slices has vanishing predictive power. This includes
