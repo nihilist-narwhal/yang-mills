@@ -22,6 +22,7 @@ flowchart TD
     P["Energy coercivity off the vacuum"] <--> E
     K["Fixed pin, uniform positive long-time loss"] <--> E
     J["Observation cost along the fixed-pin path"] --> K
+    Z["Conditional box gap above threshold at one physical size"] --> W
     W["Window gradient bound or raw link cost bound"] --> K
     N["Integrated observation bound on moving cuts"] --> L["Uniform near contraction"]
     L --> B{"Both bounds"}
@@ -431,6 +432,28 @@ in the history. It sums over all inner color-invariant tests.
   is a product of conditional shell contractions decaying faster
   than $N^{-3/2}$ with the history exceptions controlled as in
   (7) there. A physical mass gap would require a further argument.
+
+#### E10. Can curvature sustain a slow response?
+
+* 🟢 [Two plaquette rotations](twist.md) force the gradient of
+  any low stochastic mode to have mean squared covariant twist
+  at least $c/\beta$ times its gradient energy. The estimate
+  includes rare configurations. Even gradients of local loops
+  can give negative action curvature on weak backgrounds.
+* 🟢 [Resampling boxes](boxes.md) gives a sufficient finite
+  volume test. A conditional Poincaré gap for every box exterior
+  larger than $137.18\,\beta/R^2$ on side $R$ implies a positive
+  stochastic gap on the scale $\beta/R^2$.
+* 🟡 With E1 and its physical hypotheses, a weaker test on
+  projected predictions at $R=B/a$ for one fixed $B$ would
+  suffice. A zero physical gap forces an averaged response to
+  box resampling at every fixed physical size.
+* 🟢 [Two overlapping children](boxes.md#5-an-end-to-end-test-using-only-two-predictions)
+  give a contraction if two end predictions have normalized
+  overlap below $5/32$ at each of four cuts. Iteration needs
+  a starting bound and a uniform margin at successive scales.
+* 🔴 Neither box estimate at the required strength has been
+  obtained for Wilson. The numerical calibration is scalar.
 
 ### B. Compare successive net losses directly
 

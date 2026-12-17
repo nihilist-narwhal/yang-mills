@@ -38,7 +38,7 @@ def link(x,y,s,url):
 def page(n,title,subt):
     box(0,0,W,H,bg)
     txt(36,34,'MATHEMATICAL PHYSICS     /     YANG–MILLS',9,'M',teal)
-    txt(624,34,'PROOF MAP     0%d / 09'%n,9,'M',sub,'r')
+    txt(624,34,'PROOF MAP     %02d / 10'%n,9,'M',sub,'r')
     ln(36,45,624,45)
     txt(36,87,title,28,'S')
     txt(36,112,subt,11,'R',sub,width=588)
@@ -358,5 +358,54 @@ badge(609,704,'OPEN')
 row(52,729,['Very little shared information can coexist with a nearly perfect correlation of a','rare event. A Wilson argument must handle these tails or directly estimate how the','actual measured signal passes through each shell.'],555,10.8,16,ink)
 link(36,819,'Block and shell arguments',base+'blocks.md')
 link(422,819,'Finite checks',base+'check_blocks.py')
+c.showPage()
+
+page(10,'Can a slow signal keep its color?',
+     'Following the links around two squares can demand two different directions for the same color.')
+box(36,133,588,76,ink,8)
+txt(52,155,'THE DIFFERENCE FROM THE MASSLESS CONTROL',9,'B','#89DAD0')
+row(52,177,['A free wave can keep a fixed color frame. Any slow SU(2) Wilson response must twist,',
+            'even one chosen after seeing all the links. Curvature can cover that cost.'],555,11,16,white)
+cap(243,'01     A LOWER BOUND AND ITS LIMIT')
+badge(620,243,'ESTABLISHED')
+box(36,262,588,121,pale,8)
+for dx,dy,color in [(-48,-23,teal),(48,-23,ochre)]:
+    x,y=131,352
+    path=[(x,y),(x+dx,y+dy),(x+dx,y+dy-42),(x,y-42),(x,y)]
+    for (a,b),(d,e) in zip(path,path[1:]):
+        ln(a,b,d,e,color,2)
+    circle(x+dx,y+dy,3,color)
+    ln(x,y,x+dx*1.5,y-4,color,1.4)
+circle(131,352,4,ink)
+row(238,286,['Two rotations with different axes force a minimum','mean squared twist of order 1 / β per unit of',
+             'gradient energy. Concentrating on rare fields','costs derivatives. A local loop example shows',
+             'why the sign of the action still matters.'],365,10.8,17,ink)
+cap(423,'02     FREEZE THE EXTERIOR AND REDRAW THE INTERIOR')
+badge(620,423,'CONDITIONAL')
+row(36,450,['At one fixed physical side, a sufficiently large conditional gap in every box would',
+            'rule out slow predictions under the reconstruction and approximation hypotheses.',
+            'The weaker test tracks how much a particular prediction changes on resampling.'],588,11,17)
+box(36,507,588,155,white,7)
+txt(52,530,'Scaled conditional gap in a free scalar check',11,'B',ink)
+txt(603,530,'64 lattice steps per side',9,'R',sub,'r')
+for i,(label,value) in enumerate([('Massless',38.2656),('Mass × side = 10',138.2656)]):
+    y=557+i*32
+    txt(52,y+4,label,10,'R',ink)
+    box(177,y-7,value*2.65,14,teal,2)
+    txt(602,y+4,'%.2f'%value,10,'M',ink,'r')
+mark=177+137.179757*2.65
+ln(mark,540,mark,607,red,1.5)
+txt(mark,621,'Sufficient Wilson threshold    137.18',9,'B',red,'r')
+txt(52,645,'This number comes from the cost of overlapping boxes. It is dimensionless.',10,'R',sub)
+box(36,688,588,98,'#F4EAD5',7)
+txt(52,712,'The interacting test',12,'B',ochre)
+badge(609,712,'OPEN')
+row(52,737,['Hide the middle eighth. Can predictions from opposite ends keep their normalized',
+            'overlap below 5 / 32? That would reduce the scaled response on enlargement.',
+            'Both the initial bound and sustained reduction remain open for Wilson.'],555,10.6,16,ink)
+research='https://github.com/nihilist-narwhal/yang-mills/blob/codex/yang-mills-recon/'
+link(36,819,'Twist and curvature',research+'twist.md')
+link(253,819,'Box test',research+'boxes.md')
+link(472,819,'Calibration',research+'check_boxes.py')
 c.showPage()
 c.save()
