@@ -1,5 +1,23 @@
 # Yang–Mills reconnaissance from the 3D Ising campaign
 
+**Near contraction.** [Revealing the sum of adjacent slices](observation.md)
+makes them independent at a finite observation precision.
+A bound on the integrated response after projection onto
+gauge orbits would control how much predictive variance is lost.
+The strongest unprojected test can overestimate the response by
+a factor growing with spatial volume, just from arbitrary gauge
+frames. On a one-rotor control the projected bound was within
+4% of the actual rate at the final precision.
+
+**What is proved here.** [Open SU(2) boxes](open-box.md) have
+optimal stationary near contraction with a gap asymptotic to
+$2\sqrt{2}\pi/n$ in lattice units as the side $n$ grows in
+a restricted weak-coupling window. This is a finite-size effect.
+The proof does not reach a fixed physical box at logarithmic
+running. [The new checks](check_near.py) cover all 1,155
+transverse eigenvalues on boxes of sides one through six,
+an isotropic one-square transfer limit and soft Gaussian modes.
+
 **Current lead.** [Moving two cuts](bridge.md#5-moving-both-cuts-avoids-the-short-arc-norm)
 gives a conditional gap criterion for raw gauge-invariant words.
 Keep all the boundary data and move the near cut away from the
@@ -56,7 +74,7 @@ implement the four-dimensional continuum limit.
 The two routes below are alternatives.
 
 **Current route.** Periodic reconstruction plus exact Wilson
-bridge identity → prove (3) on propagated raw predictions at
+bridge identity or observation test → prove near loss on raw predictions at
 physical scale → obtain near contraction. In parallel prove
 (9) on the same raw words → use (10) to subtract the full
 zero-energy projection in the limit → density gives a gap.
@@ -110,6 +128,8 @@ report used NumPy 2.3.5 and SciPy 1.17.0. See the scripts for
 the fixed seed, quadrature settings and rational checks.
 
 ```sh
+OPENBLAS_NUM_THREADS=1 python3 -B -W error check_near.py
+OPENBLAS_NUM_THREADS=1 python3 -B -W error check_orbit.py
 python3 -B -W error check_bridge.py
 OPENBLAS_NUM_THREADS=1 python3 -B -W error check_plaquette.py
 python3 -B -W error check_cut.py
