@@ -59,7 +59,9 @@ physical stride bounded below. The single-interval version in
 the stationary case merely rewrites a spectral estimate. The
 point of subdivision is to seek bounds involving only a small
 change of precision. [Far recovery](bridge.md#5-moving-both-cuts-avoids-the-short-arc-norm)
-is a separate issue on periodic lattices.
+is a separate issue when moving both cuts. The
+[fixed-pin alternative](fixed-pin.md) bypasses that estimate
+if the cost bound holds along the corresponding trajectory.
 
 ## 2. Exact tensorization
 

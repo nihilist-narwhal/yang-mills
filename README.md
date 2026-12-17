@@ -13,11 +13,24 @@ Numerical checks alone cannot turn a result green.
 | [Exact cancellation at the final observation precision](observation.md) | 🟢 Established |
 | [Early angular bound for SU(2)](early.md) | 🟢 Established |
 | [Early scalar bound and combined prediction estimate](nested.md) | 🟡 Conditional on the [ultraviolet source estimates](scalar.md) |
+| [Fixed-pin decay rate equals the spectral edge after normalization](fixed-pin.md) | 🟡 Conditional on reconstruction and bounded approximations |
+| [Uniform positive loss on the fixed-pin path](fixed-pin.md#4-a-single-open-probabilistic-estimate) | 🔴 Open |
 | [Remaining integrated information bound](flow.md#6-a-scale-by-scale-diagnostic) | 🔴 Open |
-| [Far-boundary recovery estimate](bridge.md#5-moving-both-cuts-avoids-the-short-arc-norm) | 🔴 Open |
+| [Far-boundary recovery estimate](bridge.md#5-moving-both-cuts-avoids-the-short-arc-norm) | 🔴 Open on the moving-cut route only |
 | Four-dimensional Yang–Mills mass gap | 🔴 Open |
 
-**Latest result, conditional on ultraviolet source estimates.**
+**Current lead.** [Hold the far slice fixed](fixed-pin.md) and
+propagate the prediction of a time difference away from the
+word. Bounded probes on the opposite side detect the energy
+edge even if the original word has divergent cutoff variance.
+Under the specified source and reconstruction assumptions,
+the asymptotic prediction loss gives an equivalent gap test.
+This path needs no separate far-recovery bound. Its open
+estimate concerns successive losses of the same prediction.
+[An obstruction to rule out](fixed-pin.md#5-a-falsifiable-consequence-of-a-zero-gap)
+takes place throughout a physical time window.
+
+**Early observation result, conditional on ultraviolet source estimates.**
 At fixed physical period the earliest noisy measurement of two
 adjacent SU(2) slices has vanishing predictive power. This includes
 the electric plaquette scalars. [The single-scale proof](scalar.md)
@@ -58,7 +71,7 @@ running. [The new checks](check_near.py) cover all 1,155
 transverse eigenvalues on boxes of sides one through six,
 an isotropic one-square transfer limit and soft Gaussian modes.
 
-**Current lead.** [Moving two cuts](bridge.md#5-moving-both-cuts-avoids-the-short-arc-norm)
+**Alternative.** [Moving two cuts](bridge.md#5-moving-both-cuts-avoids-the-short-arc-norm)
 gives a conditional gap criterion for raw gauge-invariant words.
 Keep all the boundary data and move the near cut away from the
 word. Measure the predictive variance it loses. Move the far cut
@@ -114,10 +127,19 @@ implement the four-dimensional continuum limit.
 The [three-time matrix inequality](proof-map.md#3-a-direct-euclidean-target-with-three-readings)
 is an equivalent gap test in a reconstructed theory. The
 [net loss across two moves](proof-map.md#b-compare-successive-net-losses-directly)
-gives the same target on our cut geometry. The two sufficient
-routes below are alternatives.
+gives the same target on our cut geometry.
 
-**Current route.** Periodic reconstruction plus exact Wilson
+**Fixed-pin route.** Start at antipodal slices. Keep the pin
+fixed throughout propagation at each fixed physical horizon.
+The [exact rate formula](fixed-pin.md#3-exact-rate-including-signed-cross-correlations)
+uses the bounded grid approximations in the proof of Lemma 33.1
+of the November manuscript. Prove a uniform lower bound for
+the accumulated log loss per physical time on a generating
+family. The integrated observation estimate below would suffice
+if established on this trajectory. The moving-cut estimate at
+antipodes alone does not imply it.
+
+**Two moving cuts.** Periodic reconstruction plus exact Wilson
 bridge identity or observation test → prove near loss on raw predictions at
 physical scale → obtain near contraction. In parallel prove
 (9) on the same raw words → use (10) to subtract the full

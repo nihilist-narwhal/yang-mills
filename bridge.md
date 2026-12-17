@@ -1,5 +1,10 @@
 # Predicting across a Wilson time step
 
+**Update.** [One fixed pin](fixed-pin.md) gives an alternative
+to the short-arc norm in §4 and the far estimate in §5. It uses
+bounded approximations on the opposite side and changes the
+path on which near contraction must be proved.
+
 **Conditional result.** There is an exact continuous martingale inside
 one discrete Wilson step. Its loss of predictive variance gives a
 sufficient *static* inequality on two adjacent spatial slices. The

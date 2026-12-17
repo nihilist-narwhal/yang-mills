@@ -20,7 +20,9 @@ flowchart TD
     T["Three-time positivity on all finite word spans"] <--> E
     R["Uniform exponential decay on a total family"] <--> E
     P["Energy coercivity off the vacuum"] <--> E
-    N["Integrated observation bound"] --> L["Uniform near contraction"]
+    K["Fixed pin, uniform positive long-time loss"] <--> E
+    J["Observation cost along the fixed-pin path"] --> K
+    N["Integrated observation bound on moving cuts"] --> L["Uniform near contraction"]
     L --> B{"Both bounds"}
     A["Strict bound on far recovery"] --> B
     B --> R
@@ -30,7 +32,9 @@ flowchart TD
 
 The arrows from the research routes indicate sufficient inputs
 with the accompanying hypotheses in §4. In particular the
-observation bound addresses only the near half of route B1.
+moving-cut observation bound addresses only the near half of
+route B1. The fixed-pin equivalence uses the additional grid
+approximation hypotheses in route E below.
 
 1. **Construct the theory.** Construct a relativistic theory
    directly or supply Euclidean data satisfying a valid
@@ -207,6 +211,26 @@ hypotheses in continuum Yang–Mills is the outstanding work.
 | B2. Observation | Early control plus a remaining integrated cost bound on enough steps. | Sufficient for the near half of B1 | 🟡 Early SU(2) result depends on source estimates. 🔴 Remaining cost open |
 | C. Visibility | Control translated overlaps relative to the whole propagated norm. | Sufficient for a fixed admissible family | 🔴 Open |
 | D. Hamiltonian | Exclude unit vectors with arbitrarily low energy off the vacuum, for example by a coercive quadratic-form bound. | Equivalent gap test | 🔴 Open |
+| E. Fixed pin | Bound the accumulated log loss of a time difference per unit physical time. | Equivalent under the witness and reconstruction hypotheses | 🟡 Reduction conditional. 🔴 Rate open |
+
+### E. Hold the far boundary fixed
+
+[The fixed-pin argument](fixed-pin.md) starts with a time
+difference at antipodal cuts. Keep the pin fixed when moving
+the other cut over each physical horizon. Take the two physical
+limits before the large-time limit. Under the stated reconstruction
+and bounded approximation hypotheses, the lower exponential
+decay rate of the centered prediction variance is twice the
+bottom energy seen by the word. A common positive rate for a
+total family after filtering is equivalent to a positive gap.
+
+This path bypasses the far estimate in B1. The extra input is
+the availability of bounded witnesses on the far side of the
+moving slice. Their individual bounds can diverge as the
+approximation improves. The [remaining probabilistic estimate](fixed-pin.md#4-a-single-open-probabilistic-estimate)
+concerns a single trajectory of successive predictions. Failure of the exact loss target
+would produce [persistent predictions](fixed-pin.md#5-a-falsifiable-consequence-of-a-zero-gap)
+on long physical windows.
 
 ### B. Compare successive net losses directly
 
