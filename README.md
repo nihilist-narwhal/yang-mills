@@ -1,12 +1,20 @@
 # Yang–Mills reconnaissance from the 3D Ising campaign
 
-**Verdict.** The most useful transfer is to separate the part of
-a gauge field predicted by its boundary from the fluctuations
-around that prediction. The fluctuation test succeeds in a small
-non-Abelian experiment. The **transmitted boundary response**
-is the open part. A massless Gaussian field passes even a perfect
-residual-swap test, so the experiment alone gives no evidence for
-a gap.
+**Current lead.** [Moving two cuts](bridge.md#5-moving-both-cuts-avoids-the-short-arc-norm)
+gives a conditional gap criterion for raw gauge-invariant words.
+Keep all the boundary data and move the near cut away from the
+word. Measure the predictive variance it loses. Move the far cut
+toward the word by the same distance and measure what it recovers.
+The missing estimates are a uniform near contraction and a strict
+bound on the fraction recovered in the physical limits. A Brownian
+bridge inside each Wilson step reduces the first question to a
+gradient inequality. The implication has no volume factor.
+
+**The [controls](controls.md) change the choice of probe.** On
+one spatial square at electric coupling 2048 and period 24, the
+far cut recovers 3.3% for a raw plaquette and 96.4% for its
+second time difference. A short time circle also exaggerates the
+near contraction. No four-dimensional mass gap has been proved.
 
 [Full Huang paper](references/huang-2612.02399v1.pdf) ·
 [44-chapter guide](huang.md) · [Yang–Mills source assessment](sources.md)
@@ -44,6 +52,19 @@ closed-surface constraint. Large inverse coupling here does not
 implement the four-dimensional continuum limit.
 
 ## Proof graph and decision rule
+
+The two routes below are alternatives.
+
+**Current route.** Periodic reconstruction plus exact Wilson
+bridge identity → prove (3) on propagated raw predictions at
+physical scale → obtain near contraction. In parallel prove
+(9) on the same raw words → use (10) to subtract the full
+zero-energy projection in the limit → density gives a gap.
+The main risk is that the Poincaré constant grows too fast.
+Compare the near loss to the conditional variance on increasing
+periods. A small far recovery alone passes a massless control.
+
+**Earlier route via visibility.**
 
 1. **Starting point.** Work in one reconstructed nontrivial
    phase with the forward cone and the compact-word bound
@@ -89,6 +110,8 @@ report used NumPy 2.3.5 and SciPy 1.17.0. See the scripts for
 the fixed seed, quadrature settings and rational checks.
 
 ```sh
+python3 -B -W error check_bridge.py
+OPENBLAS_NUM_THREADS=1 python3 -B -W error check_plaquette.py
 python3 -B -W error check_cut.py
 OPENBLAS_NUM_THREADS=1 python3 -B -W error check_visibility.py
 python3 -B -W error cube.py --pairs 20000 --seed 3291
