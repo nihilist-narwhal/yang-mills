@@ -1,6 +1,6 @@
 # Yang–Mills existence and mass gap research
 
-[Proof map](proof-map.md) · [Twelve-page visual guide (PDF)](proof-map.pdf) · [Official problem](https://www.claymath.org/wp-content/uploads/2022/06/yangmills.pdf#page=6)
+[Proof map](proof-map.md) · [Thirteen-page visual guide (PDF)](proof-map.pdf) · [Official problem](https://www.claymath.org/wp-content/uploads/2022/06/yangmills.pdf#page=6)
 
 [Seven stress tests](walls.md) · [Gapless controls](controls-gapless.md) · [Shared boundary and color singlets](tensor.md)
 
@@ -11,13 +11,13 @@
 The mass gap is open. The [proof map](proof-map.md) tracks the
 logical dependencies. The [source assessment](sources.md) records
 which outside inputs have been checked. For the latest work, read
-[replica cycles and swaps](replica.md). A uniform estimate on
-a finite list of conditional end kernels would allow a direct
-proof of exponential decay for bounded words. This is open for
-physical Wilson boxes. [Remote color sensitivity](scramble.md)
-gives a more selective test for an actual slow signal.
-[Disagreement across a face](disagreement.md) shows why counting
-any local mismatch can be misleading.
+[a tuned corner](corner.md) and [the collar argument](collar.md).
+A specially chosen exterior can force near-perfect correlation
+in slowly growing SU(2) boxes. Its added color direction gets
+scrambled across a physical buffer. The revised replica criterion
+allows exceptional exteriors if local boundary updates usually
+destroy their effect. Its main open input is control of the
+remaining end correlations at fixed physical sizes.
 
 The first 18 commits reproduce the Yang–Mills directory of the
 [original research branch](https://github.com/nihilist-narwhal/ising-conformal-invariance/tree/906033924b6936d5e676f4538d176eba37c28051/yang-mills)
@@ -48,6 +48,8 @@ Numerical checks alone cannot turn a result green.
 | [Gap test from local relative data](relative.md#4-the-gap-test-can-use-only-the-short-loop-arrays) | 🟡 Same spectral rate under the stated hypotheses, including bounded invariant witnesses |
 | [Disagreement after a coupled update](disagreement.md) | 🟢 SU(2) obstruction in a shrinking physical collar |
 | [Second moment of remote sensitivity](scramble.md) | 🟢 Finite whole-box estimate and thin SU(2) color application |
+| [Tuned SU(2) corner](corner.md) | 🟢 Near-perfect correlation in the stated weak-coupling regime and exact separation of the extra color direction |
+| [Replica test with boundary updates](collar.md) | 🟢 Finite variance inequalities. 🟡 Implication under reconstruction and approximation. 🔴 Post-update Wilson bound |
 | [Replica swap and cycle certificate](replica.md) | 🟢 Finite identities. 🟡 Physical implication uses reconstruction and approximation. 🔴 Uniform Wilson cycle bound |
 | [Whole-box dynamics and two-copy experiment](redraw.md) | 🟢 Finite inequalities. 🟡 The physical consequence uses the fixed-pin hypotheses |
 | [Exterior color in a Wilson box](anchor.md) | 🟢 Fixed-size SU(2) weak-coupling example. 🔴 Averaged physical end overlaps |

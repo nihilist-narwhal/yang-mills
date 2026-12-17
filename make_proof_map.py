@@ -38,7 +38,7 @@ def link(x,y,s,url):
 def page(n,title,subt):
     box(0,0,W,H,bg)
     txt(36,34,'MATHEMATICAL PHYSICS     /     YANG–MILLS',9,'M',teal)
-    txt(624,34,'PROOF MAP     %02d / 12'%n,9,'M',sub,'r')
+    txt(624,34,'PROOF MAP     %02d / 13'%n,9,'M',sub,'r')
     ln(36,45,624,45)
     txt(36,87,title,28,'S')
     txt(36,112,subt,11,'R',sub,width=588)
@@ -501,5 +501,55 @@ row(52,724,['Uniform control on a finite list of rectangles would avoid the infi
 link(36,819,'Disagreement',research+'disagreement.md')
 link(227,819,'Color sensitivity',research+'scramble.md')
 link(452,819,'Replica cycles',research+'replica.md')
+c.showPage()
+
+page(13,'Can a boundary carry a signal?',
+     'An adversarial SU(2) exterior exposes a limit of the replica test and suggests a weaker condition.')
+box(36,133,588,79,ink,8)
+txt(52,155,'01     THE ATTACK',9,'B','#89DAD0')
+row(52,177,['Cancel the forces that fix a color direction along a corner line. At weak coupling,',
+            'the two ends agree almost perfectly when the box grows sufficiently slowly.'],555,11,16,white)
+cap(247,'02     THE ADDED COLOR DIRECTION IS A RANDOM WALK')
+badge(620,247,'ESTABLISHED')
+box(36,265,588,142,pale,8)
+txt(51,289,'First harmonic at β = 8',10,'B',ink)
+for j,(steps,value) in enumerate([(2,.88018128),(32,.12976394),(128,.00028354)]):
+    y=317+29*j
+    txt(52,y+3,str(steps)+' steps',9,'R',ink)
+    box(116,y-6,max(1,124*value),12,teal,1)
+    txt(284,y+3,'%.5f'%value,9,'M',ink,'r')
+row(303,290,['As the physical mesh shrinks, this color',
+            'direction loses memory across the buffer.',
+            'The calculation isolates one channel.',
+            'Other correlations can still survive.',
+            'The table gives the walk coefficient,',
+            'not the full end correlation.'],310,10.5,17,ink)
+cap(446,'03     REFRESH THE BOUNDARY BEFORE TESTING')
+badge(620,446,'CONDITIONAL')
+box(36,464,588,166,white,7)
+box(63,481,130,130,pale,2)
+box(82,500,92,92,ink,2)
+txt(128,549,'Core',11,'B',white,'c')
+for i in range(5):
+    box(55+26*i,477,32,10,teal if i%2 else ochre,2)
+    box(55+26*i,603,32,10,teal if i%2 else ochre,2)
+    box(58,479+26*i,10,32,teal if i%2 else ochre,2)
+    box(188,479+26*i,10,32,teal if i%2 else ochre,2)
+row(226,491,['Leave a narrow collar around the core. Update',
+            'overlapping patches of the outer boundary.',
+            'The variance argument charges each update',
+            'once, even when the order of updates matters.'],378,11,18,ink)
+row(226,580,['A few local changes disrupt the tuned exterior.',
+            'Ordinary rarity alone gives no such guarantee.'],378,10.6,17,sub)
+box(36,662,588,122,'#F4EAD5',7)
+txt(52,686,'The remaining test',12,'B',ochre)
+badge(609,686,'OPEN')
+row(52,711,['Can any starting exterior keep the expected end correlation high after the sweep?',
+            'A bound strictly below 5 / 32 on the required physical boxes would suffice with',
+            'the stated budget, reconstruction and approximation assumptions. The proof',
+            'must still control collective boundary patterns that tolerate local changes.'],555,10.6,17,ink)
+link(36,819,'Corner construction',research+'corner.md')
+link(235,819,'Boundary sweep',research+'collar.md')
+link(460,819,'Finite checks',research+'check_collar.py')
 c.showPage()
 c.save()

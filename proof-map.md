@@ -22,6 +22,7 @@ flowchart TD
     P["Energy coercivity off the vacuum"] <--> E
     K["Fixed pin, uniform positive long-time loss"] <--> E
     CY["Uniform conditional replica cycles on a finite list of shapes"] --> BG["Unpinned block gap and separated-support contraction"]
+    BR["End correlations after local boundary updates"] --> BG
     BG --> R
     U["Whole-box end overlaps or integrated two-copy loss"] --> K
     J["Observation cost along the fixed-pin path"] --> K
@@ -499,6 +500,27 @@ in the history. It sums over all inner color-invariant tests.
    the physical gap with the approximation and reconstruction
    inputs. 🔴 The uniform bound, including rare exteriors, is
    open. The weaker integrated swap test retains the E11 tail.
+
+#### E13. Can exceptional exteriors defeat E12?
+
+* 🟢 [Tuned corner](corner.md). A specified SU(2) exterior forces
+  correlation approaching one for $n^5\log\beta=o(\beta)$.
+  The added color direction is an exact random walk conditional
+  on the other data. At logarithmic running it loses memory
+  across a fixed physical buffer. The remaining channel is open.
+* 🟢 [Adding a collar](collar.md) allows exceptions with small
+  conditional probabilities under local redraws. This covers
+  a neighborhood of the tuned family even if a test is
+  concentrated on those exteriors. Two distant patches give
+  an additional gain from E12.
+* 🟡 [Sweeping the exterior](collar.md#5-a-broader-test-using-a-sweep-of-the-entire-boundary)
+  gives an alternative to the original uniform requirement.
+  A uniform bound strictly below $5/32$ on expected end
+  correlation after a prescribed schedule would suffice under
+  the stated budget, physical limits and E12 assumptions.
+* 🔴 Control of the post-update average from arbitrary starting
+  data remains open. Small unconditional probabilities alone
+  do not resolve it.
 
 ### B. Compare successive net losses directly
 

@@ -2,6 +2,10 @@
 
 [Map](proof-map.md) · [Whole-box argument](redraw.md) · [Checks](check_replica.py)
 
+**Follow-up.** The [corner experiment](corner.md) attacks the
+uniformity requirement. [A boundary sweep](collar.md) replaces
+it with an estimate after local conditional redraws.
+
 **Three levels of the test.** Fix a parent rectangle in
 [the two-child experiment](boxes.md#5-an-end-to-end-test-using-only-two-predictions).
 Freeze its exterior $e$ and integrate out the middle eighth.
