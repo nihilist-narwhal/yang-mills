@@ -1,6 +1,8 @@
 # Yang–Mills reconnaissance from the 3D Ising campaign
 
-[Proof map](proof-map.md) · [Two-page visual guide (PDF)](proof-map.pdf) · [Official problem](https://www.claymath.org/wp-content/uploads/2022/06/yangmills.pdf#page=6)
+[Proof map](proof-map.md) · [Three-page visual guide (PDF)](proof-map.pdf) · [Official problem](https://www.claymath.org/wp-content/uploads/2022/06/yangmills.pdf#page=6)
+
+[Seven stress tests](walls.md) · [Gapless controls](controls-gapless.md)
 
 ## Proof status
 
@@ -16,6 +18,9 @@ Numerical checks alone cannot turn a result green.
 | [Fixed-pin decay rate equals the spectral edge after normalization](fixed-pin.md) | 🟡 Conditional on reconstruction and bounded approximations |
 | [Microscopic patch information bound](patch.md) | 🟢 Finite SU(2) Wilson estimate. 🟡 Application to cutoff words uses bounded approximations |
 | [Averaging over time and raw link observation endpoints](window.md) | 🟢 Finite SU(2) estimates under the stated scaling |
+| [Strong measurement and stochastic spectral comparison](walls.md#an-exact-comparison-at-the-strong-endpoint) | 🟢 Finite SU(2) comparison under the window scaling |
+| [Overlapping paths through narrow sections](walls.md#6-arbitrarily-many-paths-through-narrow-sections) | 🟢 Finite SU(2) Wilson estimate for the specified crossing classes |
+| [Local sums and separated products](walls.md#7a-different-scales-in-the-same-product) | 🟡 Conditional on ultraviolet estimates and bounded approximations |
 | [Bound the intermediate observation cost](window.md#4-a-direct-experiment-on-the-original-su2-links) | 🔴 Open |
 | [Uniform positive loss on the fixed-pin path](fixed-pin.md#4-a-single-open-probabilistic-estimate) | 🔴 Open |
 | [Remaining integrated information bound](flow.md#6-a-scale-by-scale-diagnostic) | 🔴 Open |
@@ -30,7 +35,19 @@ symmetry controls weak observations and the single-link Wilson
 law controls strong ones. The open step is to bound the gain
 between the two. [The patch bound](patch.md) rules out decoding
 the prediction on a few sufficiently small, separated patches,
-even with the remote pin. It leaves collective signals open.
+even with the remote pin.
+
+**What remains after the tests.** [The section estimate](walls.md#6-arbitrarily-many-paths-through-narrow-sections)
+limits how much information a sum of overlapping paths can
+carry through narrow layers. Under additional source hypotheses
+we can also exclude fixed-range polynomial sums and products
+of a fixed number of sufficiently separated plaquettes.
+The next target is a pair at an intermediate distance. Can
+one bound its response to distant data after subtracting its
+mean? Broad networks and growing degrees are also open.
+[Two comparison models](controls-gapless.md) show why the
+noise endpoints and the failure of local sums alone are
+insufficient to infer a physical gap.
 
 **Underlying reduction.** [Hold the far slice fixed](fixed-pin.md) and
 propagate the prediction of a time difference away from the
@@ -220,8 +237,11 @@ parity-switching inequalities have not been imported into gauge theory.
 Run from this directory with Python 3, NumPy and SciPy. The
 report used NumPy 2.3.5 and SciPy 1.17.0. See the scripts for
 the fixed seed, quadrature settings and rational checks.
+Regenerate the PDF with `python3 -B make_proof_map.py` using
+ReportLab and the system DejaVu fonts.
 
 ```sh
+OPENBLAS_NUM_THREADS=1 python3 -B -W error check_walls.py
 OPENBLAS_NUM_THREADS=1 python3 -B -W error check_patch.py
 OPENBLAS_NUM_THREADS=1 python3 -B -W error check_fixed_pin.py
 python3 -B -W error check_scalar.py

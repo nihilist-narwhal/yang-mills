@@ -1,6 +1,6 @@
 # Yang–Mills existence and mass gap | proof map
 
-[Visual map (PDF)](proof-map.pdf) · [Campaign status](README.md) ·
+[Visual map (PDF)](proof-map.pdf) · [Campaign status](README.md) · [Seven stress tests](walls.md) ·
 [Source assessment](sources.md) · [Official problem, §§3–5](https://www.claymath.org/wp-content/uploads/2022/06/yangmills.pdf#page=6)
 
 **The full target is open.** For every compact simple gauge group
@@ -252,6 +252,34 @@ either of the following.
 
 Both are open. The endpoint estimates alone do not bound the
 gain between them.
+
+#### E2. How could a persistent signal be read?
+
+[Tests 1–2](walls.md) connect the strong measurement residual
+to the spectrum of the **stochastic** link diffusion. This
+operator is distinct from the physical transfer Hamiltonian.
+A different SU(2) action with an embedded scalar passes both
+endpoint checks with a closing gap.
+
+* 🟢 [Tests 5–6](walls.md#6-arbitrarily-many-paths-through-narrow-sections)
+  bound correlations for sums of paths crossing each designated
+  section once. Overlap is allowed. For $l$ such sections of
+  width at most $M$ links the bound vanishes when
+  $l/((1+\beta)^2M)\to\infty$.
+* 🟡 [Tests 3 and 7](walls.md#7a-different-scales-in-the-same-product)
+  exclude two classes under the stated source and approximation
+  assumptions. One consists of additive local polynomials of
+  fixed range and degree. The other allows sums of products of
+  a fixed number of plaquettes separated within each term by
+  at least $a^{-b}$ lattice steps, $b>1/2$, for source exponent
+  three. The classes are tested separately.
+* 🔴 [Test 4](controls-gapless.md#3-hiding-the-sign) explains
+  why collective decoding remains a concern. In a gapless
+  comparison model the best additive local tests miss a mode
+  that strings recover. For Wilson, the next estimate to test
+  is the response of a centered pair at intermediate separation
+  to faraway data. Wide networks and increasing degree also
+  remain open.
 
 ### B. Compare successive net losses directly
 

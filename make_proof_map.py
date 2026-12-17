@@ -1,0 +1,160 @@
+"""Build proof-map.pdf with ReportLab and the system DejaVu fonts."""
+from reportlab.pdfgen import canvas
+from reportlab.lib.colors import HexColor
+from reportlab.pdfbase import pdfmetrics
+from reportlab.pdfbase.ttfonts import TTFont
+for font,fn in [('R','Sans'),('B','Sans-Bold'),('S','Serif'),('M','SansMono')]:
+    pdfmetrics.registerFont(TTFont(font, '/usr/share/fonts/truetype/dejavu/DejaVu'+fn+'.ttf'))
+W,H=660,894
+c=canvas.Canvas('proof-map.pdf',pagesize=(W,H),invariant=1)
+c.setTitle('Yang–Mills existence and mass gap | Proof map')
+c.setAuthor('Yang–Mills research notes')
+ink='#142D40'; sub='#40576B'; teal='#006B69'; bg='#F8F8F3'; line='#BAC7C7'; pale='#E4EEED'; red='#A13330'; ochre='#895409'; white='#FFFFFF'
+def box(x,y,w,h,col,rad=0):
+    c.setFillColor(HexColor(col))
+    c.roundRect(x,H-y-h,w,h,rad,stroke=0,fill=1)
+def txt(x,y,s,sz=11,f='R',col=ink,a='l',width=None):
+    tw=pdfmetrics.stringWidth(s,f,sz)
+    if width and tw>width: print('LONG',round(tw,1),width,s)
+    c.setFillColor(HexColor(col));c.setFont(f,sz)
+    {'l':c.drawString,'c':c.drawCentredString,'r':c.drawRightString}[a](x,H-y,s)
+def row(x,y,lines,w,sz=11,dy=16,col=sub):
+    for i,s in enumerate(lines):txt(x,y+i*dy,s,sz,'R',col,width=w)
+def ln(x,y,x1,y1,col=line,lw=1):
+    c.setLineWidth(lw); c.setStrokeColor(HexColor(col)); c.line(x,H-y,x1,H-y1)
+def circle(x,y,r,col):
+    c.setFillColor(HexColor(col));c.circle(x,H-y,r,stroke=0,fill=1)
+def arrow(x,y,x1,y1):
+    ln(x,y,x1,y1,teal,1.15)
+    ln(x1,y1,x1-4,y1-5,teal);ln(x1,y1,x1+4,y1-5,teal)
+def badge(x,y,status):
+    col,bgc={'OPEN':(red,'#FCE6DE'),'CONDITIONAL':(ochre,'#FDECB9'),'ESTABLISHED':(teal,'#CEF0E3'),'CONTROL':(sub,'#E1E8EB'),'COMPARISON':(teal,'#CEF0E3')}[status]
+    w=pdfmetrics.stringWidth(status,'B',8)+18
+    box(x-w,y-12,w,17,bgc,4);txt(x-w/2,y,status,8,'B',col,'c')
+def link(x,y,s,url):
+    txt(x,y,s,9,'B',teal)
+    w=pdfmetrics.stringWidth(s,'B',9);ln(x,y+3,x+w,y+3,teal,.45)
+    c.linkURL(url,(x,H-y-4,x+w,H-y+10),relative=0,thickness=0)
+def page(n,title,subt):
+    box(0,0,W,H,bg)
+    txt(36,34,'MATHEMATICAL PHYSICS     /     YANG–MILLS',9,'M',teal)
+    txt(624,34,'PROOF MAP     0%d / 03'%n,9,'M',sub,'r')
+    ln(36,45,624,45)
+    txt(36,87,title,28,'S')
+    txt(36,112,subt,11,'R',sub,width=588)
+    ln(36,851,624,851)
+    link(36,871,'Official problem  /  Jaffe & Witten, §§3–5','https://www.claymath.org/wp-content/uploads/2022/06/yangmills.pdf#page=6')
+    link(411,871,'Research notes  /  Proofs and sources','https://github.com/nihilist-narwhal/ising-conformal-invariance/blob/codex/yang-mills-recon/yang-mills/proof-map.md')
+def cap(y,s):
+    txt(36,y,s,10,'B',teal)
+page(1,'What a proof must establish','For every compact simple gauge group G, both obligations must hold in the same theory.')
+box(36,133,588,66,ink,9)
+txt(54,157,'THE MILLENNIUM PROBLEM',9,'B','#89DAD0')
+txt(54,183,'Nontrivial 4D Yang–Mills theory  +  finite positive gap',16,'B',white,width=545)
+ln(330,199,330,213,teal);ln(180,213,480,213,teal)
+for x in [180,480]:arrow(x,213,x,228)
+for x,title,lines in [
+ (36,'1    Candidate construction',['Build the physical Hilbert space, vacuum,','local fields and relativistic dynamics. Verify','the axioms and Yang–Mills short-distance','behavior. Check the gauge group coverage.']),
+ (336,'2    Exclude soft excitations',['Normalize the vacuum energy to zero.','Show some positive energy exists and','exclude the whole interval (0, Δ) for one','Δ > 0 across all physical excitations.'])]:
+    box(x,232,288,130,white,7)
+    txt(x+14,255,title,13,'B',ink,width=263);row(x+14,279,lines,264,10.8,17)
+badge(309,347,'CONDITIONAL');badge(609,347,'OPEN')
+cap(388,'EQUIVALENT GAP TESTS    /    Choose one after construction')
+txt(36,408,'These are exact translations of obligation 2. Each still needs a Yang–Mills proof.',10.8,'R',sub)
+for j,(name,desc) in enumerate([
+('Energy','Every unit vector orthogonal to the vacuum has energy ≥ Δ.'),
+('Transfer','One fixed time step contracts the excited sector uniformly.'),
+('Correlations','After vacuum subtraction, a total family has a common exponential rate.'),
+('Three readings','Two successive drops obey one matrix inequality. See page 2.')]):
+    y=421+29*j
+    if j%2==0:box(36,y,588,29,pale)
+    txt(47,y+19,name,10.6,'B')
+    txt(183,y+19,desc,10.6,width=436)
+cap(568,'RESEARCH ROUTES    /    What is missing')
+for i,(label,desc,st) in enumerate([
+('Direct matrix test',['Prove positivity for all finite spans after reconstruction.','On two moving cuts this compares consecutive net losses.'],'OPEN'),
+('Fixed far slice',['Prove a common positive loss rate along one trajectory.','The reduction uses bounded probes and reconstruction.'],'OPEN'),
+('Time window',['Bound how quickly noisy SU(2) links reveal a signal.','Weak and strong observations are controlled separately.'],'OPEN'),
+('Visibility',['Prove a lower bound on how much signal translated','probes capture. This is another sufficient route.'],'OPEN')]):
+    y=582+53*i
+    ln(36,y,624,y)
+    txt(36,y+18,label,11,'B');badge(614,y+19,st)
+    row(186,y+18,desc,337,10.2,15)
+box(36,797,588,42,'#F4EAD5',6)
+row(48,814,['What is extra? Confinement and an isolated particle are separate questions. A finite-box','gap, a few massive channels or a construction for SU(2) alone cannot settle the problem.'],562,10.4,14,ink)
+c.showPage()
+page(2,'Three readings, one exact test','Fix a physical time b > 0. Prepare a state v with smeared, gauge-invariant observables.')
+box(36,132,588,143,ink,8)
+txt(54,157,'RAW EUCLIDEAN CORRELATION',9,'B','#89DAD0')
+txt(606,157,'C(t) = ⟨v, exp(−tH) v⟩',12,'R',white,'r')
+for j,(x,name) in enumerate([(105,'C(0)'),(330,'C(b)'),(555,'C(2b)')]):
+    if j<2: ln(x+8,193,x+217,193,'#78C6BD',1.4)
+    circle(x,193,5,'#9CE6D9')
+    txt(x,181,name,12.5,'B',white,'c')
+for x,label in [(217,'First drop D₀'),(442,'Second drop D₁')]:
+    txt(x,214,label,10.5,'R','#C0E7E5','c')
+txt(330,246,'Require D₁ ≤ q D₀ for a single 0 < q < 1.',15,'B',white,'c')
+txt(330,263,'Test every finite linear combination of probes whose span is dense.',10.5,'R',white,'c')
+cap(303,'WHY IT WORKS')
+row(36,324,['An excitation of energy E is multiplied by x = exp(−bE). Its contribution per unit spectral','weight to qD₀ − D₁ is (1 − x)(q − x). The vacuum cancels. A negative sign detects a soft mode.'],588,11,17)
+box(36,358,588,142,white,6)
+txt(55,381,'Sign of the test on a single energy',11,'B')
+txt(603,381,'Example q = 1/2',10,'R',sub,'r')
+for a,b,col in [(67,323,'#FAE1D9'),(323,590,'#D7EEE9')]:
+    box(a,400,b-a,35,col)
+txt(194,422,'Negative • excluded',11,'B',red,'c')
+txt(457,422,'Positive • allowed',11,'B',teal,'c')
+ln(67,440,590,440,ink)
+for x in (67,323):
+    ln(x,435,x,447,ink,1.2);circle(x,440,3,ink)
+txt(67,462,'0',11,'B',ink,'c');txt(323,462,'Δ = −log(q) / b',11,'B',ink,'c')
+txt(590,462,'Energy E  →',10,'R',sub,'r')
+txt(67,481,'Vacuum',9,'R',sub);txt(323,481,'Zero at the threshold too',9,'R',sub,'c')
+cap(529,'WHY INDIVIDUAL PROBES CAN MISS A SOFT MODE')
+row(36,551,['Take two orthogonal unit modes h and ℓ with transfer factors 0.25 and 0.99. Each probe','h ± 0.1ℓ is dominated by the fast mode. Subtracting the probes cancels it exactly.'],588,11,17)
+for j,(s,z) in enumerate([('Probe  +',.25009865),('Probe  −',.25009865),('Difference',.99)]):
+    y=590+j*29
+    txt(36,y+12,s,10.8,'B')
+    box(151,y,385,14,'#E5E7E7',2);box(151,y,385*z,14,teal if j<2 else red,2)
+    txt(620,y+12,('%.4f'%z),11,'M',ink,'r')
+ln(343.5,582,343.5,665,ink,1)
+txt(343.5,680,'q = 0.5',9,'B',ink,'c')
+txt(151,680,'Ratio D₁ / D₀',9,'R',sub)
+box(36,700,588,133,pale,7)
+txt(50,725,'What would close the gap argument?',13,'B',ink)
+row(50,747,['For every finite list, form the three correlation matrices G₀, G₁ and G₂. Prove that','q(G₀ − G₁) − (G₁ − G₂) is positive semidefinite with the same q for every list.','A nonzero first drop for some state rules out an empty excitation sector. The spectral','theorem then gives a lower bound −log(q)/b. Finite numerical tests cannot certify it.'],560,10.9,18,ink)
+c.showPage()
+page(3,'How could a signal survive?','Seven tests of a persistent prediction in the SU(2) campaign. The physical mass gap remains open.')
+box(36,133,588,67,ink,8)
+txt(52,155,'WHAT A ZERO GAP WOULD ALLOW',9,'B','#89DAD0')
+row(52,175,['With the reconstruction assumptions, a signal could persist across a physical window','and be read with arbitrarily small mean-square error in units of the squared mesh.'],555,11,15,white)
+cap(228,'WHAT THE TESTS EXCLUDE')
+for i,(label,desc,st) in enumerate([
+('01   Noise cost',['At high precision the residual measures slow modes of the','stochastic generator. The physical Hamiltonian is separate.'],'COMPARISON'),
+('02   Scalar control',['An SU(2) link model with a different action passes both noise','endpoints and still has a gapless scalar limit.'],'CONTROL'),
+('03   Local sums',['Under source estimates, even sums over the whole window','fail for bounded polynomial degree and fixed lattice range.'],'CONDITIONAL'),
+('04   Hidden sign',['A second model defeats every fixed-range additive test.','A sum of strings joining distant sites recovers the mode.'],'CONTROL'),
+('05   One thin path',['Wilson link randomness suppresses a single long transport','along a path of distinct edges in the future.'],'ESTABLISHED'),
+('06   Path bundles',['Arbitrary overlap is possible. The bound depends on the','number of links used per section and the crossing degree.'],'ESTABLISHED'),
+('07   Distant loops',['Products of any fixed number of well-separated plaquettes','are excluded under interior source estimates.'],'CONDITIONAL')]):
+    y=242+i*50
+    ln(36,y,624,y)
+    txt(36,y+19,label,10.8,'B')
+    row(174,y+18,desc,350,10.2,15)
+    badge(620,y+19,st)
+box(36,600,588,152,pale,8)
+txt(50,623,'A finite test can be misleading',12.8,'B')
+txt(50,643,'Variance explained by nearest-neighbor readings in the hidden-sign control',10,'R',sub)
+for j,(n,z) in enumerate([(8,.987458),(256,.947151),(4096,.916664)]):
+    y=658+22*j
+    txt(50,y+10,'N = %4d'%n,10,'M')
+    box(123,y,400,12,'#CFDAD9',2)
+    box(123,y,400*z,12,teal,2)
+    txt(601,y+10,'%.2f%%'%(100*z),10,'M',ink,'r')
+txt(50,738,'The fraction tends to zero logarithmically. N is the side length of the four-dimensional grid.',10,'R',sub,width=552)
+box(36,764,588,70,'#F4EAD5',6)
+txt(50,785,'Still open',11.5,'B')
+badge(612,785,'OPEN')
+row(50,805,['Can a collective signal survive in wide networks, in clusters at intermediate distances,','or in observables whose degree grows as the mesh shrinks?'],545,10.4,15,ink)
+c.showPage()
+c.save()
