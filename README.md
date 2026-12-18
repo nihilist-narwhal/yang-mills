@@ -12,6 +12,13 @@ The mass gap is open. The [proof map](proof-map.md) tracks the
 logical dependencies. The [source assessment](sources.md) records
 which outside inputs have been checked.
 
+**Tall boxes and magnetization.** [Stop-loss comparison](E60-tall.md)
+improves the charge-tail bound. Its tall-box cold limit is below
+.050 at each fixed even twist length at least eight. The advantage
+through the crossover is numerical and depends on the comparison.
+[Magnetization matching](E61-magnet.md) can destroy cancellation
+already at first order.
+
 **A direct width comparison.** [E59](E59-aligned.md) replaces
 the two independent squares by one rescaled charge. This preserves
 the second moment and removes a linear-in-$\beta$ cost from a
@@ -152,6 +159,8 @@ Numerical checks alone cannot turn a result green.
 | [Parity](E57-parity.md) | 🟢 Stiffness comparison at both temperature extremes for fixed size. 🔵 Crossover samples |
 | [Residual](E58-residual.md) | 🟢 First surviving coefficient at degree $3L$. 🔴 Uniform upper bound |
 | [Aligned charge tails](E59-aligned.md) | 🟢 Fixed-size limiting cost below .054. 🔵 Sampled crossover. 🔴 Joint scale limit |
+| [Tall rectangles](E60-tall.md) | 🟢 Stop-loss inequality and limiting bound. 🔵 Finite-temperature margin |
+| [Magnetization](E61-magnet.md) | 🟢 Exact sign reversal under matching at high temperature and conditional XY moment bound. 🔵 Matched samples |
 | [Time-even barriers](E42-barriers.md) | 🟢 At fixed graph, SU($N$) with $N\ge5$ defeats the original pair criterion under Wilson time refinement |
 | [One conditional redraw](E43-refresh.md) | 🟢 Fixed-graph Hamiltonian limit for E42's groups. 🟡 Physical application needs uniform vacuum control |
 | [Symmetric pair readings](E41-rotor.md) | 🟢 Sharp leading rotor mass despite winding. 🟡 Wilson application requires a symmetric pair bound |

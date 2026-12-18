@@ -38,7 +38,7 @@ def link(x,y,s,url):
 def page(n,title,subt):
     box(0,0,W,H,bg)
     txt(36,34,'MATHEMATICAL PHYSICS     /     YANG–MILLS',9,'M',teal)
-    txt(624,34,'PROOF MAP     %02d / 33'%n,9,'M',sub,'r')
+    txt(624,34,'PROOF MAP     %02d / 34'%n,9,'M',sub,'r')
     ln(36,45,624,45)
     txt(36,87,title,28,'S')
     txt(36,112,subt,11,'R',sub,width=588)
@@ -1304,6 +1304,39 @@ row(36,740,['The bound holds as β tends to infinity with width fixed. A proof n
             'as width and β grow together, plus a larger parallel loss at those same scales.'],588,11,18)
 for x,t,url in [(36,'Comparison proof','E59-aligned.md'),(208,'Tail tests','check_aligned.py'),
                 (333,'Charge estimator','E55-columns.md'),(497,'Cold limit','E53-strips.md')]:
+    link(x,818,t,research+url)
+c.showPage()
+page(34,'More room on tall rectangles','Planar O(3)     /     E60–E61     /     Costs and margins refer to normalized stiffness.')
+cap(150,'01     INTEGRATE THE DIFFERENCE FIRST')
+badge(619,150,'ESTABLISHED')
+row(36,179,['The stop-loss cost sums the excess above each charge threshold before taking',
+            'positive parts. This preserves more cancellation and can only improve E59.'],588,11,18)
+box(36,220,588,77,pale,6)
+txt(54,249,'Cold limit below .050',16,'B',teal)
+txt(54,277,'Width H/2 at fixed even twist length H ≥ 8. The threshold in β may grow with H.',11,'R',sub,width=550)
+cap(337,'02     MARGIN LEFT AFTER THE STOP-LOSS COST')
+badge(619,337,'CONTROL')
+txt(36,367,'Sampled E55 comparison at β = 2',11,'B',ink)
+for x,col,label in [(426,teal,'Tall'),(506,ochre,'Square')]:
+    box(x,358,11,10,col)
+    txt(x+17,367,label,10,'B',col)
+for j,(length,tall,square) in enumerate([(4,.04484,.04412),(8,.06292,.04433),(16,.06867,.03925)]):
+    y=393+54*j
+    txt(36,y+21,'H = '+str(length),11,'M',ink)
+    for i,(v,col) in enumerate([(tall,teal),(square,ochre)]):
+        box(119,y+17*i,5550*v,13,col,2)
+        txt(128+5550*v,y+11+17*i,'%.4f'%v,10,'M',col)
+row(36,580,['The rotor comparison gives more room at larger sizes here. The directly measured',
+            'loss can favor either geometry. The finite-temperature estimates carry sampling',
+            'error. A proof must control the crossover as the rectangle grows.'],588,11,18)
+cap(674,'03     A FAILED MATCH')
+badge(619,674,'CONTROL')
+row(36,709,['Matching the magnetization length can undo the directional cancellation.',
+            'At H = 16 and β = 2 on the square route, the raw difference was −.0036.',
+            'Restricting to the 58.5% overlap and matching length bins gave +.0766.',
+            'At high temperature even exact matching can reverse the sign.'],588,11,18)
+for x,t,url in [(36,'Tall comparison','E60-tall.md'),(193,'Rational bounds','check_tall.py'),
+                (347,'Length matching','E61-magnet.md'),(510,'Aspect data','aspects.txt')]:
     link(x,818,t,research+url)
 c.showPage()
 c.save()

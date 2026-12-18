@@ -883,6 +883,23 @@ O(3) spin model at zero topological angle.
 * 🔴 Obtain a common bound through the crossover. The fixed-size
   expansion gives no uniform control of the remainder.
 
+#### E60–E61. Which geometry and what to match?
+
+* 🟢 [Stop-loss](E60-tall.md) integrates the tail difference once
+  before taking positive parts. At $W=H/2$ its cold limit is
+  below .050 for each fixed even $H\ge8$.
+* 🟡 For the same aspect, E55 allows $1/9$ before sector errors
+  if $Y(H,H)\ge.15$. Control both errors and the stop-loss
+  integral in the same running regime.
+* 🔵 The E55 margin after stop-loss subtraction favors tall
+  rectangles at $H=8,16$ in the sample. The ordering changes
+  when using the directly measured parallel loss.
+* 🟢 [Magnetization length](E61-magnet.md) explains opposing
+  directional terms that cancel exactly in the trace. Matching
+  lengths can introduce a positive first-order error.
+* 🔴 The conditional XY moment bound controls one tail. A
+  comparison must preserve cancellation between both geometries.
+
 ### B. Compare successive net losses directly
 
 In [bridge.md §5](bridge.md#5-moving-both-cuts-avoids-the-short-arc-norm)

@@ -19,14 +19,19 @@ def stiffness(q):
     return 2*q@np.arange(len(q))**2/(2*q.sum()-1)
 
 
-def compare(a,c,b,w):
+def compare(a,c,b,w,*,length=None,noisy=False):
+    # length is the initial twist length H. E55 used W=2H.
+    length=w//2 if length is None else length
+    scale=2*length/w
     k={1.:6,1.5:6,2.:8,3.:10,4.:12}[b]
     j=np.arange(k+1)
     x=j*(j+1)
     d=2*j+1
     hot=-np.diff(a)[:k+1]
     cold=-np.diff(c)[:k+1]
-    assert min(hot.min(),cold.min())>0
+    assert hot.min()>0 and (noisy or cold.min()>0)
+    # Only hot weights enter logarithms. The cold estimator may be
+    # signed in noisy sectors. Its plug-in output is diagnostic only.
     u=-np.diff(np.log(hot))/np.diff(x)
     s=np.maximum.accumulate(u[::-1])[::-1]
     assert s[-1]>0
@@ -42,9 +47,9 @@ def compare(a,c,b,w):
     r=(2*m+3)*(m+2)/((2*m+1)*m)*exp(-s[-1]*(2*m+2))
     assert r<1
     ref=lead/(1-r)/sum(d*np.exp(-f))
-    tail=charge_tail(w,w,b,k)
-    return np.array([stiffness(a),stiffness(a)/2-stiffness(c),
-                     1/18-(ref+2*(bad+tail))/6,bad,ref,tail,u[0],u[1]])
+    tail=charge_tail(2*length,w,b,k)
+    return np.array([stiffness(a),scale*(stiffness(a)/2-stiffness(c)),
+                     scale*(1/18-(ref+2*(bad+tail))/6),bad,ref,tail,u[0],u[1]])
 
 
 def bessel_check():
