@@ -31,6 +31,8 @@ Start with the [handoff](00-handoff.md).
 | [e33_finite_stride.py](e33_finite_stride.py), [output](e33_finite_stride_output.txt) | E33 limit check, one-sided lemma, three criteria on the Z2 strip |
 | [orbit_curvature_output.txt](orbit_curvature_output.txt) | Recorded output for $L=2,\dots,6$ |
 
+| [external-agent-brief.md](external-agent-brief.md) | Brief for external agents: state of play, closed routes, countermodels (incl. Neon's additions), ranked targets. External agents' work lives in [`../neon/`](../neon/README.md). |
+
 Status key used throughout: 🟢 established within stated scope ·
 🟡 conditional · 🔵 numerical · 🔴 open · ⚫ refuted.
 Nothing outside this folder was modified.
