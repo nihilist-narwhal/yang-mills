@@ -12,7 +12,14 @@ The mass gap is open. The [proof map](proof-map.md) tracks the
 logical dependencies. The [source assessment](sources.md) records
 which outside inputs have been checked.
 
-**Latest results.** [Claude's drift proposal](https://github.com/nihilist-narwhal/yang-mills/blob/fa0cdf8f00396f9e441ca331f3df33f12912d1da/independent/10-hamiltonian-limit-theorem-and-lyapunov.md)
+**Klein twist in the 2D O(3) comparison model.** [Two-replica
+gluing](E47-klein.md) cancels bulk free energies. At each fixed
+size, doubling eventually decreases the twisted ratio as $\beta$
+grows. At $0<\beta\le1/2$, [winding loops](E48-loops.md) prove
+doubling cuts the deficit by more than half for every $L\ge2$.
+The low-temperature crossover and any transfer to Yang–Mills remain open.
+
+**Yang–Mills blocks.** [Claude's drift proposal](https://github.com/nihilist-narwhal/yang-mills/blob/fa0cdf8f00396f9e441ca331f3df33f12912d1da/independent/10-hamiltonian-limit-theorem-and-lyapunov.md)
 fails pointwise on [uniform flux](E44-flux.md). Averaging the
 exterior gives a [Hamiltonian block estimate](E45-block.md).
 A [direct Wilson argument](E46-wilson-block.md) bounds clusters
@@ -98,6 +105,8 @@ Numerical checks alone cannot turn a result green.
 | [Block drift](E44-flux.md) | 🟢 Uniform flux violates the proposed sign for the ordinary cube action, including its boundary derivatives |
 | [Averaged exterior](E45-block.md) | 🟢 Magnetic tail estimate on the low spectral subspace of the spatial SU(2) Hamiltonian |
 | [Wilson blocks](E46-wilson-block.md) | 🟢 Exponential tail for large connected sets of high-action cubes under explicit parameters. 🔴 Mixing on the remaining region |
+| [Klein twist](E47-klein.md) | 🟢 Exact gluing and fixed-size reversal at large $\beta$ in 2D O(3) |
+| [Winding loops](E48-loops.md) | 🟢 All-size contraction for $0<\beta\le1/2$. 🔴 Low-temperature crossover |
 | [Time-even barriers](E42-barriers.md) | 🟢 At fixed graph, SU($N$) with $N\ge5$ defeats the original pair criterion under Wilson time refinement |
 | [One conditional redraw](E43-refresh.md) | 🟢 Fixed-graph Hamiltonian limit for E42's groups. 🟡 Physical application needs uniform vacuum control |
 | [Symmetric pair readings](E41-rotor.md) | 🟢 Sharp leading rotor mass despite winding. 🟡 Wilson application requires a symmetric pair bound |
