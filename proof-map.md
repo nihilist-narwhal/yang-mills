@@ -727,6 +727,16 @@ in the history. It sums over all inner color-invariant tests.
   transfer and continuum hypotheses. 🔴 Control the averaged error
   on interacting Wilson lattices as cutoff and volume change.
 
+#### E41. Which topological barriers matter?
+
+* 🟢 [Time reversal and the rotor](E41-rotor.md). The full Euclidean
+  Poincaré constant can be exponentially small while the symmetric
+  additive class in E30 still recovers the leading physical mass.
+* 🟡 For E35's Wilson normalization, a symmetric pair Poincaré
+  constant $\lambda_+$ gives $m\ge\log(1+\lambda_+/(\ell\beta))$
+  in lattice units. 🔴 Prove the required scale
+  $\lambda_+\gtrsim\ell\beta a$ on the interacting vacuum pair law.
+
 ### B. Compare successive net losses directly
 
 In [bridge.md §5](bridge.md#5-moving-both-cuts-avoids-the-short-arc-norm)

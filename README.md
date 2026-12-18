@@ -12,7 +12,13 @@ The mass gap is open. The [proof map](proof-map.md) tracks the
 logical dependencies. The [source assessment](sources.md) records
 which outside inputs have been checked.
 
-**Latest results.** [Four conditional redraws](E38-redraw.md) recover
+**Latest result.** The [independent rotor obstruction](https://github.com/nihilist-narwhal/yang-mills/blob/25339c7d2a6b94cb4da141ef9046f46b953236d3/independent/07-review-e35-e37-and-metastability.md)
+limits the full Euclidean Poincaré approach. [E41](E41-rotor.md)
+shows that the time-symmetric additive class used by E30 recovers
+the correct leading rotor mass. The corresponding symmetric
+two-slice estimate is open on the Wilson trajectory.
+
+**Averaged tests.** [Four conditional redraws](E38-redraw.md) recover
 the full leading gap in the Gaussian singlet control. The same
 test is [asymptotically exact on fixed smooth compact diffusions](E39-diffusion.md),
 even on a double well where two redraws give no positive bound.
@@ -73,6 +79,7 @@ Numerical checks alone cannot turn a result green.
 | [Sharp Wilson Hessian](E34-sharp.md) | 🟢 All link configurations. Both endpoints attained on even SU($N$) grids |
 | [Strong-coupling gap](E35-transfer.md) | 🟢 Physical transfer, periodic spatial sides ≥ 3, within stated ranges. 🔴 Continuum limit |
 | [Pointwise vacuum curvature](E36-vacuum.md) | 🟢 Obstruction on regular orbits at all strides for SU(2), $\beta>13/25$ and large even cubes |
+| [Symmetric pair readings](E41-rotor.md) | 🟢 Sharp leading rotor mass despite winding. 🟡 Wilson application requires a symmetric pair bound |
 | [Four and five redraws](E38-redraw.md) | 🟢 Gaussian mass ratio tends to one at fixed stride in the ordered free-cube limit |
 | [Smooth diffusion](E39-diffusion.md) | 🟢 Full spectral supremum at small steps on a fixed compact system. 🔴 Uniform physical limit |
 | [Rare middle state](E40-bottleneck.md) | 🟢 Degree obstruction for increasing polynomial majorants without the one-redraw term |

@@ -38,7 +38,7 @@ def link(x,y,s,url):
 def page(n,title,subt):
     box(0,0,W,H,bg)
     txt(36,34,'MATHEMATICAL PHYSICS     /     YANG–MILLS',9,'M',teal)
-    txt(624,34,'PROOF MAP     %02d / 24'%n,9,'M',sub,'r')
+    txt(624,34,'PROOF MAP     %02d / 25'%n,9,'M',sub,'r')
     ln(36,45,624,45)
     txt(36,87,title,28,'S')
     txt(36,112,subt,11,'R',sub,width=588)
@@ -968,6 +968,40 @@ row(36,736,['Can the error be bounded uniformly while the lattice grows and inte
             'persist? The finite-system calculation gives no such uniform estimate.'],588,11,19)
 for x,t,url in [(36,'Four redraws','E38-redraw.md'),(183,'Diffusion theorem','E39-diffusion.md'),
                 (354,'Bottleneck','E40-bottleneck.md'),(505,'Grid checks','check_four_redraws.py')]:
+    link(x,818,t,research+url)
+c.showPage()
+page(25,'Which clock sees the barrier?',
+     'A rotor can change its physical state much faster than a local sampler can change winding.')
+cap(152,'01     THE SAME PATH, TWO READINGS')
+badge(619,152,'ESTABLISHED')
+box(36,175,588,160,pale,7)
+for i,(title,desc,col) in enumerate([('Winding','Changes sign under reversal',ochre),
+                                    ('E30 pair reading','Unchanged under reversal',teal)]):
+    x=60+i*288
+    txt(x,205,title,12,'B',ink)
+    txt(x,228,desc,10,'R',sub)
+    for j in range(3):
+        circle(x+31+j*72,268,5,col)
+    ln(x+36,268,x+98,268,col,1.4)
+    ln(x+108,268,x+170,268,col,1.4)
+    txt(x+103,303,'Derivatives subtract' if i==0 else 'Conditional means add',11,'B',col,'c')
+cap(379,'02     QUANTUM ROTOR AT LARGE COUPLING')
+badge(619,379,'CONTROL')
+row(36,410,['For the time sums in E30 each adjacent pair is read symmetrically. This',
+            'restriction recovers the leading physical mass even though winding forces',
+            'the full Euclidean gradient constant to be exponentially small.'],588,11,19)
+box(36,490,588,114,ink,7)
+txt(54,516,'ROTOR AT β = 16     /     MASS IN LATTICE UNITS',9,'B','#89DAD0')
+for x,value,lab in [(54,'0.03077','Lower bound from one symmetric pair'),(360,'0.03229','Exact transfer mass')]:
+    txt(x,560,value,22,'S',white)
+    txt(x,582,lab,10,'R',white)
+cap(659,'03     WILSON THEORY')
+badge(619,659,'OPEN')
+row(36,691,['The same symmetry holds for the gauge model. The rotor proof also uses',
+            'continuous rotations acting on the physical modes. An estimate for every',
+            'symmetric gauge-invariant pair still needs a replacement for that step.'],588,11,19)
+for x,t,url in [(36,'Space-time test','E30-transfer.md'),(191,'Group constants','E35-transfer.md'),
+                (352,'Rotor proof','E41-rotor.md'),(503,'Numerical checks','check_rotor_even.py')]:
     link(x,818,t,research+url)
 c.showPage()
 c.save()
