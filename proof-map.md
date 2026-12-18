@@ -768,6 +768,25 @@ in the history. It sums over all inner color-invariant tests.
 * 🔴 Control motion among low-action configurations. Distinct slow
   states may all put negligible mass on high-action clusters.
 
+#### E47–E48. Can the twisted ratio improve at every doubling?
+
+This side test uses two orthogonal half-turns in the two-dimensional
+O(3) spin model at zero topological angle.
+
+* 🟢 [Normalized gluing](E47-klein.md) factors the change of the
+  square into a rectangular twist ratio and two sector purities.
+  Subsampling the four parity classes proves $r_{2L}/r_L\to0$
+  at each fixed $L\ge2$ as $\beta\to\infty$.
+* 🟢 [Periodic loop expansion](E48-loops.md) proves
+  $1-r_{2L}<(1-r_L)/2$ for every $L\ge2$ at $0<\beta\le1/2$.
+* 🔵 Continuous-spin samples suggest a sign change between
+  $\beta=1.7$ and $1.8$ for the first doubling. Exact integration
+  bounds two of the previously reported $2\times2$ entries away
+  from their quoted values.
+* 🔴 Find a coupling-dependent starting scale or control the
+  fluctuation term after subtracting the classical energy drift.
+  A link to a physical mass gap would itself require proof.
+
 ### B. Compare successive net losses directly
 
 In [bridge.md §5](bridge.md#5-moving-both-cuts-avoids-the-short-arc-norm)

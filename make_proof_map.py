@@ -38,7 +38,7 @@ def link(x,y,s,url):
 def page(n,title,subt):
     box(0,0,W,H,bg)
     txt(36,34,'MATHEMATICAL PHYSICS     /     YANG–MILLS',9,'M',teal)
-    txt(624,34,'PROOF MAP     %02d / 27'%n,9,'M',sub,'r')
+    txt(624,34,'PROOF MAP     %02d / 28'%n,9,'M',sub,'r')
     ln(36,45,624,45)
     txt(36,87,title,28,'S')
     txt(36,112,subt,11,'R',sub,width=588)
@@ -1077,6 +1077,44 @@ row(36,704,['Many distinct states can avoid these clusters. The next problem is 
             'structures and fields that vary slowly across many cubes.'],588,11,19)
 for x,t,url in [(36,'Flux example','E44-flux.md'),(180,'Block marginal','E45-block.md'),
                 (334,'Wilson bound','E46-wilson-block.md'),(490,'Numerical checks','check_block_drift.py')]:
+    link(x,818,t,research+url)
+c.showPage()
+page(28,'When doubling changes sign',
+     'Comparison model   /   Two orthogonal half-turns on a square torus in two-dimensional O(3)')
+cap(151,'01     TWO RIGOROUS LIMITS')
+badge(619,151,'ESTABLISHED')
+for x,title,formula,reason in [
+    (36,'0 < β ≤ ½    /    every L ≥ 2','1 − r(2L) < ½ (1 − r(L))','Winding loops in a periodic ensemble'),
+    (336,'β → ∞    /    each fixed L ≥ 2','r(2L) / r(L) → 0','The minimum twist energy increases')]:
+    box(x,171,288,112,pale,7)
+    txt(x+15,197,title,10,'B',teal)
+    txt(x+15,233,formula,17,'S',ink,width=259)
+    txt(x+15,264,reason,10,'R',sub,width=259)
+cap(325,'02     FIRST DOUBLING    /    CONTINUOUS-SPIN SIMULATION')
+badge(619,325,'CONTROL')
+box(36,345,588,263,white,7)
+txt(55,370,'Log of the 4 × 4 ratio divided by the 2 × 2 ratio',11,'B',ink)
+txt(55,390,'Positive values mean the twist costs less on the larger square.',10,'R',sub)
+for tick in [-.4,0,.3,.6]:
+    y=501-146*tick
+    ln(96,y,594,y,ink if not tick else line,.95 if not tick else .45)
+    txt(81,y+3,'%g'%tick,9,'M',sub,'r')
+for b,v in [(.5,.21213),(.8,.46868),(1,.59544),(1.5,.38724),(1.7,.12142),(1.8,-.03454),(2,-.36416)]:
+    x=110+(b-.5)*310
+    y=501-146*v
+    col=teal if v>0 else red
+    ln(x,501,x,y,col,2)
+    circle(x,y,4,col)
+    txt(x,582,'%g'%b,9,'M',ink,'c')
+txt(605,582,'β',10,'B',sub)
+txt(37,631,'The crossing estimate applies only to this pair of sizes. See E48 for sampling errors.',10,'R',sub,width=587)
+cap(687,'03     WHICH SCALES CAN STILL WORK?')
+badge(619,687,'OPEN')
+row(36,720,['Two replicas cancel the bulk factors before taking bounds. The next test',
+            'is to remove the classical energy shift, then compare larger squares at',
+            'matched twist ratios. The results here give no Yang–Mills gap estimate.'],588,11,19)
+for x,t,url in [(36,'Gluing proof','E47-klein.md'),(174,'Loop proof','E48-loops.md'),
+                (315,'Exact arithmetic','check_klein_exact.py'),(484,'Gluing test','check_klein_gluing.py')]:
     link(x,818,t,research+url)
 c.showPage()
 c.save()
