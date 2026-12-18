@@ -32,6 +32,7 @@ Start with the [handoff](00-handoff.md).
 | [orbit_curvature_output.txt](orbit_curvature_output.txt) | Recorded output for $L=2,\dots,6$ |
 
 | [13-review-e47-e48-and-subtracted-doubling.md](13-review-e47-e48-and-subtracted-doubling.md) | E47–E48 verified; the reversal is the $O(a^2)$ half-skyrmion artefact ($E_L=2\pi-6.41/L^2$); subtracted doubling flow positive up to L=16 and tending to ln 2; use artefact-only subtraction $D'$ against 3D O(3) |
+| [14-review-e49-e51.md](14-review-e49-e51.md) | E49–E51 verified; E50 = rigorous one-loop running of the stiffness at fixed L; criterion is a uniform margin, not a sign; UV/IR skeleton with the crossover as the only gap |
 | [klein_doubling.cpp](klein_doubling.cpp), [klein_doubling.py](klein_doubling.py), [klein_emin.py](klein_emin.py) | Twisted-ratio sampler for any L, driver, minimum-action relaxation; outputs in `*_output.txt` |
 | [external-agent-brief.md](external-agent-brief.md) | Brief for external agents: state of play, closed routes, countermodels (incl. Neon's additions), ranked targets. External agents' work lives in [`../neon/`](../neon/README.md). |
 
