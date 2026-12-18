@@ -51,6 +51,15 @@ continuum regime E41's open input is a Poincaré inequality for the
 vacuum's slice marginal $\lvert\psi_0\rvert^2$, weaker than full Euclidean Poincaré
 (no topological freezing) but not provable pointwise (E36).
 
+**Newest.** [10](10-hamiltonian-limit-theorem-and-lyapunov.md): a proof
+that E41's pair constant tends to the continuum gap as the time step
+shrinks (tori, given standard Trotter inputs). An exact drift identity
+$L(e^\phi/\psi)=(e^\phi/\psi)(\Delta\phi+\lvert\nabla\phi\rvert^2-2k(V-E_0))$ makes Lyapunov
+criteria depend only on the potential; on rotors this keeps 40–60% of the
+true constant where pointwise curvature fails badly. Proposed next
+lemma: a volume-uniform **local drift** of the vacuum score along the
+magnetic gradient.
+
 ## Read in this order
 
 1. [02-phase2-audit.md](02-phase2-audit.md), section "Two calibrations".

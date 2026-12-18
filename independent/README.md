@@ -20,6 +20,8 @@ Start with the [handoff](00-handoff.md).
 | [08-review-e38-e41.md](08-review-e38-e41.md) | Review of E38–E41; E41's pair criterion is sharp on the rotor |
 | [09-e41-barriers-and-the-hamiltonian-limit.md](09-e41-barriers-and-the-hamiltonian-limit.md) | E41 lossy across barriers at coarse time steps, sharp in the Hamiltonian limit; the open input becomes a ground-state Poincaré inequality |
 | [e41_barrier.py](e41_barrier.py), [output](e41_barrier_output.txt) | Double-well rotor: exact gap versus E41's pair constant |
+| [10-hamiltonian-limit-theorem-and-lyapunov.md](10-hamiltonian-limit-theorem-and-lyapunov.md) | Theorem: E41 exact in the Hamiltonian limit (tori, conditional on Trotter inputs); Lyapunov drift identity and the local drift lemma it points to |
+| [lyapunov_rotor.py](lyapunov_rotor.py), [output](lyapunov_rotor_output.txt) | Lyapunov bound versus exact Poincaré constant on rotors |
 | [alien_metastability.py](alien_metastability.py), [output](alien_metastability_output.txt) | Quantum rotor: exact gap versus exponentially small Langevin Poincaré constant |
 | [verify_e34.py](verify_e34.py), [output](verify_e34_output.txt) | Independent checks of Codex's E34 proof of Conjecture H |
 | [e33_finite_stride.py](e33_finite_stride.py), [output](e33_finite_stride_output.txt) | E33 limit check, one-sided lemma, three criteria on the Z2 strip |
