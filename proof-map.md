@@ -737,6 +737,22 @@ in the history. It sums over all inner color-invariant tests.
   in lattice units. 🔴 Prove the required scale
   $\lambda_+\gtrsim\ell\beta a$ on the interacting vacuum pair law.
 
+#### E42–E43. Does refining time remove false barriers?
+
+* 🟢 [E42](E42-barriers.md) proves the fixed-step double-well
+  obstruction. Even with arbitrarily fine Wilson time steps, a
+  relative link near a secondary center peak defeats E41 for
+  defining SU($N$) with $N\ge5$.
+* 🟢 [E43](E43-refresh.md) adds one conditional variance. The
+  resulting bound recovers the leading Hamiltonian gap for the
+  compact group kernels of E42 on a fixed graph. The original
+  pair constant suffices for circle and SU(2) Wilson steps.
+* 🟡 With $B=\ell\beta_t$, the estimate
+  $\Lambda_\alpha\gtrsim Ba$ for $0\le\alpha\le2B$ would give
+  the physical transfer bound. 🔴 Control the spatial vacuum gap
+  and conditional score covariance in E43 (4), or bound the
+  combined form directly, uniformly along the interacting limit.
+
 ### B. Compare successive net losses directly
 
 In [bridge.md §5](bridge.md#5-moving-both-cuts-avoids-the-short-arc-norm)

@@ -38,7 +38,7 @@ def link(x,y,s,url):
 def page(n,title,subt):
     box(0,0,W,H,bg)
     txt(36,34,'MATHEMATICAL PHYSICS     /     YANG–MILLS',9,'M',teal)
-    txt(624,34,'PROOF MAP     %02d / 25'%n,9,'M',sub,'r')
+    txt(624,34,'PROOF MAP     %02d / 26'%n,9,'M',sub,'r')
     ln(36,45,624,45)
     txt(36,87,title,28,'S')
     txt(36,112,subt,11,'R',sub,width=588)
@@ -1002,6 +1002,46 @@ row(36,691,['The same symmetry holds for the gauge model. The rotor proof also u
             'symmetric gauge-invariant pair still needs a replacement for that step.'],588,11,19)
 for x,t,url in [(36,'Space-time test','E30-transfer.md'),(191,'Group constants','E35-transfer.md'),
                 (352,'Rotor proof','E41-rotor.md'),(503,'Numerical checks','check_rotor_even.py')]:
+    link(x,818,t,research+url)
+c.showPage()
+page(26,'A false signal in a pair of slices',
+     'A rare relative link can look persistent to a gradient test even as the time step shrinks.')
+cap(153,'01     A SECOND PEAK')
+badge(619,153,'ESTABLISHED')
+box(36,173,588,176,pale,7)
+import math
+def potential_point(i):
+    x=2*math.pi*i/160
+    return 57+1.46*i,263-52*(math.cos(x)+math.cos(2*x))/2
+for i in range(160):
+    ln(*potential_point(i),*potential_point(i+1),teal,1.6)
+circle(*potential_point(80),4,ochre)
+txt(174,248,'Rare peak',9,'B',ochre,'c')
+txt(57,199,'Identity',9,'B',teal)
+txt(174,328,'Relative angle on the circle',9,'R',sub,'c')
+row(319,201,['A reading can isolate the rare peak',
+            'with very little gradient energy.',
+            'This circle example illustrates a',
+            'barrier that also occurs at center',
+            'elements of SU(N) for N ≥ 5 with',
+            'the defining Wilson kernel.'],290,10.6,21)
+cap(391,'02     HOLD THE FIRST SLICE FIXED')
+badge(619,391,'ESTABLISHED')
+row(36,420,['Draw a new second slice. Charge the conditional variance of the reading',
+            'alongside the original gradient cost. The rare relative peak loses its signal,',
+            'while a slow physical reading changes little.'],588,11,19)
+box(36,502,588,112,ink,7)
+txt(54,528,'CIRCLE WITH TWO HARMONICS    /    PAIR CONSTANTS AT β = 64',9,'B','#89DAD0')
+for x,value,lab in [(54,'1.96 × 10⁻¹⁴','Original trial upper estimate'),(342,'0.5','Proved lower bound after redraw')]:
+    txt(x,570,value,21,'S',white)
+    txt(x,594,lab,10,'R',white)
+cap(660,'03     WHAT REFINING TIME PROVES')
+badge(619,660,'OPEN')
+row(36,691,['With the spatial graph and potential fixed, the repaired bound recovers',
+            'the leading Hamiltonian gap. Controlling it as the spatial lattice grows',
+            'requires new estimates on the interacting vacuum.'],588,11,19)
+for x,t,url in [(36,'Pair test','E41-rotor.md'),(158,'Barrier proof','E42-barriers.md'),
+                (321,'Redraw repair','E43-refresh.md'),(491,'Numerical checks','check_pair_barrier.py')]:
     link(x,818,t,research+url)
 c.showPage()
 c.save()

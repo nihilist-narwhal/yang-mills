@@ -12,7 +12,15 @@ The mass gap is open. The [proof map](proof-map.md) tracks the
 logical dependencies. The [source assessment](sources.md) records
 which outside inputs have been checked.
 
-**Latest result.** The [independent rotor obstruction](https://github.com/nihilist-narwhal/yang-mills/blob/25339c7d2a6b94cb4da141ef9046f46b953236d3/independent/07-review-e35-e37-and-metastability.md)
+**Latest results.** [Claude's double-well experiment](https://github.com/nihilist-narwhal/yang-mills/blob/acdb1e6f713974574459d0a3ed127413321bc3a6/independent/09-e41-barriers-and-the-hamiltonian-limit.md)
+led to [a counterexample on SU(5)](E42-barriers.md) and
+[a repair by one conditional variance](E43-refresh.md).
+With the spatial lattice fixed, the repaired test recovers the
+leading Hamiltonian gap as Wilson time is refined. The original
+test already does this on the circle and on SU(2). The joint
+space-time continuum limit remains open.
+
+**Time reversal.** The [independent rotor obstruction](https://github.com/nihilist-narwhal/yang-mills/blob/25339c7d2a6b94cb4da141ef9046f46b953236d3/independent/07-review-e35-e37-and-metastability.md)
 limits the full Euclidean Poincaré approach. [E41](E41-rotor.md)
 shows that the time-symmetric additive class used by E30 recovers
 the correct leading rotor mass. The corresponding symmetric
@@ -79,6 +87,8 @@ Numerical checks alone cannot turn a result green.
 | [Sharp Wilson Hessian](E34-sharp.md) | 🟢 All link configurations. Both endpoints attained on even SU($N$) grids |
 | [Strong-coupling gap](E35-transfer.md) | 🟢 Physical transfer, periodic spatial sides ≥ 3, within stated ranges. 🔴 Continuum limit |
 | [Pointwise vacuum curvature](E36-vacuum.md) | 🟢 Obstruction on regular orbits at all strides for SU(2), $\beta>13/25$ and large even cubes |
+| [Time-even barriers](E42-barriers.md) | 🟢 At fixed graph, SU($N$) with $N\ge5$ defeats the original pair criterion under Wilson time refinement |
+| [One conditional redraw](E43-refresh.md) | 🟢 Fixed-graph Hamiltonian limit for E42's groups. 🟡 Physical application needs uniform vacuum control |
 | [Symmetric pair readings](E41-rotor.md) | 🟢 Sharp leading rotor mass despite winding. 🟡 Wilson application requires a symmetric pair bound |
 | [Four and five redraws](E38-redraw.md) | 🟢 Gaussian mass ratio tends to one at fixed stride in the ordered free-cube limit |
 | [Smooth diffusion](E39-diffusion.md) | 🟢 Full spectral supremum at small steps on a fixed compact system. 🔴 Uniform physical limit |
