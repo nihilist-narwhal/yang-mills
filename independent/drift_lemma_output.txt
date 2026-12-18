@@ -1,0 +1,15 @@
+Quantum XY chain, N = 4 rotors, Fourier cutoff |m_i| <= 15 (converged; see cutoff column)
+
+beta = 1.0: gap in the vacuum sector = 1.182253
+  uniform twist (all bonds pi/2, S_B = 1 each): D = +2.74e-14   (exactly 0 by symmetry)
+  bond 0 at 2.0, others untwisted:              D = -1.3715
+
+beta = 4.0: gap in the vacuum sector = 1.358968
+  uniform twist (all bonds pi/2, S_B = 1 each): D = -8.91e-06   (exactly 0 by symmetry)
+  bond 0 at 2.0, others untwisted:              D = -6.1402
+
+worst configuration at beta = 4, bond 0 fixed at 2.0: bond angles [2.     1.7168 0.8496 1.7169] (sum 2 pi: winding one)
+  cutoff 12: D = +7.824767  (D/beta = +1.9562),  psi = 3.341e-09
+  cutoff 15: D = +8.030140  (D/beta = +2.0075),  psi = 3.383e-09
+  cutoff 18: D = +8.030162  (D/beta = +2.0075),  psi = 3.383e-09
+  cutoff 21: D = +8.030160  (D/beta = +2.0075),  psi = 3.383e-09

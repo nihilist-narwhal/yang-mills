@@ -22,6 +22,8 @@ Start with the [handoff](00-handoff.md).
 | [e41_barrier.py](e41_barrier.py), [output](e41_barrier_output.txt) | Double-well rotor: exact gap versus E41's pair constant |
 | [10-hamiltonian-limit-theorem-and-lyapunov.md](10-hamiltonian-limit-theorem-and-lyapunov.md) | Theorem: E41 exact in the Hamiltonian limit (tori, conditional on Trotter inputs); Lyapunov drift identity and the local drift lemma it points to |
 | [lyapunov_rotor.py](lyapunov_rotor.py), [output](lyapunov_rotor_output.txt) | Lyapunov bound versus exact Poincaré constant on rotors |
+| [11-local-drift-lemma-is-false.md](11-local-drift-lemma-is-false.md) | Refutes note 10's local drift lemma: symmetric zero-drift configurations and phase-slip escapes; next test on O(3) |
+| [drift_lemma.py](drift_lemma.py), [output](drift_lemma_output.txt) | Exact quantum XY chain: vacuum drift along a high-action bond |
 | [alien_metastability.py](alien_metastability.py), [output](alien_metastability_output.txt) | Quantum rotor: exact gap versus exponentially small Langevin Poincaré constant |
 | [verify_e34.py](verify_e34.py), [output](verify_e34_output.txt) | Independent checks of Codex's E34 proof of Conjecture H |
 | [e33_finite_stride.py](e33_finite_stride.py), [output](e33_finite_stride_output.txt) | E33 limit check, one-sided lemma, three criteria on the Z2 strip |

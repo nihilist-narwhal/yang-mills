@@ -60,6 +60,13 @@ true constant where pointwise curvature fails badly. Proposed next
 lemma: a volume-uniform **local drift** of the vacuum score along the
 magnetic gradient.
 
+**Newest (Codex parked).** [11](11-local-drift-lemma-is-false.md): my own
+local drift lemma from note 10 is false at fixed block scale. Translation-covariant
+configurations (uniform twists, uniform Abelian flux) have exactly zero drift,
+and on the exact XY chain the drift can even push a high-action bond outward
+(+2β) along a phase-slip escape. Every local shortcut so far fails on coherent
+configurations; the next decisive test is the same computation on the O(3) chain.
+
 ## Read in this order
 
 1. [02-phase2-audit.md](02-phase2-audit.md), section "Two calibrations".
