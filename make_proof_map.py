@@ -38,7 +38,7 @@ def link(x,y,s,url):
 def page(n,title,subt):
     box(0,0,W,H,bg)
     txt(36,34,'MATHEMATICAL PHYSICS     /     YANG–MILLS',9,'M',teal)
-    txt(624,34,'PROOF MAP     %02d / 30'%n,9,'M',sub,'r')
+    txt(624,34,'PROOF MAP     %02d / 31'%n,9,'M',sub,'r')
     ln(36,45,624,45)
     txt(36,87,title,28,'S')
     txt(36,112,subt,11,'R',sub,width=588)
@@ -1185,6 +1185,42 @@ row(36,657,['Purity can increase with spin on an 8 × 4 strip at high temperatur
             'mean. A proof must control all spins and the width change together.'],588,11,20)
 for x,t,url in [(36,'Comparison proof','E52-rotor.md'),(202,'Strip tests','E53-strips.md'),
                 (340,'Rotor certificate','check_rotor.py'),(490,'Spectrum code','check_strip.py')]:
+    link(x,818,t,research+url)
+c.showPage()
+page(31,'What survives widening?',
+     'For the first nonzero change in stiffness, the contributing circuit must wind in both directions.')
+cap(149,'01     TWO KINDS OF WINDING')
+badge(619,149,'ESTABLISHED')
+for i,pts in enumerate([[(0,0),(1,0),(1,2),(0,2),(0,4)],
+                        [(0,0),(1,0),(1,1),(2,1),(2,2),(3,2),(3,3),(4,3),(4,4)]]):
+    x=36+300*i
+    box(x,169,288,215,white,6)
+    for j in range(5):
+        ln(x+88+j*28,193,x+88+j*28,305,line,.6)
+        ln(x+88,193+j*28,x+200,193+j*28,line,.6)
+    for (u,v),(r,s) in zip(pts,pts[1:]):
+        ln(x+88+28*u,305-28*v,x+88+28*r,305-28*s,teal,3)
+    for u,v in pts: circle(x+88+28*u,305-28*v,3.5,teal)
+    txt(x+144,337,['Row response','Stiffness response'][i],11,'B',ink,'c')
+    txt(x+144,360,['Horizontal steps cancel','Both directions wind once'][i],10,'R',sub,'c')
+row(36,411,['On a lifted 4 × 4 torus, the left circuit contributes to individual rows at',
+            'order six. The right circuit contributes to the width gain at order eight.'],588,11,18)
+cap(477,'02     CHARGE MEASUREMENTS AT WIDTH 16')
+badge(619,477,'CONTROL')
+box(36,494,588,160,pale,7)
+for x,s in [(55,'β'),(143,'Parallel loss'),(300,'Comparison estimate'),(500,'Cold tail bound')]:
+    txt(x,519,s,10,'B',ink)
+for j,(b,v,s,t) in enumerate([('1.5','0.1379','0.0555','0.000076'),('2.0','0.0937','0.0524','0.000003'),
+                             ('3.0','0.0907','0.0509','0.000006'),('4.0','0.0823','0.0475','0.000004')]):
+    for x,k in [(55,b),(143,v),(300,s),(500,t)]:
+        txt(x,547+27*j,k,10,'M',sub)
+txt(37,676,'Rounded values. The comparison uses sampled inputs. See E55 for uncertainties and methods.',10,'R',sub,width=587)
+cap(719,'03     THE CROSSOVER')
+badge(619,719,'OPEN')
+row(36,750,['The tail is small in these tests. The remaining work is to bound the',
+            'low-spin penalty and widening at the same coupling as the box grows.'],588,11,18)
+for x,t,url in [(36,'Winding proof','E54-winding.md'),(178,'Charge estimator','E55-columns.md'),
+                (345,'Loop checks','check_winding.py'),(491,'Sample analysis','check_columns.py')]:
     link(x,818,t,research+url)
 c.showPage()
 c.save()

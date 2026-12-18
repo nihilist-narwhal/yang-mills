@@ -826,6 +826,25 @@ O(3) spin model at zero topological angle.
 * 🔴 Bound the weighted sector costs and adverse widening term
   uniformly while stiffness is large. The E51 infrared step is separate.
 
+#### E54–E55. Which terms actually need control?
+
+* 🟢 [Normalized spectral fold](E54-winding.md). The multiplier
+  $(p_i+p_j)/P$ can be less than one. The antipodal correlator
+  includes unequal-energy transitions.
+* 🟢 [Loop comparison](E54-winding.md). Row terms differ at order
+  $\beta^{L+2}$ for $L\ge3$, yet the width gain starts negative
+  at order $\beta^{2L}$. For all sizes and $0<\beta\le1/2$,
+  $B_1=-A<.047$. This is already in the E51 disordered regime.
+* 🟢 [Charge traces](E55-columns.md). Integrating the twist and
+  column rotations gives a bounded estimator for each charge
+  and an explicit tail estimate without assumptions on the
+  higher spins.
+* 🟡 E55 (4) gives a sufficient comparison using a finite prefix
+  of exact charges. 🔵 Measured inputs through width 16 keep the
+  expression positive. They do not certify the premise.
+* 🔴 Control simultaneous winding beyond the series regime and
+  the weighted low-spin violations in the same range of coupling.
+
 ### B. Compare successive net losses directly
 
 In [bridge.md §5](bridge.md#5-moving-both-cuts-avoids-the-short-arc-norm)
