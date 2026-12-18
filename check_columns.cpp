@@ -44,7 +44,7 @@ struct Sample {
                 return {f,(u()>.5?1:-1)*sqrt(max(0.,1-f*f))};
         }
     }
-    void run(int H,int W,double beta,int n,int M) {
+    void run(int H,int W,double beta,int n,int M,int seam=1) {
         int size=H*W;
         vector<Vec> s(size);
         for(auto& v:s)v=draw({0,0,0});
@@ -54,7 +54,8 @@ struct Sample {
         for(int it=-n/5;it<n;++it){
             for(int mode=0;mode<2;mode++)for(int i=0;i<size;++i){
                 int x=i%H;
-                Vec f=s[(i+H)%size]+s[(i+size-H)%size]
+                Vec f=s[(i+H)%size]*(i>=size-H?seam:1)
+                     +s[(i+size-H)%size]*(i<H?seam:1)
                      +(x?s[i-1]:s[i+H-1].rot(conj(twist)))
                      +(x<H-1?s[i+1]:s[i-H+1].rot(twist));
                 double d=dot(f,f);
@@ -92,6 +93,7 @@ struct Sample {
         cout<<endl;
     }
 };
+#ifndef COLUMN_LIBRARY
 int main(){
     int H,W,n,M;
     unsigned seed;
@@ -102,3 +104,4 @@ int main(){
         s.run(H,W,beta,n,M);
     }
 }
+#endif
