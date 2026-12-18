@@ -12,6 +12,19 @@ The mass gap is open. The [proof map](proof-map.md) tracks the
 logical dependencies. The [source assessment](sources.md) records
 which outside inputs have been checked.
 
+**A direct width comparison.** [E59](E59-aligned.md) replaces
+the two independent squares by one rescaled charge. This preserves
+the second moment and removes a linear-in-$\beta$ cost from a
+positive-tail bound. The limiting bound is below .054 for every
+fixed size. No uniform rate for growing boxes is known.
+
+**Parity and switching in planar O(3).** The [sheet weight](E56-switch.md)
+can grow without bound even at horizontal winding one. [Antipodal
+matching](E57-parity.md) still captures every term below degree
+$3L$. The [remaining term](E58-residual.md) starts strictly
+negative and becomes positive at low temperature for each fixed
+size. Its upper bound through the crossover is open.
+
 **Winding and charge sectors.** [Widening](E54-winding.md) first
 detects simultaneous winding in both directions at order
 $\beta^{2L}$. The proposed pointwise comparison fails.
@@ -135,6 +148,10 @@ Numerical checks alone cannot turn a result green.
 | [Sector tests](E53-strips.md) | 🟢 Purity reversal at high temperature and fixed-size widening estimate. 🔵 Width 3 and 4 spectra |
 | [Winding](E54-winding.md) | 🟢 Exact leading cancellation and all-size width bound at $0<\beta\le1/2$. 🔴 Crossover |
 | [Column rotations](E55-columns.md) | 🟢 Charge estimator and analytic tail. 🔵 Measured comparison margins at widths 4, 8 and 16 |
+| [Sheet switching](E56-switch.md) | 🟢 Exact covariance and connected counterexamples to a bounded switching weight |
+| [Parity](E57-parity.md) | 🟢 Stiffness comparison at both temperature extremes for fixed size. 🔵 Crossover samples |
+| [Residual](E58-residual.md) | 🟢 First surviving coefficient at degree $3L$. 🔴 Uniform upper bound |
+| [Aligned charge tails](E59-aligned.md) | 🟢 Fixed-size limiting cost below .054. 🔵 Sampled crossover. 🔴 Joint scale limit |
 | [Time-even barriers](E42-barriers.md) | 🟢 At fixed graph, SU($N$) with $N\ge5$ defeats the original pair criterion under Wilson time refinement |
 | [One conditional redraw](E43-refresh.md) | 🟢 Fixed-graph Hamiltonian limit for E42's groups. 🟡 Physical application needs uniform vacuum control |
 | [Symmetric pair readings](E41-rotor.md) | 🟢 Sharp leading rotor mass despite winding. 🟡 Wilson application requires a symmetric pair bound |

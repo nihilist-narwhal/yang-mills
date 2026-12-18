@@ -845,6 +845,44 @@ O(3) spin model at zero topological angle.
 * 🔴 Control simultaneous winding beyond the series regime and
   the weighted low-spin violations in the same range of coupling.
 
+#### E56–E58. What remains after matching total winding parity?
+
+* 🟢 [Switching](E56-switch.md) gives the exact normalized
+  covariance. The ratio on a connected graph at $W_x=1$ can
+  reach $(695/681)^m$ for any positive integer $m$. Net winding
+  zero also fails to guarantee unchanged lifts.
+* 🟢 [Parity](E57-parity.md) gives $B_1=S_1+S_2$. The matched
+  term $S_1$ is negative at both temperature extremes at fixed
+  size and at every positive coupling for $L=2$. The stronger
+  ordering by individual charge fails at low temperature.
+* 🔵 Measured $Y_+-Y_-$ stays positive through size 16. The sign
+  of $S_2$ at $L=16,\beta=2$ is unresolved on replication.
+* 🟢 [Residual](E58-residual.md) starts at $h^Lt^{2L}$ with
+  strictly negative coefficient. At fixed size its isotropic
+  low-temperature limit is strictly positive and below .018.
+* 🟡 A uniform $S_1\le0$ and $S_2\le\epsilon<1/18$ would
+  limit the adverse width gain. The E52 lengthening estimate
+  would still need a larger certified loss at the same scales.
+* 🔴 Bound the positive curvature contribution across the
+  crossover after summing sectors. This is a planar O(3)
+  comparison route. The four-dimensional construction and
+  gap remain separate obligations.
+
+#### E59. Can we bypass the parity sign?
+
+* 🟢 [Aligned charge tails](E59-aligned.md). For a second moment
+  one rescaled charge replaces two independent replicas exactly.
+  After equal Gaussian smoothing, the integrated positive tail
+  difference bounds $B_1$ directly or $S_2$ with a sign mixture.
+  In the fixed-size cold limit the independent comparison costs
+  order $\beta$ while the aligned one costs less than .054.
+* 🔵 At $L=16,\beta=2$ the longer repeat estimates the direct
+  upper bound at $.0146\pm.0017$. This is a sampled functional.
+* 🟡 A uniform upper bound below the certified parallel loss
+  would suffice for the width step, with no parity sign assumption.
+* 🔴 Obtain a common bound through the crossover. The fixed-size
+  expansion gives no uniform control of the remainder.
+
 ### B. Compare successive net losses directly
 
 In [bridge.md §5](bridge.md#5-moving-both-cuts-avoids-the-short-arc-norm)

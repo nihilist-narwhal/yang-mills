@@ -38,7 +38,7 @@ def link(x,y,s,url):
 def page(n,title,subt):
     box(0,0,W,H,bg)
     txt(36,34,'MATHEMATICAL PHYSICS     /     YANG–MILLS',9,'M',teal)
-    txt(624,34,'PROOF MAP     %02d / 31'%n,9,'M',sub,'r')
+    txt(624,34,'PROOF MAP     %02d / 33'%n,9,'M',sub,'r')
     ln(36,45,624,45)
     txt(36,87,title,28,'S')
     txt(36,112,subt,11,'R',sub,width=588)
@@ -1221,6 +1221,89 @@ row(36,750,['The tail is small in these tests. The remaining work is to bound th
             'low-spin penalty and widening at the same coupling as the box grows.'],588,11,18)
 for x,t,url in [(36,'Winding proof','E54-winding.md'),(178,'Charge estimator','E55-columns.md'),
                 (345,'Loop checks','check_winding.py'),(491,'Sample analysis','check_columns.py')]:
+    link(x,818,t,research+url)
+c.showPage()
+page(32,'What parity matching removes','Planar O(3)     /     E56–E58     /     The width gain splits into a parity term and a residual.')
+cap(152,'01     A CONNECTED COUNTEREXAMPLE')
+badge(619,152,'ESTABLISHED')
+box(36,172,588,252,pale,7)
+def graphxy(i,j):
+    return 67+34*i,211+34*j
+for i in range(6):
+    for j in range(6):
+        circle(*graphxy(i,j),1.8,line)
+for points,color in [
+    ([(1,1),(1,-.5)],ochre), ([(1,5.5),(1,4),(4,4),(4,2),(3,2)],ochre),
+    ([(1,1),(0,1),(0,-.5)],ochre), ([(0,5.5),(0,3),(3,3),(3,2)],ochre),
+    ([(2,1),(1,1),(1,2),(3,2),(3,1),(2,1)],teal),
+    ([(-.5,5),(5.5,5)],teal)]:
+    for a,b in zip(points,points[1:]):
+        ln(*graphxy(*a),*graphxy(*b),color,2.5)
+for i in [-.065,.065]:
+    ln(*graphxy(2+i,1),*graphxy(2+i,2),teal,2.3)
+for i,j in [(1,1),(3,2),(2,2),(2,1),(0,5),(1,5)]:
+    circle(*graphxy(i,j),3.8,ink)
+txt(286,208,'Weight ratio   695 / 681 > 1',16,'B',ink)
+row(286,238,['The two neutral paths cross the vertical',
+             'seam. The bottom ring winds once in x.',
+             'Each path continues at the opposite edge.'],320,11,17)
+for y,t,col in [(305,'Charged paths',teal),(327,'Neutral paths',ochre)]:
+    ln(287,y-4,311,y-4,col,2.5)
+    txt(321,y,t,10,'B',col)
+row(286,358,['Repeating the pattern m times along one',
+             'ring gives (695 / 681)ᵐ. The covariance',
+             'identity still holds.'],320,11,17)
+cap(466,'02     FIRST NONZERO POWER OF THE COUPLING')
+badge(619,466,'ESTABLISHED')
+for y,t,n in [(498,'Full width gain',2),(543,'After matching',3)]:
+    txt(36,y+16,t,11,'B',ink)
+    box(175,y,129*n,24,teal if n==2 else ink,4)
+    txt(175+129*n+15,y+16,str(n)+'L',11,'B',ink)
+row(36,606,['Every surviving term crosses each horizontal cut at least once. After parity',
+            'matching it also crosses every vertical cut at least twice. Both leading',
+            'coefficients are negative. The residual changes sign at fixed size.'],588,11,18)
+cap(702,'03     THE MISSING ESTIMATE')
+badge(619,702,'OPEN')
+row(36,736,['Bound the positive part of the residual through the crossover while controlling',
+            'the parity term. Ordering charges one by one fails even where the total sign',
+            'is known. Keep the weighted sum intact.'],588,11,18)
+for x,t,url in [(36,'Switching proof','E56-switch.md'),(190,'Parity split','E57-parity.md'),
+                (318,'Residual series','E58-residual.md'),(490,'Exact checker','check_switch.py')]:
+    link(x,818,t,research+url)
+c.showPage()
+page(33,'One shared spin direction','Planar O(3)     /     E59     /     Bound the width gain directly by comparing smoothed charge tails.')
+cap(155,'01     PRESERVE THE SECOND MOMENT')
+badge(619,155,'ESTABLISHED')
+for x,title,eq,desc in [(36,'Independent squares','M + M′','Two independent spin directions'),
+                       (339,'Rescaled square','√2 M','One direction, as in the wide box')]:
+    box(x,180,285,114,pale,6)
+    txt(x+16,205,title,11,'B',ink)
+    txt(x+16,245,eq,21,'S',teal)
+    txt(x+16,275,desc,10,'R',sub,width=259)
+row(36,326,['Both references have the same variance. Add equal Gaussian noise to the scaled',
+            'charges and integrate only the positive excess of the wide box’s right tail.',
+            'At fixed size the independent comparison costs order β. The rescaled one',
+            'has a limiting cost below .054, with no assumption on the parity sign.'],588,11,18)
+cap(428,'02     HOW MUCH OF THE 1/18 BUDGET DOES THIS USE?')
+badge(619,428,'CONTROL')
+txt(36,461,'Width',10,'B',ink)
+txt(125,461,'Cold limit by quadrature',10,'B',teal)
+txt(362,461,'Sample at β = 2',10,'B',ochre)
+for i,(L,cold,mc) in enumerate([(2,.03033,.02458),(4,.01971,.01593),(8,.01730,.01186),(16,.01675,.01463)]):
+    y=480+i*39
+    txt(42,y+15,str(L),11,'M',ink)
+    for j,(v,col) in enumerate([(cold,teal),(mc,ochre)]):
+        box(125,y+j*12,456*18*v,9,col,2)
+        txt(133+456*18*v,y+8+j*12,'%.4f'%v,9,'M',col)
+ln(581,475,581,632,red,1.3)
+txt(581,461,'1/18',10,'B',red,'c')
+txt(36,657,'The samples are estimates. At width 16 the longer run gave 0.0146 ± 0.0017.',10,'R',sub)
+cap(705,'03     ORDER OF LIMITS')
+badge(619,705,'OPEN')
+row(36,740,['The bound holds as β tends to infinity with width fixed. A proof needs control',
+            'as width and β grow together, plus a larger parallel loss at those same scales.'],588,11,18)
+for x,t,url in [(36,'Comparison proof','E59-aligned.md'),(208,'Tail tests','check_aligned.py'),
+                (333,'Charge estimator','E55-columns.md'),(497,'Cold limit','E53-strips.md')]:
     link(x,818,t,research+url)
 c.showPage()
 c.save()
