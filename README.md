@@ -12,6 +12,13 @@ The mass gap is open. The [proof map](proof-map.md) tracks the
 logical dependencies. The [source assessment](sources.md) records
 which outside inputs have been checked.
 
+**Winding and charge sectors.** [Widening](E54-winding.md) first
+detects simultaneous winding in both directions at order
+$\beta^{2L}$. The proposed pointwise comparison fails.
+[Column rotations](E55-columns.md) give a bounded estimator for
+individual charge traces and an explicit tail bound. The weighted
+rotor comparison remains promising through width 16 in simulations.
+
 **Rotor comparison.** [E52](E52-rotor.md) proves a discrete
 comparison at matched mean and a certified rotor margin.
 [Strip tests](E53-strips.md) show why the excited bands matter.
@@ -126,6 +133,8 @@ Numerical checks alone cannot turn a result green.
 | [Spin decay](E51-spin.md) | 🟡 Exponential raw deficit implies spin decay in the specified limit. 🟢 Polynomial floor for the corrected deficit |
 | [Rotor comparison](E52-rotor.md) | 🟢 Matched discrete means and linear rotor loss. 🟡 Physical application requires control of sector traces |
 | [Sector tests](E53-strips.md) | 🟢 Purity reversal at high temperature and fixed-size widening estimate. 🔵 Width 3 and 4 spectra |
+| [Winding](E54-winding.md) | 🟢 Exact leading cancellation and all-size width bound at $0<\beta\le1/2$. 🔴 Crossover |
+| [Column rotations](E55-columns.md) | 🟢 Charge estimator and analytic tail. 🔵 Measured comparison margins at widths 4, 8 and 16 |
 | [Time-even barriers](E42-barriers.md) | 🟢 At fixed graph, SU($N$) with $N\ge5$ defeats the original pair criterion under Wilson time refinement |
 | [One conditional redraw](E43-refresh.md) | 🟢 Fixed-graph Hamiltonian limit for E42's groups. 🟡 Physical application needs uniform vacuum control |
 | [Symmetric pair readings](E41-rotor.md) | 🟢 Sharp leading rotor mass despite winding. 🟡 Wilson application requires a symmetric pair bound |
