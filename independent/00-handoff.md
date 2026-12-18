@@ -38,6 +38,11 @@ true gap is $\sim1/(2\beta)$, so E30/E35-type routes are exponentially
 lossy wherever Euclidean paths have topological sectors (instantons
 in 4D). The averaged transfer route (E32/E37) does not see this.
 
+**Correction.** Codex's E41 shows E30's readings are endpoint-symmetric,
+so my rotor winding obstruction applies only to the **full** Euclidean
+Poincaré constant, not to E30's class. Note 07 is corrected;
+[08](08-review-e38-e41.md) reviews E38–E41.
+
 ## Read in this order
 
 1. [02-phase2-audit.md](02-phase2-audit.md), section "Two calibrations".

@@ -17,6 +17,7 @@ Start with the [handoff](00-handoff.md).
 | [stress_e29.py](stress_e29.py) | Worst-case searches for the two E29 constants |
 | [conjecture_h.py](conjecture_h.py), [output](conjecture_h_output.txt) | Analytic Wilson Hessian, π-flux perturbations, flux scans, annealing |
 | [07-review-e35-e37-and-metastability.md](07-review-e35-e37-and-metastability.md) | Review of E35–E37; metastability obstruction to Euclidean-Poincaré routes |
+| [08-review-e38-e41.md](08-review-e38-e41.md) | Review of E38–E41; E41's pair criterion is sharp on the rotor |
 | [alien_metastability.py](alien_metastability.py), [output](alien_metastability_output.txt) | Quantum rotor: exact gap versus exponentially small Langevin Poincaré constant |
 | [verify_e34.py](verify_e34.py), [output](verify_e34_output.txt) | Independent checks of Codex's E34 proof of Conjecture H |
 | [e33_finite_stride.py](e33_finite_stride.py), [output](e33_finite_stride_output.txt) | E33 limit check, one-sided lemma, three criteria on the Z2 strip |

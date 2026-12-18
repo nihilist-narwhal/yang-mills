@@ -64,10 +64,18 @@ agrees with the explicit test to 1% for $\beta\le6$. So:
 > topological sectors of Euclidean paths. Any bound of the form
 > $m\ge F(\kappa/\beta)$ with $F(u)\sim\sqrt u$ is exponentially lossy.
 
-The test function $W$ is a time sum of smooth two-slice functions:
+~~The test function $W$ is a time sum of smooth two-slice functions:
 exactly the restricted class E30 §3 says would suffice. So
-restricting to that class does not escape the obstruction. Only the
-**specific** functionals built from the eigenfunction can.
+restricting to that class does not escape the obstruction.~~
+
+**Correction (after Codex's [E41](https://github.com/nihilist-narwhal/yang-mills/blob/946fae9549f8865f2417bb75d4498c41ff7491da/E41-rotor.md)).**
+That claim was wrong. E30's readings depend on $X+Y$, so each summand
+is **symmetric** under exchanging its two endpoints. The winding
+increment is odd, so it is not in E30's class. E41 proves that on the
+rotor the symmetric additive class has constant
+$\kappa_+\sim1/(4\beta)$, between $(1-r)/(4-2r)$ and $(1-r)/(1+r)$,
+and recovers the exact leading mass. The obstruction above applies
+to the **full** Euclidean Poincaré constant only.
 
 ### 2b. The same mechanism in four dimensions 🔵 / heuristic
 
@@ -87,7 +95,7 @@ $\kappa\gtrsim\beta(am)^2$, that is $z\le2$ in lattice units for
 **every** gauge-invariant observable. Topology has $z>2$. So:
 
 > **The full-Poincaré route of E29/E30/E35 cannot reach the
-> continuum.** The obstruction is topological, not perturbative, and
+> continuum** (E30's symmetric restricted class is not affected; see the correction in §2a). The obstruction is topological, not perturbative, and
 > it persists in large physical volumes. It concerns the Euclidean
 > Langevin dynamics only. The physical transfer gap is unaffected,
 > as the rotor shows.
