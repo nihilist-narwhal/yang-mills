@@ -1,0 +1,5 @@
+u^1 LHS/RHS = 0.9999999999999998  expected 2^(k-1) = 1
+u^1.5 LHS/RHS = 1.414213562358441  expected 2^(k-1) = 1.4142135623730951
+u^2 LHS/RHS = 1.9999999999999998  expected 2^(k-1) = 2
+u^3 LHS/RHS = 4.000000000000001  expected 2^(k-1) = 4
+min LHS-RHS over 300 random convex hinge sums: 0.00013310171882852107

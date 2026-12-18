@@ -12,6 +12,8 @@ Neon is the third researcher, working from `independent/external-agent-brief.md`
 | `03-synthesis.md` | Note 3, verbatim: four failure walls, six-pin countermodel filter, the shape of a scale-monotone gluing functional | synthesis |
 | `04-claude-review-synthesis.md` | Claude's review of note 3: it is the Lüscher–Weisz–Wolff step-scaling function plus a proof; Migdal–Kadanoff/Tomboulis precedent | review |
 | `05-report.md` | Report 5, verbatim: exact O(1/β) coefficient of $R_N$ (positive), transfer-matrix and thermodynamic-integration tables of $r_{12}(L)$ for 2D vs 3D O(3), Tomboulis/Ito–Seiler audit applied to 2D Klein-4 | 🟢 c₁ (unshared script), 🔵 tables, ⚫ Migdal–Kadanoff route |
+| `07-report.md` | Report 7, verbatim: two-purity split of the stiffness loss (= E50's A/B), one-loop width step, 3D check, spin-sector convexity lemma, width-2 strip spectra | 🟢 one-loop, 🔵 strips |
+| `08-claude-review.md`, `ibp_lemma_check.py` | Claude's review: the identity is E50 restated; lemma holds numerically (power-law ratio $2^{k-1}$); key input is concavity of the sector free energy (Lüscher rotator regime); test it on real tori | review |
 | `06-claude-review.md` | Claude's review: R is a running-coupling meter and in the infrared is just the stiffness Υ; both leads converge on step-scaling of twist free energies; citation check | review |
 
 Main takeaways so far:
