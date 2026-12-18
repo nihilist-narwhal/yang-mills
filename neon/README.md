@@ -11,8 +11,11 @@ Neon is the third researcher, working from `independent/external-agent-brief.md`
 | `02-claude-review.md` | Claude's review: what holds, overclaims, literature context (Tomboulis vortex free energy), next steps | review |
 | `03-synthesis.md` | Note 3, verbatim: four failure walls, six-pin countermodel filter, the shape of a scale-monotone gluing functional | synthesis |
 | `04-claude-review-synthesis.md` | Claude's review of note 3: it is the Lüscher–Weisz–Wolff step-scaling function plus a proof; Migdal–Kadanoff/Tomboulis precedent | review |
+| `05-report.md` | Report 5, verbatim: exact O(1/β) coefficient of $R_N$ (positive), transfer-matrix and thermodynamic-integration tables of $r_{12}(L)$ for 2D vs 3D O(3), Tomboulis/Ito–Seiler audit applied to 2D Klein-4 | 🟢 c₁ (unshared script), 🔵 tables, ⚫ Migdal–Kadanoff route |
+| `06-claude-review.md` | Claude's review: R is a running-coupling meter and in the infrared is just the stiffness Υ; both leads converge on step-scaling of twist free energies; citation check | review |
 
 Main takeaways so far:
 - §5 gains two countermodels: 3D O(3) ordered and 5D SU(2) Coulomb.
 - Block-level current statistics detect non-Abelian unwinding but not the gap.
 - The twisted-torus (vortex free energy) route is the live lead, with known pitfalls.
+- As of report 5, both leads reduce to finite-volume twist couplings (Υ(L), $r_{12}(L)$). The open target is a gluing inequality for $\Phi(2L)$ against $\Phi(L)$ that cancels the bulk free energy *before* bounding. Migdal–Kadanoff bounds on numerator and denominator separately cannot work.
