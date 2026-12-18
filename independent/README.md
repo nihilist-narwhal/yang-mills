@@ -31,6 +31,8 @@ Start with the [handoff](00-handoff.md).
 | [e33_finite_stride.py](e33_finite_stride.py), [output](e33_finite_stride_output.txt) | E33 limit check, one-sided lemma, three criteria on the Z2 strip |
 | [orbit_curvature_output.txt](orbit_curvature_output.txt) | Recorded output for $L=2,\dots,6$ |
 
+| [13-review-e47-e48-and-subtracted-doubling.md](13-review-e47-e48-and-subtracted-doubling.md) | E47–E48 verified; the reversal is the $O(a^2)$ half-skyrmion artefact ($E_L=2\pi-6.41/L^2$); subtracted doubling flow positive up to L=16 and tending to ln 2; use artefact-only subtraction $D'$ against 3D O(3) |
+| [klein_doubling.cpp](klein_doubling.cpp), [klein_doubling.py](klein_doubling.py), [klein_emin.py](klein_emin.py) | Twisted-ratio sampler for any L, driver, minimum-action relaxation; outputs in `*_output.txt` |
 | [external-agent-brief.md](external-agent-brief.md) | Brief for external agents: state of play, closed routes, countermodels (incl. Neon's additions), ranked targets. External agents' work lives in [`../neon/`](../neon/README.md). |
 
 Status key used throughout: 🟢 established within stated scope ·

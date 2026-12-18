@@ -1,0 +1,9 @@
+2 4.00000 (2pi-E)L^2=9.133 Fourier LB=4.0000
+3 5.39805 (2pi-E)L^2=7.966 Fourier LB=4.5000
+4 5.86868 (2pi-E)L^2=6.632 Fourier LB=4.6863
+6 6.10434 (2pi-E)L^2=6.438 Fourier LB=4.8231
+8 6.18286 (2pi-E)L^2=6.421 Fourier LB=4.8717
+12 6.23866 (2pi-E)L^2=6.412 Fourier LB=4.9067
+16 6.25815 (2pi-E)L^2=6.409 Fourier LB=4.9190
+24 6.27206 (2pi-E)L^2=6.408 Fourier LB=4.9278
+32 6.27693 (2pi-E)L^2=6.407 Fourier LB=4.9308
