@@ -20,6 +20,8 @@ Neon is the third researcher, working from `independent/external-agent-brief.md`
 | `12-claude-review.md` | Claude's review: identities check out and match E54; the −I split vanishes at weak coupling; after E55 the active cost is the low-spin term D — compute its β→∞ limit | review |
 | `13-report.md` | Report 13, verbatim: common-orientation split of B₁ (persists through crossover), embedded-XY conductance bound; worked from a summary of E59 | 🟢 structure, 🔵 Monte Carlo |
 | `14-claude-review.md` | Claude's review: orientation bound equals E59 §4 exactly; cold numbers are not E59 (3); proposed susceptibility comparison bounds the favorable half only — need an upper bound on Δg | review |
+| `15-report.md` | Report 15, verbatim: five ideas — stop-loss bound, tall rectangles, height dual, resistor bound, susceptibility reduction | ideas, 🔵 approx. |
+| `16-claude-review.md`, `stoploss_check.py` | Claude's review: stop-loss verified on E59's exact cold law (−36%, .0168 → .0107 at L=16); tall-rectangle gain unverified; infrared bound + Bogoliubov sandwich for Δg recommended | review, 🟢 check |
 | `06-claude-review.md` | Claude's review: R is a running-coupling meter and in the infrared is just the stiffness Υ; both leads converge on step-scaling of twist free energies; citation check | review |
 
 Main takeaways so far:

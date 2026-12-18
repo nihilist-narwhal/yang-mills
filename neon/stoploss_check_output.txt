@@ -1,0 +1,7 @@
+L=  2  signed +0.01389 / +0.01389   E59 tail bound 0.03033   stop-loss bound 0.02250   ratio 0.742
+L=  3  signed +0.00765 / +0.00765   E59 tail bound 0.02252   stop-loss bound 0.01570   ratio 0.697
+L=  4  signed +0.00514 / +0.00514   E59 tail bound 0.01971   stop-loss bound 0.01317   ratio 0.668
+L=  8  signed +0.00332 / +0.00332   E59 tail bound 0.01730   stop-loss bound 0.01112   ratio 0.643
+L= 16  signed +0.00299 / +0.00299   E59 tail bound 0.01675   stop-loss bound 0.01069   ratio 0.638
+L= 32  signed +0.00292 / +0.00292   E59 tail bound 0.01662   stop-loss bound 0.01058   ratio 0.637
+L= 64  signed +0.00290 / +0.00290   E59 tail bound 0.01658   stop-loss bound 0.01056   ratio 0.637
