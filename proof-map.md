@@ -808,6 +808,24 @@ O(3) spin model at zero topological angle.
   The corrected deficit cannot decay exponentially, even at high
   temperature. Revert to the raw observable for the last step.
 
+#### E52–E53. Can the rotor pay for widening?
+
+* 🟢 [Rotor comparison](E52-rotor.md). At matched initial mean
+  a nondecreasing concave profile has at least the linear rotor
+  loss. The rotor loss exceeds $1/9$ for initial $Y\ge.15$.
+* 🟡 For the actual transfer, E52 (4) gives the parallel contribution
+  $B>1/18-(\epsilon_1+2\epsilon_2)/6$ under the stated weighted
+  sector comparisons. These are sufficient conditions.
+* 🟢 [Strip counterexample](E53-strips.md). Purity increases from
+  spin 6 to 7 on the $8\times4$ rectangle at small positive coupling.
+  A blanket monotonicity argument fails.
+* 🔵 On a width-4 strip the thermal slopes can fail concavity
+  while a comparison profile still works through spin 4.
+* 🟢 Widening first costs less than $.018$ in the fixed-size
+  $\beta\to\infty$ limit. Reversing the order changes the split.
+* 🔴 Bound the weighted sector costs and adverse widening term
+  uniformly while stiffness is large. The E51 infrared step is separate.
+
 ### B. Compare successive net losses directly
 
 In [bridge.md §5](bridge.md#5-moving-both-cuts-avoids-the-short-arc-norm)

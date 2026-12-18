@@ -12,6 +12,12 @@ The mass gap is open. The [proof map](proof-map.md) tracks the
 logical dependencies. The [source assessment](sources.md) records
 which outside inputs have been checked.
 
+**Rotor comparison.** [E52](E52-rotor.md) proves a discrete
+comparison at matched mean and a certified rotor margin.
+[Strip tests](E53-strips.md) show why the excited bands matter.
+Purity can rise with spin even at the aspect ratio of the proposed
+iteration. A weighted error estimate for the actual transfer is open.
+
 **Stiffness and spin decay.** The [XY control](E49-countermodels.md)
 also shows positive corrected twist gain at some sizes. In our
 [replica calculation](E50-helicity.md) for planar O(3), the
@@ -118,6 +124,8 @@ Numerical checks alone cannot turn a result green.
 | [Twist controls](E49-countermodels.md) | 🟢 Corrected XY gain can be positive. 🔵 Two quadrature orders |
 | [Stiffness loss](E50-helicity.md) | 🟢 Replica split and fixed-size limit. 🔴 Growing-size error |
 | [Spin decay](E51-spin.md) | 🟡 Exponential raw deficit implies spin decay in the specified limit. 🟢 Polynomial floor for the corrected deficit |
+| [Rotor comparison](E52-rotor.md) | 🟢 Matched discrete means and linear rotor loss. 🟡 Physical application requires control of sector traces |
+| [Sector tests](E53-strips.md) | 🟢 Purity reversal at high temperature and fixed-size widening estimate. 🔵 Width 3 and 4 spectra |
 | [Time-even barriers](E42-barriers.md) | 🟢 At fixed graph, SU($N$) with $N\ge5$ defeats the original pair criterion under Wilson time refinement |
 | [One conditional redraw](E43-refresh.md) | 🟢 Fixed-graph Hamiltonian limit for E42's groups. 🟡 Physical application needs uniform vacuum control |
 | [Symmetric pair readings](E41-rotor.md) | 🟢 Sharp leading rotor mass despite winding. 🟡 Wilson application requires a symmetric pair bound |
