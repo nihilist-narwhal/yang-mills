@@ -38,7 +38,7 @@ def link(x,y,s,url):
 def page(n,title,subt):
     box(0,0,W,H,bg)
     txt(36,34,'MATHEMATICAL PHYSICS     /     YANG–MILLS',9,'M',teal)
-    txt(624,34,'PROOF MAP     %02d / 29'%n,9,'M',sub,'r')
+    txt(624,34,'PROOF MAP     %02d / 30'%n,9,'M',sub,'r')
     ln(36,45,624,45)
     txt(36,87,title,28,'S')
     txt(36,112,subt,11,'R',sub,width=588)
@@ -1148,6 +1148,43 @@ row(36,694,['Bound the loss as the box grows with β. Then control the raw defic
             'correction alone leaves an algebraic tail even in a disordered system.'],588,11,19)
 for x,t,url in [(36,'XY and 3D tests','E49-countermodels.md'),(190,'Replica split','E50-helicity.md'),
                 (332,'Spin bound','E51-spin.md'),(484,'Rational checks','check_helicity.py')]:
+    link(x,818,t,research+url)
+c.showPage()
+page(30,'A comparison for discrete spins',
+     'The rotor sets a lower bound if the two thermal profiles admit a common comparison.')
+cap(151,'01     MATCH THE INITIAL MEAN')
+badge(619,151,'ESTABLISHED')
+row(36,183,['For increasing concave energy as a function of spin Casimir, the loss',
+            'is at least that of a linear rotor with the same initial stiffness. The rotor',
+            'loses more than 1/9 in Y(H) − 2Y(2H) when Y(H) is at least 0.15.'],588,11,19)
+cap(270,'02     A CANDIDATE THROUGH SPIN FOUR')
+badge(619,270,'CONTROL')
+box(36,291,588,287,white,7)
+txt(55,318,'Width 4   /   Time 2 → 4   /   β = 1',11,'B',ink)
+txt(55,339,'The comparison slope can stay flat while the initial slope rises.',10,'R',sub)
+for v in (.3,.4,.5,.6):
+    y=524-475*(v-.26)
+    txt(85,y+3,'%.1f'%v,9,'M',sub,'r')
+    ln(99,y,583,y,line,.5)
+for i,(u,v,s) in enumerate([(.36380,.58088,.38926),(.38926,.42287,.38926),
+                              (.33875,.34815,.33875),(.29842,.30241,.29842)]):
+    x=155+i*124
+    def py(z):return 524-475*(z-.26)
+    ln(x,py(u),x,py(v),sub,1.4)
+    circle(x,py(u),3,ink)
+    circle(x,py(v),3,ink)
+    ln(x-27,py(s),x+27,py(s),teal,3)
+    txt(x,539,'%d → %d'%(i,i+1),9,'M',sub,'c')
+txt(55,564,'Vertical range from the two measured slopes',9,'R',sub)
+ln(344,561,370,561,teal,3)
+txt(381,564,'Decreasing comparison slope',9,'B',teal)
+cap(624,'03     THE HIGHER SPINS')
+badge(619,624,'OPEN')
+row(36,657,['Purity can increase with spin on an 8 × 4 strip at high temperature.',
+            'The next test weights each slope violation by its contribution to the',
+            'mean. A proof must control all spins and the width change together.'],588,11,20)
+for x,t,url in [(36,'Comparison proof','E52-rotor.md'),(202,'Strip tests','E53-strips.md'),
+                (340,'Rotor certificate','check_rotor.py'),(490,'Spectrum code','check_strip.py')]:
     link(x,818,t,research+url)
 c.showPage()
 c.save()
