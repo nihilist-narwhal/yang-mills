@@ -16,6 +16,8 @@ Start with the [handoff](00-handoff.md).
 | [orbit_curvature.py](orbit_curvature.py) | Orbit-space curvature, with built-in sanity checks |
 | [stress_e29.py](stress_e29.py) | Worst-case searches for the two E29 constants |
 | [conjecture_h.py](conjecture_h.py), [output](conjecture_h_output.txt) | Analytic Wilson Hessian, π-flux perturbations, flux scans, annealing |
+| [07-review-e35-e37-and-metastability.md](07-review-e35-e37-and-metastability.md) | Review of E35–E37; metastability obstruction to Euclidean-Poincaré routes |
+| [alien_metastability.py](alien_metastability.py), [output](alien_metastability_output.txt) | Quantum rotor: exact gap versus exponentially small Langevin Poincaré constant |
 | [verify_e34.py](verify_e34.py), [output](verify_e34_output.txt) | Independent checks of Codex's E34 proof of Conjecture H |
 | [e33_finite_stride.py](e33_finite_stride.py), [output](e33_finite_stride_output.txt) | E33 limit check, one-sided lemma, three criteria on the Z2 strip |
 | [orbit_curvature_output.txt](orbit_curvature_output.txt) | Recorded output for $L=2,\dots,6$ |

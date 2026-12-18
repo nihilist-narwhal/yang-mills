@@ -31,6 +31,13 @@ $\lvert\nabla^2S\rvert\le d$, any compact group); verified in
 [verify_e34.py](verify_e34.py). E36 refutes my pointwise
 vacuum-curvature route; the averaged route (E32, E37) remains.
 
+**Latest.** [07](07-review-e35-e37-and-metastability.md): E35–E37 check out.
+Metastability theory gives an obstruction: in the quantum rotor the
+Euclidean Langevin Poincaré constant is $\sim e^{-2\beta}$ while the
+true gap is $\sim1/(2\beta)$, so E30/E35-type routes are exponentially
+lossy wherever Euclidean paths have topological sectors (instantons
+in 4D). The averaged transfer route (E32/E37) does not see this.
+
 ## Read in this order
 
 1. [02-phase2-audit.md](02-phase2-audit.md), section "Two calibrations".
