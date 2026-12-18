@@ -1,0 +1,24 @@
+# drift_compare.py runs (O(2): N=4, cutoff 15; O(3): N=3, lmax 8 for beta<=2, 11 for beta=4)
+O(2) N=4 beta=1.0  phi0=1.571  worst D=+0.0301 (D/beta=+0.0301)  worst F=+0.0603
+O(2) N=4 beta=1.0  phi0=2.000  worst D=+0.5281 (D/beta=+0.5281)  worst F=+0.5528
+O(2) N=4 beta=1.0  phi0=2.600  worst D=+2.4177 (D/beta=+2.4177)  worst F=+1.6109
+O(2) N=4 beta=2.0  phi0=1.571  worst D=+0.0788 (D/beta=+0.0394)  worst F=+0.1577
+O(2) N=4 beta=2.0  phi0=2.000  worst D=+2.6874 (D/beta=+1.3437)  worst F=+4.8716
+O(2) N=4 beta=2.0  phi0=2.600  worst D=+7.2765 (D/beta=+3.6383)  worst F=+11.3285
+O(2) N=4 beta=4.0  phi0=1.571  worst D=+0.1653 (D/beta=+0.0413)  worst F=+0.3306
+O(2) N=4 beta=4.0  phi0=2.000  worst D=+8.0301 (D/beta=+2.0075)  worst F=+15.5570
+O(2) N=4 beta=4.0  phi0=2.600  worst D=+15.6468 (D/beta=+3.9117)  worst F=+28.0691
+O(3) N=3 lmax=8 beta=1.0  phi0=1.571  worst D=-0.1790 (D/beta=-0.1790)  worst F=-0.3581
+O(3) N=3 lmax=8 beta=1.0  phi0=2.000  worst D=-0.0484 (D/beta=-0.0484)  worst F=-1.1034
+O(3) N=3 lmax=8 beta=1.0  phi0=2.600  worst D=+0.5850 (D/beta=+0.5850)  worst F=-5.2791
+O(3) N=3 lmax=8 beta=2.0  phi0=1.571  worst D=-0.7182 (D/beta=-0.3591)  worst F=-1.4364
+O(3) N=3 lmax=8 beta=2.0  phi0=2.000  worst D=-0.2274 (D/beta=-0.1137)  worst F=-1.4615
+O(3) N=3 lmax=8 beta=2.0  phi0=2.600  worst D=+2.8803 (D/beta=+1.4401)  worst F=-0.6885
+O(3) N=3 lmax=11 beta=4.0  phi0=1.571  worst D=-1.6436 (D/beta=-0.4109)  worst F=-3.2872
+O(3) N=3 lmax=11 beta=4.0  phi0=2.000  worst D=-0.5450 (D/beta=-0.1362)  worst F=-2.0965
+O(3) N=3 lmax=11 beta=4.0  phi0=2.600  worst D=+9.4793 (D/beta=+2.3698)  worst F=+12.5096
+
+# cutoff check of the worst O(3) configuration at beta=4, phi0=2.6 (n2 at the south pole; bonds 2.6, 1.84, 1.84 sum to 2 pi)
+lmax=9  D=-0.8325 F=-8.1141 psi=6.111e-08   (not converged)
+lmax=11 D=+9.4790 F=+12.5089 psi=2.412e-08
+lmax=13 D=+9.4793 F=+12.5096 psi=2.412e-08

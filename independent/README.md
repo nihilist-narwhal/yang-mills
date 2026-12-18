@@ -24,6 +24,8 @@ Start with the [handoff](00-handoff.md).
 | [lyapunov_rotor.py](lyapunov_rotor.py), [output](lyapunov_rotor_output.txt) | Lyapunov bound versus exact Poincaré constant on rotors |
 | [11-local-drift-lemma-is-false.md](11-local-drift-lemma-is-false.md) | Refutes note 10's local drift lemma: symmetric zero-drift configurations and phase-slip escapes; next test on O(3) |
 | [drift_lemma.py](drift_lemma.py), [output](drift_lemma_output.txt) | Exact quantum XY chain: vacuum drift along a high-action bond |
+| [12-block-lyapunov-o2-versus-o3.md](12-block-lyapunov-o2-versus-o3.md) | Full block Lyapunov drift: O(3) beats O(2) at moderate coupling, both fail at weak coupling on winding configurations |
+| [drift_o3.py](drift_o3.py), [drift_compare.py](drift_compare.py), [output](drift_compare_output.txt) | Exact O(3) and O(2) chains: worst block drift |
 | [alien_metastability.py](alien_metastability.py), [output](alien_metastability_output.txt) | Quantum rotor: exact gap versus exponentially small Langevin Poincaré constant |
 | [verify_e34.py](verify_e34.py), [output](verify_e34_output.txt) | Independent checks of Codex's E34 proof of Conjecture H |
 | [e33_finite_stride.py](e33_finite_stride.py), [output](e33_finite_stride_output.txt) | E33 limit check, one-sided lemma, three criteria on the Z2 strip |

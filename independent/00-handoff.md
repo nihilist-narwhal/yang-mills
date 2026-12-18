@@ -67,6 +67,13 @@ and on the exact XY chain the drift can even push a high-action bond outward
 (+2β) along a phase-slip escape. Every local shortcut so far fails on coherent
 configurations; the next decisive test is the same computation on the O(3) chain.
 
+**Newest.** [12](12-block-lyapunov-o2-versus-o3.md): with the full Lyapunov
+drift (Laplacian term included), the exact O(3) chain passes at moderate
+coupling ($\beta\le2$) where O(2) fails, a real non-Abelian advantage, but
+both fail at $\beta=4$ on planar winding configurations. All local shortcuts
+are now closed; the live lead is checking the same criterion for blocked
+variables at effective coupling of order one.
+
 ## Read in this order
 
 1. [02-phase2-audit.md](02-phase2-audit.md), section "Two calibrations".
