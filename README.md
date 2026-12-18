@@ -12,7 +12,16 @@ The mass gap is open. The [proof map](proof-map.md) tracks the
 logical dependencies. The [source assessment](sources.md) records
 which outside inputs have been checked.
 
-**Latest results.** [E34](E34-sharp.md) proves the independent
+**Latest results.** [Four conditional redraws](E38-redraw.md) recover
+the full leading gap in the Gaussian singlet control. The same
+test is [asymptotically exact on fixed smooth compact diffusions](E39-diffusion.md),
+even on a double well where two redraws give no positive bound.
+A [three-state bottleneck](E40-bottleneck.md) defeats any fixed
+degree of increasing polynomial tests that omit the linear term.
+The unresolved question is how the averaged error behaves while
+interactions persist and the number of links grows.
+
+**Curvature.** [E34](E34-sharp.md) proves the independent
 branch's sharp Wilson Hessian conjecture by a Fourier transform
 around one plaquette. [E35](E35-transfer.md) gives an explicit
 strong-coupling transfer gap for compact connected simple groups.
@@ -64,6 +73,9 @@ Numerical checks alone cannot turn a result green.
 | [Sharp Wilson Hessian](E34-sharp.md) | 🟢 All link configurations. Both endpoints attained on even SU($N$) grids |
 | [Strong-coupling gap](E35-transfer.md) | 🟢 Physical transfer, periodic spatial sides ≥ 3, within stated ranges. 🔴 Continuum limit |
 | [Pointwise vacuum curvature](E36-vacuum.md) | 🟢 Obstruction on regular orbits at all strides for SU(2), $\beta>13/25$ and large even cubes |
+| [Four and five redraws](E38-redraw.md) | 🟢 Gaussian mass ratio tends to one at fixed stride in the ordered free-cube limit |
+| [Smooth diffusion](E39-diffusion.md) | 🟢 Full spectral supremum at small steps on a fixed compact system. 🔴 Uniform physical limit |
+| [Rare middle state](E40-bottleneck.md) | 🟢 Degree obstruction for increasing polynomial majorants without the one-redraw term |
 | [Averaged mass estimate](E37-seven-eighths.md) | 🟢 Gaussian singlets, weak coupling first on fixed free cubes. 🔴 Joint scaling regime |
 | [Gauge Hessian cost](E29-ward.md) | 🟢 Uniform on simple graphs. Uses the independent branch's radius-two convention |
 | [Euclidean to physical gap](E30-transfer.md) | 🟢 SU(2) for $\beta<3/[4(2+\sqrt6)]$ and spatial periods ≥ 3. See E35 for a stronger range |

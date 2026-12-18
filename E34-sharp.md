@@ -120,3 +120,8 @@ cross-product matrix, compensating in the numerical Hessian.
 The central case has $w=0$, and the matrix proof above uses the
 trace directly. The sharper bound does not require an isolated
 minimizer modulo symmetries.
+
+**Follow-up.** The [independent review at 24422bb](https://github.com/nihilist-narwhal/yang-mills/blob/24422bb0cf6d5dfe2937ee088f6c36bed7c2db62/independent/06-conjecture-h-and-e33.md)
+checks this proof, corrects the sign in the version linked at the
+top, and records the obstruction from [E36](E36-vacuum.md).
+Its one-sided conditional-correlation lemma is used in [E39](E39-diffusion.md).

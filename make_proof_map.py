@@ -38,7 +38,7 @@ def link(x,y,s,url):
 def page(n,title,subt):
     box(0,0,W,H,bg)
     txt(36,34,'MATHEMATICAL PHYSICS     /     YANG–MILLS',9,'M',teal)
-    txt(624,34,'PROOF MAP     %02d / 23'%n,9,'M',sub,'r')
+    txt(624,34,'PROOF MAP     %02d / 24'%n,9,'M',sub,'r')
     ln(36,45,624,45)
     txt(36,87,title,28,'S')
     txt(36,112,subt,11,'R',sub,width=588)
@@ -935,6 +935,39 @@ row(36,691,['The Gaussian calculation sends β to infinity before increasing the
             'estimate must keep track of interactions in that joint limit.'],588,11,19)
 for x,t,url in [(36,'Plaquette proof','E34-sharp.md'),(189,'Transfer bound','E35-transfer.md'),
                 (344,'Vacuum obstruction','E36-vacuum.md'),(509,'Gaussian test','E37-seven-eighths.md')]:
+    link(x,818,t,research+url)
+c.showPage()
+page(24,'What do extra redraws recover?',
+     'A second cancellation removes the leading error for short diffusive steps.')
+cap(152,'01     THE NEW TEST')
+badge(619,152,'ESTABLISHED')
+row(36,184,['Combine the second, third and fourth conditional covariances for the same',
+            'reading. The resulting test recovers the full leading gap in the Gaussian',
+            'cube and as the step shrinks on each fixed smooth compact diffusion.',
+            'The first limit has vanishing mass. The second keeps the system fixed.'],588,11,19)
+cap(301,'02     DOUBLE WELL ON A CIRCLE')
+badge(619,301,'CONTROL')
+box(36,323,588,203,pale,7)
+txt(55,348,'Fraction of the grid gap recovered     /     480 points, step 0.000625',10.8,'B',ink)
+for j,(label,value) in enumerate([('Two redraws',0),('Four redraws',.07475499/.08199088),
+                                  ('Five redraws',.07781078/.08199088)]):
+    y=380+j*35
+    txt(55,y,label,10.7,'R',ink)
+    box(177,y-12,350,14,'#CCDAD9',3)
+    if value: box(177,y-12,350*value,14,teal,3)
+    txt(602,y,f'{100*value:.1f}%',11,'B',ink,'r')
+txt(55,498,'The smooth double well defeats the two-redraw test at every small enough step.',10,'R',sub)
+cap(572,'03     WHERE A FIXED NUMBER CAN FAIL')
+badge(619,572,'ESTABLISHED')
+row(36,604,['On three states, a rare middle state leaves some endpoint variance almost',
+            'unpredictable. For increasing polynomial tests that omit the first power,',
+            'the required degree grows without bound as transitions become rarer.'],588,11,19)
+cap(705,'04     PHYSICAL SCALE')
+badge(619,705,'OPEN')
+row(36,736,['Can the error be bounded uniformly while the lattice grows and interactions',
+            'persist? The finite-system calculation gives no such uniform estimate.'],588,11,19)
+for x,t,url in [(36,'Four redraws','E38-redraw.md'),(183,'Diffusion theorem','E39-diffusion.md'),
+                (354,'Bottleneck','E40-bottleneck.md'),(505,'Grid checks','check_four_redraws.py')]:
     link(x,818,t,research+url)
 c.showPage()
 c.save()

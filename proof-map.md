@@ -711,6 +711,22 @@ in the history. It sums over all inner color-invariant tests.
   the averaged midpoint error when interactions persist at
   physical scales. The control's own gap vanishes as its side grows.
 
+#### E38–E40. Can conditional redraws recover the full gap?
+
+* 🟢 [E38](E38-redraw.md) cancels the leading quadratic error
+  with four redraws. The Gaussian singlet mass ratio tends to
+  one in the same ordered limits as E37.
+* 🟢 [E39](E39-diffusion.md) proves small-step recovery for
+  every fixed smooth compact diffusion, including its compact
+  symmetry quotient. Two redraws can fail even on a smooth circle.
+* 🟢 [E40](E40-bottleneck.md) shows that an increasingly rare
+  middle state forces the degree of these monotone polynomial
+  tests to diverge, even on three states.
+* 🟡 A uniform bound below one half on the new quotient at bounded
+  physical stride would imply a positive physical gap under the
+  transfer and continuum hypotheses. 🔴 Control the averaged error
+  on interacting Wilson lattices as cutoff and volume change.
+
 ### B. Compare successive net losses directly
 
 In [bridge.md §5](bridge.md#5-moving-both-cuts-avoids-the-short-arc-norm)
