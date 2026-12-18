@@ -1,0 +1,23 @@
+1. E33 (2) on V(x) = x^2/2 + 0.3 cos 2x, f(x) = sin x + x^2/3
+   predicted limit E[3/4 f''^2 + V'' f'^2] = 1.74563
+   h       (D/4 - N2)/(2h^2)   Richardson (linear in h)   identity residual
+   0.08    1.09901                                       5.8e-15
+   0.04    1.36587             1.63273                   8.2e-16
+   0.02    1.53745             1.70903                   5.2e-17
+   0.01    1.63631             1.73518                   1.1e-16
+   0.005   1.68978             1.74325                   2.9e-16
+
+2. One-sided lemma on the convex potential V = x^2/2 + 0.1 cos 2x (V'' >= kappa = 0.6)
+   h      sup rho(a)^2   CD bound e^{-2kh}/(1+e^{-2kh})   gap   gap bound from rho   kappa
+   0.2    0.42179        0.44029                          0.9425  0.7886             0.6
+   0.5    0.29345        0.35434                          0.9425  0.8787             0.6
+   1.0    0.13633        0.23148                          0.9425  0.9231             0.6
+
+3. Z2 strip: three sufficient criteria vs the true gap (stride 1 unless noted)
+   n  beta     E31 bridge rho  E31 bound   one-sided rho^2  one-sided bound   E32 sqrt(c2)  E32 bound   true gap
+   1  1.6  s=1 0.57003        0.0000      0.02258          1.8840           0.001912      3.1288     3.2287
+   3  1.6  s=1 0.78732        0.0000      0.03236          1.6989           0.002285      3.0396     3.1570
+   6  1.6  s=1 0.79682        0.0000      0.03279          1.6922           0.002395      3.0159     3.1372
+   6  1.6  s=2 0.00930        2.3388      0.00002          2.7667           0.000004      3.1365     3.1372
+   3  0.8  s=1 0.19718        1.5822      0.02305          1.8734           0.015263      2.0835     2.0924
+   6  0.8  s=1 0.20889        1.5191      0.02582          1.8153           0.018852      1.9761     1.9844
