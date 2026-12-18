@@ -14,6 +14,8 @@ Neon is the third researcher, working from `independent/external-agent-brief.md`
 | `05-report.md` | Report 5, verbatim: exact O(1/β) coefficient of $R_N$ (positive), transfer-matrix and thermodynamic-integration tables of $r_{12}(L)$ for 2D vs 3D O(3), Tomboulis/Ito–Seiler audit applied to 2D Klein-4 | 🟢 c₁ (unshared script), 🔵 tables, ⚫ Migdal–Kadanoff route |
 | `07-report.md` | Report 7, verbatim: two-purity split of the stiffness loss (= E50's A/B), one-loop width step, 3D check, spin-sector convexity lemma, width-2 strip spectra | 🟢 one-loop, 🔵 strips |
 | `08-claude-review.md`, `ibp_lemma_check.py` | Claude's review: the identity is E50 restated; lemma holds numerically (power-law ratio $2^{k-1}$); key input is concavity of the sector free energy (Lüscher rotator regime); test it on real tori | review |
+| `09-report.md` | Report 9, verbatim: widening term B₁ — anisotropy no-go (isotropy is mandatory), open-cylinder no-go, Monte Carlo across the crossover (B₁ ≲ 0), eigenbasis anatomy | 🟢 one-loop, 🔵 Monte Carlo |
+| `10-claude-review.md` | Claude's review: consistent with E50/E53; one invalid termwise comparison; effort should go to B₂ sector traces on real tori; scripts still needed | review |
 | `06-claude-review.md` | Claude's review: R is a running-coupling meter and in the infrared is just the stiffness Υ; both leads converge on step-scaling of twist free energies; citation check | review |
 
 Main takeaways so far:
