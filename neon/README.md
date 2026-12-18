@@ -16,6 +16,8 @@ Neon is the third researcher, working from `independent/external-agent-brief.md`
 | `08-claude-review.md`, `ibp_lemma_check.py` | Claude's review: the identity is E50 restated; lemma holds numerically (power-law ratio $2^{k-1}$); key input is concavity of the sector free energy (Lüscher rotator regime); test it on real tori | review |
 | `09-report.md` | Report 9, verbatim: widening term B₁ — anisotropy no-go (isotropy is mandatory), open-cylinder no-go, Monte Carlo across the crossover (B₁ ≲ 0), eigenbasis anatomy | 🟢 one-loop, 🔵 Monte Carlo |
 | `10-claude-review.md` | Claude's review: consistent with E50/E53; one invalid termwise comparison; effort should go to B₂ sector traces on real tori; scripts still needed | review |
+| `11-report.md` | Report 11, verbatim: random-current switching formula for B₁, pointwise q ≤ 1 conjecture, −I parity split | 🟢 identities, 🔵 small systems |
+| `12-claude-review.md` | Claude's review: identities check out and match E54; the −I split vanishes at weak coupling; after E55 the active cost is the low-spin term D — compute its β→∞ limit | review |
 | `06-claude-review.md` | Claude's review: R is a running-coupling meter and in the infrared is just the stiffness Υ; both leads converge on step-scaling of twist free energies; citation check | review |
 
 Main takeaways so far:
