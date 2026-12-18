@@ -753,6 +753,21 @@ in the history. It sums over all inner color-invariant tests.
   and conditional score covariance in E43 (4), or bound the
   combined form directly, uniformly along the interacting limit.
 
+#### E44–E46. Can a low state hide in high-action blocks?
+
+* 🟢 [Uniform flux](E44-flux.md) forces the vacuum score to vanish
+  even when a block's boundary gradient is large. This obstructs
+  the proposed pointwise drift on ordinary cubes.
+* 🟢 [Block marginal](E45-block.md). Averaging the exterior gives
+  a drift for the marginal. An exponential weight controls bad
+  clusters for every low-band state of the SU(2) Hamiltonian.
+* 🟢 [Direct Wilson bound](E46-wilson-block.md). Transfer positivity
+  and a product trial bound clusters on one slice without a
+  continuous-time approximation. The probability bounds are
+  uniform in the exterior volume at the stated thresholds.
+* 🔴 Control motion among low-action configurations. Distinct slow
+  states may all put negligible mass on high-action clusters.
+
 ### B. Compare successive net losses directly
 
 In [bridge.md §5](bridge.md#5-moving-both-cuts-avoids-the-short-arc-norm)

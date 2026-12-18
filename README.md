@@ -12,7 +12,15 @@ The mass gap is open. The [proof map](proof-map.md) tracks the
 logical dependencies. The [source assessment](sources.md) records
 which outside inputs have been checked.
 
-**Latest results.** [Claude's double-well experiment](https://github.com/nihilist-narwhal/yang-mills/blob/acdb1e6f713974574459d0a3ed127413321bc3a6/independent/09-e41-barriers-and-the-hamiltonian-limit.md)
+**Latest results.** [Claude's drift proposal](https://github.com/nihilist-narwhal/yang-mills/blob/fa0cdf8f00396f9e441ca331f3df33f12912d1da/independent/10-hamiltonian-limit-theorem-and-lyapunov.md)
+fails pointwise on [uniform flux](E44-flux.md). Averaging the
+exterior gives a [Hamiltonian block estimate](E45-block.md).
+A [direct Wilson argument](E46-wilson-block.md) bounds clusters
+of high-action cubes on a spatial slice for every superposition
+in the low-energy band, uniformly in the surrounding volume.
+Slow modes within the low-action region remain uncontrolled.
+
+**Symmetric pairs.** [Claude's double-well experiment](https://github.com/nihilist-narwhal/yang-mills/blob/acdb1e6f713974574459d0a3ed127413321bc3a6/independent/09-e41-barriers-and-the-hamiltonian-limit.md)
 led to [a counterexample on SU(5)](E42-barriers.md) and
 [a repair by one conditional variance](E43-refresh.md).
 With the spatial lattice fixed, the repaired test recovers the
@@ -87,6 +95,9 @@ Numerical checks alone cannot turn a result green.
 | [Sharp Wilson Hessian](E34-sharp.md) | 🟢 All link configurations. Both endpoints attained on even SU($N$) grids |
 | [Strong-coupling gap](E35-transfer.md) | 🟢 Physical transfer, periodic spatial sides ≥ 3, within stated ranges. 🔴 Continuum limit |
 | [Pointwise vacuum curvature](E36-vacuum.md) | 🟢 Obstruction on regular orbits at all strides for SU(2), $\beta>13/25$ and large even cubes |
+| [Block drift](E44-flux.md) | 🟢 Uniform flux violates the proposed sign for the ordinary cube action, including its boundary derivatives |
+| [Averaged exterior](E45-block.md) | 🟢 Magnetic tail estimate on the low spectral subspace of the spatial SU(2) Hamiltonian |
+| [Wilson blocks](E46-wilson-block.md) | 🟢 Exponential tail for large connected sets of high-action cubes under explicit parameters. 🔴 Mixing on the remaining region |
 | [Time-even barriers](E42-barriers.md) | 🟢 At fixed graph, SU($N$) with $N\ge5$ defeats the original pair criterion under Wilson time refinement |
 | [One conditional redraw](E43-refresh.md) | 🟢 Fixed-graph Hamiltonian limit for E42's groups. 🟡 Physical application needs uniform vacuum control |
 | [Symmetric pair readings](E41-rotor.md) | 🟢 Sharp leading rotor mass despite winding. 🟡 Wilson application requires a symmetric pair bound |

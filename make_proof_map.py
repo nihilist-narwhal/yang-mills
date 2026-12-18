@@ -38,7 +38,7 @@ def link(x,y,s,url):
 def page(n,title,subt):
     box(0,0,W,H,bg)
     txt(36,34,'MATHEMATICAL PHYSICS     /     YANG–MILLS',9,'M',teal)
-    txt(624,34,'PROOF MAP     %02d / 26'%n,9,'M',sub,'r')
+    txt(624,34,'PROOF MAP     %02d / 27'%n,9,'M',sub,'r')
     ln(36,45,624,45)
     txt(36,87,title,28,'S')
     txt(36,112,subt,11,'R',sub,width=588)
@@ -1042,6 +1042,41 @@ row(36,691,['With the spatial graph and potential fixed, the repaired bound reco
             'requires new estimates on the interacting vacuum.'],588,11,19)
 for x,t,url in [(36,'Pair test','E41-rotor.md'),(158,'Barrier proof','E42-barriers.md'),
                 (321,'Redraw repair','E43-refresh.md'),(491,'Numerical checks','check_pair_barrier.py')]:
+    link(x,818,t,research+url)
+c.showPage()
+page(27,'Where can a slow state hide?',
+     'A bound on high magnetic action holds for every superposition in a fixed low-energy band.')
+cap(151,'01     WHY THE POINTWISE SIGN FAILS')
+badge(619,151,'ESTABLISHED')
+row(36,183,['In uniform SU(2) flux, symmetry forces the vacuum gradient to vanish.',
+            'A cube still has a nonzero boundary force. Averaging over the exterior',
+            'instead gives a drift bound for the Hamiltonian block marginal.'],588,11,19)
+cap(285,'02     DIRECTLY ON THE WILSON LATTICE')
+badge(619,285,'ESTABLISHED')
+box(36,305,588,204,pale,7)
+patch={(2,1),(2,2),(3,2),(3,3),(4,3),(3,4),(5,3)}
+for xx in range(8):
+    for yy in range(6):
+        box(55+23*xx,326+23*yy,20,20,ochre if (xx,yy) in patch else '#BBD3D1',2)
+circle(134,405,4,white)
+txt(145,484,'Schematic slice through cubes',9,'R',sub,'c')
+row(267,338,['Mark cubes whose average plaquette action',
+            'exceeds the threshold. The chance that a',
+            'fixed root belongs to a connected set of',
+            'marked cubes decays exponentially in set',
+            'size under the conditions of E46. The proof',
+            'requires no independence between cubes.'],342,10.9,21)
+box(36,538,588,86,ink,7)
+txt(54,563,'ONE SUFFICIENT REGIME    /    LARGE β',9,'B','#89DAD0')
+txt(54,599,'Cube side ⌈4β⌉',16,'S',white)
+txt(325,599,'Action threshold 4/β',16,'S',white)
+cap(674,'03     THE LOW-ACTION REGION')
+badge(619,674,'OPEN')
+row(36,704,['Many distinct states can avoid these clusters. The next problem is to',
+            'control slow motion within the remaining region, including thin flux',
+            'structures and fields that vary slowly across many cubes.'],588,11,19)
+for x,t,url in [(36,'Flux example','E44-flux.md'),(180,'Block marginal','E45-block.md'),
+                (334,'Wilson bound','E46-wilson-block.md'),(490,'Numerical checks','check_block_drift.py')]:
     link(x,818,t,research+url)
 c.showPage()
 c.save()
