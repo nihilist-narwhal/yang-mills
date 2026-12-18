@@ -43,6 +43,14 @@ so my rotor winding obstruction applies only to the **full** Euclidean
 Poincaré constant, not to E30's class. Note 07 is corrected;
 [08](08-review-e38-e41.md) reviews E38–E41.
 
+**Newest.** [09](09-e41-barriers-and-the-hamiltonian-limit.md): on a
+double-well rotor, E41's pair criterion is exponentially lossy at a
+fixed time step (one step jumps the barrier), but becomes sharp as the
+time step shrinks: both sides converge to the continuum gap. So in the
+continuum regime E41's open input is a Poincaré inequality for the
+vacuum's slice marginal $\lvert\psi_0\rvert^2$, weaker than full Euclidean Poincaré
+(no topological freezing) but not provable pointwise (E36).
+
 ## Read in this order
 
 1. [02-phase2-audit.md](02-phase2-audit.md), section "Two calibrations".
