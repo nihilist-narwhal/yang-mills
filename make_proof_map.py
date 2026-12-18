@@ -38,7 +38,7 @@ def link(x,y,s,url):
 def page(n,title,subt):
     box(0,0,W,H,bg)
     txt(36,34,'MATHEMATICAL PHYSICS     /     YANG–MILLS',9,'M',teal)
-    txt(624,34,'PROOF MAP     %02d / 28'%n,9,'M',sub,'r')
+    txt(624,34,'PROOF MAP     %02d / 29'%n,9,'M',sub,'r')
     ln(36,45,624,45)
     txt(36,87,title,28,'S')
     txt(36,112,subt,11,'R',sub,width=588)
@@ -1115,6 +1115,39 @@ row(36,720,['Two replicas cancel the bulk factors before taking bounds. The next
             'matched twist ratios. The results here give no Yang–Mills gap estimate.'],588,11,19)
 for x,t,url in [(36,'Gluing proof','E47-klein.md'),(174,'Loop proof','E48-loops.md'),
                 (315,'Exact arithmetic','check_klein_exact.py'),(484,'Gluing test','check_klein_gluing.py')]:
+    link(x,818,t,research+url)
+c.showPage()
+page(29,'Where the stiffness is lost',
+     'Planar O(3)   /   First double the width, then double the direction carrying the twist.')
+cap(151,'01     LOSS ON EACH DOUBLING')
+badge(619,151,'ESTABLISHED')
+box(36,172,588,96,ink,7)
+txt(54,199,'AT EACH FIXED L, AS β → ∞',9,'B','#89DAD0')
+txt(54,242,'Y(L) − Y(2L)   →   a value above 1/15',18,'S',white)
+row(36,297,['Taking L large afterwards gives 0.07355. For the planar XY model',
+            'the same limit is zero, even though its corrected twist gain can be positive.'],588,11,18)
+cap(358,'02     SPLITTING THE LOSS    /    8 × 8 TO 16 × 16')
+badge(619,358,'CONTROL')
+box(36,377,588,219,white,7)
+for x,t in [(56,'β'),(139,'Widen'),(295,'Lengthen'),(551,'Net loss')]:
+    txt(x,404,t,10,'B',ink)
+for i,(b,a,v) in enumerate([('1.0',.003169,.023318),('1.5',.013530,.135923),
+                             ('2.0',.002110,.093975),('5.0',-.003138,.085195),('30.0',-.002750,.081937)]):
+    y=432+32*i
+    txt(57,y,b,10,'M',sub)
+    txt(136,y,'%+.4f'%a,10,'M',teal if a>=0 else red)
+    txt(295,y,'%.4f'%v,10,'M',sub)
+    box(360,y-9,1210*v,9,teal,2)
+    txt(550,y,'%.4f'%(a+v),10,'M',ink)
+txt(37,618,'Monte Carlo estimates. Negative widening loss means stiffness increased. E50 reports errors.',10,'R',sub,width=587)
+cap(664,'03     TWO ESTIMATES STILL NEEDED')
+badge(619,664,'OPEN')
+row(36,694,['Bound the loss as the box grows with β. Then control the raw deficit',
+            'or stiffness through the infrared. Exponential decay of either yields',
+            'a spin bound under the corresponding boundary conditions. The',
+            'correction alone leaves an algebraic tail even in a disordered system.'],588,11,19)
+for x,t,url in [(36,'XY and 3D tests','E49-countermodels.md'),(190,'Replica split','E50-helicity.md'),
+                (332,'Spin bound','E51-spin.md'),(484,'Rational checks','check_helicity.py')]:
     link(x,818,t,research+url)
 c.showPage()
 c.save()

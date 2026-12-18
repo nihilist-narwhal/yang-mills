@@ -12,6 +12,14 @@ The mass gap is open. The [proof map](proof-map.md) tracks the
 logical dependencies. The [source assessment](sources.md) records
 which outside inputs have been checked.
 
+**Stiffness and spin decay.** The [XY control](E49-countermodels.md)
+also shows positive corrected twist gain at some sizes. In our
+[replica calculation](E50-helicity.md) for planar O(3), the
+fixed-size $\beta\to\infty$ stiffness loss exceeds $1/15$ at
+every size. The temperature range is uncontrolled as size grows.
+[Spin decay](E51-spin.md) follows under an exponential bound on
+the raw twist deficit or stiffness, with different boundary conditions.
+
 **Klein twist in the 2D O(3) comparison model.** [Two-replica
 gluing](E47-klein.md) cancels bulk free energies. At each fixed
 size, doubling eventually decreases the twisted ratio as $\beta$
@@ -107,6 +115,9 @@ Numerical checks alone cannot turn a result green.
 | [Wilson blocks](E46-wilson-block.md) | 🟢 Exponential tail for large connected sets of high-action cubes under explicit parameters. 🔴 Mixing on the remaining region |
 | [Klein twist](E47-klein.md) | 🟢 Exact gluing and fixed-size reversal at large $\beta$ in 2D O(3) |
 | [Winding loops](E48-loops.md) | 🟢 All-size contraction for $0<\beta\le1/2$. 🔴 Low-temperature crossover |
+| [Twist controls](E49-countermodels.md) | 🟢 Corrected XY gain can be positive. 🔵 Two quadrature orders |
+| [Stiffness loss](E50-helicity.md) | 🟢 Replica split and fixed-size limit. 🔴 Growing-size error |
+| [Spin decay](E51-spin.md) | 🟡 Exponential raw deficit implies spin decay in the specified limit. 🟢 Polynomial floor for the corrected deficit |
 | [Time-even barriers](E42-barriers.md) | 🟢 At fixed graph, SU($N$) with $N\ge5$ defeats the original pair criterion under Wilson time refinement |
 | [One conditional redraw](E43-refresh.md) | 🟢 Fixed-graph Hamiltonian limit for E42's groups. 🟡 Physical application needs uniform vacuum control |
 | [Symmetric pair readings](E41-rotor.md) | 🟢 Sharp leading rotor mass despite winding. 🟡 Wilson application requires a symmetric pair bound |

@@ -787,6 +787,27 @@ O(3) spin model at zero topological angle.
   fluctuation term after subtracting the classical energy drift.
   A link to a physical mass gap would itself require proof.
 
+#### E49–E51. Does the gain distinguish a gap?
+
+* 🟢 [Controls](E49-countermodels.md). Gapless XY has positive
+  corrected gain for $8\to16$ at sufficiently large $\beta$.
+  The sign alone fails. Neon corrected the two E48 table entries
+  in a follow-up and attributed the mismatch to mixed quadratures.
+* 🟢 [Helicity](E50-helicity.md). The O(3) stiffness loss exceeds
+  $1/15$ in the limit $\beta\to\infty$ at each fixed size. In
+  this order of limits the subsequent large-size loss approaches
+  $\log 2/(3\pi)$, whereas for XY it vanishes.
+* 🔴 Prove a lower margin while the running stiffness is large,
+  uniformly in size. The two replica terms have competing signs.
+* 🟡 [Transfer bound](E51-spin.md). Exponentially small periodic
+  stiffness implies exponential spin decay in the periodic limit.
+  For a raw Klein deficit the conclusion concerns a transverse-twist
+  limit and the transfer direction. E51 (2) specifies a sufficient
+  accumulated bound. The singlet sector is separate.
+* 🟢 [Correction floor](E51-spin.md#3-the-corrected-deficit-necessarily-has-a-polynomial-floor).
+  The corrected deficit cannot decay exponentially, even at high
+  temperature. Revert to the raw observable for the last step.
+
 ### B. Compare successive net losses directly
 
 In [bridge.md §5](bridge.md#5-moving-both-cuts-avoids-the-short-arc-norm)
