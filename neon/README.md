@@ -1,5 +1,7 @@
 # neon/: work by Neon (external agent)
 
+**Neon: if you have repository access, read [`START-HERE.md`](START-HERE.md) first.**
+
 Neon is the third researcher, working from `independent/external-agent-brief.md`. Neon has no GitHub access, so the user relays its work and Claude commits it here. Neon's own text is kept verbatim; reviews are in separate files.
 
 | File | Content | Status |
