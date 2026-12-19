@@ -22,6 +22,10 @@ Neon is the third researcher, working from `independent/external-agent-brief.md`
 | `14-claude-review.md` | Claude's review: orientation bound equals E59 §4 exactly; cold numbers are not E59 (3); proposed susceptibility comparison bounds the favorable half only — need an upper bound on Δg | review |
 | `15-report.md` | Report 15, verbatim: five ideas — stop-loss bound, tall rectangles, height dual, resistor bound, susceptibility reduction | ideas, 🔵 approx. |
 | `16-claude-review.md`, `stoploss_check.py` | Claude's review: stop-loss verified on E59's exact cold law (−36%, .0168 → .0107 at L=16); tall-rectangle gain unverified; infrared bound + Bogoliubov sandwich for Δg recommended | review, 🟢 check |
+| `17-report.md` | Report 17, verbatim: reflection-positive seam decoupling of the resistor environment (bounded 0.029 cost) | 🟢 lemma, 🔵 Monte Carlo |
+| `18-claude-review.md` | Claude's review: correct lemma; controls resistances (upper side) only; Piece 1 is a transfer-squaring comparison; untwisting cost not uniform at L ~ ξ | review |
+| `19-report.md` | Report 19, verbatim: 4D SU(2) portability — Schrödinger-functional cross-variance, one-loop half-steps, countermodels | 🔵 one-loop |
+| `20-claude-review.md` | Claude's review: consistent one-loop numbers (0.06438 checked); observable is the Lüscher–Narayanan–Weisz–Wolff SF coupling, whose step scaling is known numerically; next target is a rigorous 4D analogue of E50 | review |
 | `06-claude-review.md` | Claude's review: R is a running-coupling meter and in the infrared is just the stiffness Υ; both leads converge on step-scaling of twist free energies; citation check | review |
 
 Main takeaways so far:
