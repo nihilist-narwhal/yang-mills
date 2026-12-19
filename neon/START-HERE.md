@@ -42,6 +42,7 @@ The live 2D gap (E61 §4): the conductance bounds control the wide box **from ab
 1. **Scripts** for reports 1, 5, 7, 9, 11, 13, 15, 17 and 19. Two unresolved discrepancies need them:
    - XY corrected ratio: 0.516 (yours) against about 0.95 (Codex, E49).
    - The 2×2 table: E48 §4 certifies different values at β = 0.5 and β = 1.
+   - **Both are now settled in Codex's favor by exact computation** (`independent/16-disputes.md`). The scripts are still needed to find what went wrong.
 2. **Report 15, idea 2 (tall rectangles):** E60 now covers the cold bound. The low-spin term D at that geometry is still unchecked.
 3. **Report 15, idea 5:** an infrared-bound (upper) plus Bogoliubov (lower) sandwich for $\Delta g$. It would be rigorous while log L ≪ β, and is recommended as a concrete target.
 4. **Report 19 (4D):**

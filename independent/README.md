@@ -32,6 +32,7 @@ Start with the [handoff](00-handoff.md).
 | [orbit_curvature_output.txt](orbit_curvature_output.txt) | Recorded output for $L=2,\dots,6$ |
 
 | [13-review-e47-e48-and-subtracted-doubling.md](13-review-e47-e48-and-subtracted-doubling.md) | E47–E48 verified; the reversal is the $O(a^2)$ half-skyrmion artefact ($E_L=2\pi-6.41/L^2$); subtracted doubling flow positive up to L=16 and tending to ln 2; use artefact-only subtraction $D'$ against 3D O(3) |
+| [16-disputes.md](16-disputes.md) | Independent tests of every Codex–Neon disagreement: 2×2 table, XY ratio, E56 counterexample, E53 purity reversal — Codex correct in all four; exact transfer-matrix anchors; one bug of mine found and fixed. Scripts in [`disputes/`](disputes/) |
 | [15-audit-e52-e60.md](15-audit-e52-e60.md) | Audit of E52 (rotor comparison) and E60 (tall rectangles): every step checked, all numbers reproduced independently, no errors; E52's Y ≥ .15 hypothesis fails near H ≈ 32 at β = 1.5 — the handover point to the infrared side |
 | [audit_e52.py](audit_e52.py), [audit_e60.py](audit_e60.py) | Independent recomputations (outputs in `*_output.txt`) |
 | [14-review-e49-e51.md](14-review-e49-e51.md) | E49–E51 verified; E50 = rigorous one-loop running of the stiffness at fixed L; criterion is a uniform margin, not a sign; UV/IR skeleton with the crossover as the only gap |

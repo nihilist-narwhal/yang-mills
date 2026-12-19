@@ -1,0 +1,15 @@
+# Exact Fourier transfer matrix (xy_exact.py), log r_L = log Z(pi)/Z(0):
+L=3 beta=1.0: (M=6) -2.022694  (M=8) -2.022694  (M=10) -2.022694
+L=3 beta=2.0: (M=6) -6.742860  (M=8) -6.742862  (M=10) -6.742862
+L=4 beta=1.0: (M=6) -1.974423  (M=8) -1.974423
+L=4 beta=2.0: (M=5) -7.207600  (M=6) -7.207618
+# Samplers at L=3 (24 Gauss-Legendre nodes, 20000 sweeps, 4 seeds):
+L=3 beta=1.0: exact -2.0227 | Claude sampler, first version -1.7607±0.0053 | Codex check_xy.cpp -2.0194±0.0017 | Claude fixed -2.0216±0.0002
+L=3 beta=2.0: exact -6.7429 | Claude sampler, first version -6.4312±0.0055 | Codex check_xy.cpp -6.7455±0.0027 | Claude fixed -6.7445±0.0072
+# Corrected 4 -> 8 gain at beta=2 (fixed sampler, 24 nodes, 20000 sweeps, 6 seeds):
+winding moves = True
+beta  log r_4        log r_8        raw gain       corrected D     exp(D)
+2.0     -7.2050(0.0078)   -7.6102(0.0131)  -0.4052(0.0153)  -0.0344(0.0153)  0.966
+winding moves = False
+beta  log r_4        log r_8        raw gain       corrected D     exp(D)
+2.0     -7.1816(0.0173)   -6.6226(0.3148)   0.5589(0.3169)   0.9298(0.3169)  2.534
